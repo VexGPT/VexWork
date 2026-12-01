@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VexBoard Community Metrics</title>
+<meta name="description" content="Read-only community observations for VexBoard Product subjects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4f6f9;--sheet:#fff;--ink:#18213a;--muted:#5d677b;--faint:#8a93a6;--rule:#d8dde6;--rule-strong:#b9c1cf;--focus:#2f5bea;--sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 var(--sans);-webkit-font-smoothing:antialiased}a{color:var(--focus)}code,.mono{font-family:var(--mono)}:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.bar{display:flex;align-items:center;gap:12px;padding:10px max(18px,env(safe-area-inset-right,0px)) 10px max(18px,env(safe-area-inset-left,0px));background:var(--sheet);border-bottom:1px solid var(--rule)}.bar .brand{font-weight:600;font-size:15px;color:var(--ink);text-decoration:none}.bar .here{color:var(--muted);font-weight:500}.bar .spacer{flex:1}.bar a.out{color:var(--muted);text-decoration:none;font-size:13px}.bar a.out:hover{color:var(--ink);text-decoration:underline}
+.page{max-width:1120px;margin:0 auto;padding:28px max(18px,env(safe-area-inset-right,0px)) 64px max(18px,env(safe-area-inset-left,0px))}.crumb{display:inline-flex;margin-bottom:14px;color:var(--muted);text-decoration:none}.crumb:hover{text-decoration:underline}.intro h1{margin:0;font-size:26px;font-weight:600;letter-spacing:-.015em}.intro p{margin:6px 0 0;color:var(--muted);max-width:74ch}.panel{margin-top:22px;background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:22px 24px}.summary{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end}.metric strong{display:block;font-size:28px;line-height:1.1}.metric span{display:block;margin-top:4px;color:var(--muted);font-size:12.5px}.note{margin:16px 0 0;color:var(--muted);font-size:12.5px}.empty{padding:18px;border:1px dashed var(--rule-strong);border-radius:12px;background:#fbfcfd}.empty h2{margin:0 0 4px;font-size:17px}.empty p{margin:0;color:var(--muted)}.error{color:#9f1239}
+.table-wrap{margin-top:20px;overflow-x:auto;border:1px solid var(--rule);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:680px;background:#fff}th,td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}th{background:#fbfcfd;color:var(--muted);font-size:12px;font-weight:600;white-space:nowrap}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}tbody tr:last-child td{border-bottom:0}.version{font-weight:600}.channel{display:block;margin-top:2px;color:var(--faint);font-size:11.5px}.dash{color:var(--faint)}.release-link{white-space:nowrap}.provider{margin-top:18px;font-size:12px;color:var(--faint)}
+@media(max-width:600px){.page{padding-top:20px}.panel{padding:18px 16px}.intro h1{font-size:22px}.summary{gap:10px 20px}}
+</style>
+</head>
+<body>
+<header class="bar"><a class="brand" href="./projects.html">VexBoard</a><span class="here">Community metrics</span><span class="spacer"></span><a class="out" href="./projects.html">Projects</a><a class="out" href="../">VexWork</a></header>
+<main class="page" id="app"><div class="intro"><h1>Community metrics</h1><p>Loading…</p></div></main>
+<script type="module">
+import * as Catalog from '../src/shared/vexboard-lens-catalog.mjs';
+import * as Downloads from '../src/shared/vexboard-community-downloads.mjs';
+
+const LENS_CATALOG = '../projects/vexboard/lens/catalog.json';
+const DOWNLOADS_CATALOG = '../projects/vexboard/community/downloads.json';
+const app = document.getElementById('app');
+
+function h(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  for (const [key, value] of Object.entries(attrs || {})) {
+    if (value === null || value === undefined || value === false) continue;
+    if (key === 'class') node.className = value;
+    else node.setAttribute(key, value === true ? '' : String(value));
+  }
+  for (const child of children.flat(Infinity)) {
+    if (child === null || child === undefined || child === false) continue;
+    node.append(child instanceof Node ? child : document.createTextNode(String(child)));
+  }
+  return node;
+}
+async function fetchJson(url) {
+  const response = await fetch(url, { cache: 'no-store' });
+  if (!response.ok) throw new Error(`${url} HTTP ${response.status}`);
+  return response.json();
+}
+const date = (iso) => iso ? new Date(iso).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }) : '—';
+
+function platformCell(release, platformRef) {
+  const present = release.assets.some((asset) => asset.platformRef === platformRef);
+  return present ? String(release.platformDownloads[platformRef] ?? 0) : '—';
+}
+
+function downloadsTable(config, observation) {
+  return h('div', { class: 'table-wrap' }, h('table', {},
+    h('thead', {}, h('tr', {},
+      h('th', {}, 'Version'),
+      h('th', {}, 'Published'),
+      config.platforms.map((platform) => h('th', { class: 'num' }, platform.label)),
+      h('th', { class: 'num' }, 'Total'),
+      h('th', {}, 'Release'))),
+    h('tbody', {}, observation.releases.map((release) => h('tr', {},
+      h('td', {}, h('span', { class: 'version' }, release.versionLabel), h('span', { class: 'channel' }, release.channelLabel)),
+      h('td', {}, date(release.publishedAt)),
+      config.platforms.map((platform) => {
+        const value = platformCell(release, platform.platformRef);
+        return h('td', { class: `num${value === '—' ? ' dash' : ''}`, title: value === '—' ? 'No published installer for this platform in this release' : '' }, value);
+      }),
+      h('td', { class: 'num' }, release.totalDownloads),
+      h('td', {}, release.url ? h('a', { class: 'release-link', href: release.url, target: '_blank', rel: 'noopener' }, 'Open GitHub') : '—'))))));
+}
+
+async function boot() {
+  const [lensRaw, downloadsRaw] = await Promise.all([fetchJson(LENS_CATALOG), fetchJson(DOWNLOADS_CATALOG)]);
+  const catalog = Catalog.normalizeLensCatalog(lensRaw);
+  const downloadsCatalog = Downloads.normalizeCommunityDownloadsCatalog(downloadsRaw);
+  const params = new URLSearchParams(location.search);
+  const requested = params.get('subject');
+  const metric = params.get('metric') || 'downloads';
+  const subject = Catalog.subjectFor(catalog, requested) ?? Catalog.subjectFor(catalog, catalog.defaultSubjectRef);
+  const config = Downloads.downloadsFor(downloadsCatalog, subject);
+  const prefix = [
+    h('a', { class: 'crumb', href: `./projects.html#${encodeURIComponent(subject.slug)}` }, '← Projects'),
+    h('div', { class: 'intro' }, h('h1', {}, `${subject.label} · Downloads`),
+      h('p', {}, 'Community-facing distribution observations. Counts come from public GitHub release assets and do not identify unique people, installations or upgrades.')),
+  ];
+  if (metric !== 'downloads') {
+    app.replaceChildren(...prefix, h('div', { class: 'panel empty' }, h('h2', {}, 'Metric not available'), h('p', {}, `VexBoard does not currently project “${metric}” for this Product.`)));
+    return;
+  }
+  if (!config) {
+    app.replaceChildren(...prefix, h('div', { class: 'panel empty' }, h('h2', {}, 'No downloadable builds yet'), h('p', {}, 'This Product has no Community Downloads provider relationship configured yet. Its source and Screen Lens relationships remain available from Projects.')));
+    return;
+  }
+  app.replaceChildren(...prefix, h('div', { class: 'panel' }, h('p', { class: 'note' }, 'Checking GitHub release assets…')));
+  try {
+    const provider = await Downloads.fetchGithubReleases(subject.repository.url, { fetch });
+    const observation = Downloads.observeGithubReleaseDownloads({ subject, config, releases: provider.releases, truncated: provider.truncated });
+    if (!observation.releases.length) {
+      app.replaceChildren(...prefix, h('div', { class: 'panel empty' }, h('h2', {}, 'No downloadable builds yet'), h('p', {}, 'GitHub Releases is reachable, but no configured human installer artifacts are currently published.')));
+      return;
+    }
+    app.replaceChildren(...prefix,
+      h('div', { class: 'panel' },
+        h('div', { class: 'summary' },
+          h('div', { class: 'metric' }, h('strong', {}, observation.totalDownloads), h('span', {}, 'GitHub installer downloads observed')),
+          h('div', { class: 'metric' }, h('strong', {}, observation.trackedAssetCount), h('span', {}, 'tracked installer assets'))),
+        h('p', { class: 'note' }, `Observed ${new Date(observation.observedAt).toLocaleString()}. A zero means a published installer has zero downloads; — means no installer was published for that platform in that release.`),
+        downloadsTable(config, observation),
+        provider.truncated ? h('p', { class: 'note' }, 'GitHub release pagination reached the configured read bound; totals may be partial.') : null,
+        h('p', { class: 'provider' }, 'Provider truth: GitHub Releases / release assets. VexBoard is a read-only projection; Product release and acceptance meaning remain with the Product.')));
+  } catch (error) {
+    app.replaceChildren(...prefix, h('div', { class: 'panel empty' }, h('h2', {}, 'Downloads unavailable'), h('p', { class: 'error' }, `GitHub download counts could not be observed right now (${error.message}). This is not zero activity.`)));
+  }
+}
+boot().catch((error) => { app.replaceChildren(h('div', { class: 'intro' }, h('h1', {}, 'Community metrics could not load'), h('p', { class: 'error' }, error.message))); });
+</script>
+</body>
+</html>
+<!-- [VXG RealForever][VEXWORK][VEXBOARD][COMMUNITY][METRICS] -->

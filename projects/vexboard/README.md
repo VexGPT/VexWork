@@ -179,6 +179,43 @@ relationships perceptible. Real VexStream, Vex Universe, VexLife-Prod or other c
 expose missing projection/composition/evidence seams; VexBoard should not prebuild another architecture
 merely because an older foundation chain once depended on it.
 
+## Community relationship — Product downloads
+
+VexBoard may project one Product's outward distribution relationship without mixing it into Screen Lens
+source/currentness or taking ownership of Product release semantics:
+
+~~~text
+Product subject identity
++ Product/provider-owned release artifacts
+-> Community Downloads provider config
+-> public provider observation
+-> VexBoard Projects summary + detailed metrics view
+~~~
+
+The join coordinate is the existing `subjectRef`. Screen Lens Stable/Main stays in
+`projects/vexboard/lens/catalog.json`; Community Downloads provider rules live separately under
+`projects/vexboard/community/`. A subject with no Downloads provider configuration remains a valid
+Product subject and projects **No downloadable builds yet** rather than acquiring guessed platform or
+artifact semantics.
+
+The first patient zero is VexLife Prod / public GitHub Release assets. Its current human installer rule is
+the Product's macOS `.dmg`; support archives, checksums, receipts and bootstraps are not counted. macOS
+and Windows may both be visible as distribution columns while Windows remains `—` until a real Windows
+installer earns an artifact rule.
+
+~~~text
+DOWNLOAD COUNT != UNIQUE PERSON
+DOWNLOAD COUNT != INSTALLATION
+DOWNLOAD COUNT != UPGRADE
+COMMUNITY PROJECTION != RELEASE AUTHORITY
+COMMUNITY DOWNLOADS != SCREEN LENS BUILDS
+~~~
+
+The initial implementation is deliberately read-only/current-provider truth. Durable observation history,
+scheduled writes and trend deltas remain a later boundary so this useful Product relationship does not
+silently introduce analytics telemetry or repository write authority before that need is separately
+admitted and secured.
+
 ## Current continuation sequence across related Projects
 
 These Projects are related, but they are **not one serial dependency chain**.

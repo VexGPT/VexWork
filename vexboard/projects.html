@@ -98,6 +98,22 @@ section>.lede{margin:0 0 12px;color:var(--muted);font-size:13px;max-width:72ch}
 .boards a span{font-size:11.5px;font-weight:400;color:var(--faint)}
 .boards a.trial{background:transparent;border-style:dashed;color:var(--muted)}
 .label{margin:16px 0 6px;font-size:12px;font-weight:600;color:var(--faint)}
+.community{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.community>.label{margin:0 0 8px}
+.community-card{padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:#fbfcfd}
+.community-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.community-head strong{font-size:13.5px;font-weight:600}
+.community-note{margin:6px 0 0;color:var(--muted);font-size:11.5px}
+.download-mini-wrap{margin-top:10px;overflow-x:auto}
+.download-mini{width:100%;border-collapse:collapse;font-size:11.5px}
+.download-mini th,.download-mini td{padding:5px 6px;border-top:1px solid var(--rule);text-align:left;white-space:nowrap}
+.download-mini th{color:var(--faint);font-weight:500}
+.download-mini .num{text-align:right;font-variant-numeric:tabular-nums}
+.download-mini .release{font-weight:600}
+.download-mini .channel{display:block;color:var(--faint);font-size:10.5px;font-weight:400}
+.download-mini .dash{color:var(--faint)}
+.metrics-link{display:inline-flex;margin-top:10px;font-size:12px;font-weight:600;text-decoration:none}
+.metrics-link:hover{text-decoration:underline}
 
 .others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
 .others .project .info{padding:20px 22px}
@@ -143,10 +159,12 @@ window.addEventListener('unhandledrejection',(event)=>{const app=document.getEle
 </script>
 <script type="module">
 import * as Catalog from '../src/shared/vexboard-lens-catalog.mjs';
+import * as Downloads from '../src/shared/vexboard-community-downloads.mjs';
 import * as Lens from '../src/shared/vexboard-screen-lens.mjs';
 import * as Source from '../src/shared/vexboard-lens-commit-source.mjs';
 
 const LENS_DIR = '../projects/vexboard/lens/';
+const COMMUNITY_DOWNLOADS = '../projects/vexboard/community/downloads.json';
 // Owned by vexboard-reader.js (VEXBOARD_DRAFT_STORAGE_KEY); read here, never written.
 const DRAFTS_KEY = 'vexboard.local-drafts/v1';
 const app = document.getElementById('app');
@@ -264,7 +282,69 @@ function facts(subject, extra = []) {
     extra);
 }
 
-function leadProject(subject, lens) {
+
+function miniDownloadTable(config, observation) {
+  const releases = Downloads.recentReleaseDownloads(observation, 3);
+  return h('div', { class: 'download-mini-wrap' }, h('table', { class: 'download-mini', 'aria-label': 'Recent Product downloads' },
+    h('thead', {}, h('tr', {},
+      h('th', {}, 'Recent release'),
+      config.platforms.map((platform) => h('th', { class: 'num' }, platform.label)),
+      h('th', { class: 'num' }, 'Total'))),
+    h('tbody', {}, releases.map((release) => h('tr', {},
+      h('td', {}, h('span', { class: 'release' }, release.versionLabel), h('span', { class: 'channel' }, release.channelLabel)),
+      config.platforms.map((platform) => {
+        const present = release.assets.some((asset) => asset.platformRef === platform.platformRef);
+        return h('td', { class: `num${present ? '' : ' dash'}`, title: present ? '' : 'No published installer for this platform in this release' },
+          present ? release.platformDownloads[platform.platformRef] ?? 0 : '—');
+      }),
+      h('td', { class: 'num' }, release.totalDownloads))))));
+}
+
+function communityDownloads(subject, downloadsCatalog) {
+  const config = Downloads.downloadsFor(downloadsCatalog, subject);
+  const body = h('div', { class: 'community-card' });
+  const metricsLink = () => h('a', { class: 'metrics-link', href: Downloads.metricsHref(subject, './metrics.html') }, 'View metrics →');
+  const wrap = h('div', { class: 'community' }, h('div', { class: 'label' }, 'Community'), body);
+  if (!config) {
+    body.replaceChildren(
+      h('div', { class: 'community-head' }, h('span', {}, 'Downloads'), h('strong', {}, 'No builds yet')),
+      h('p', { class: 'community-note' }, 'No downloadable Product builds are configured for this subject yet.'),
+      metricsLink());
+    return wrap;
+  }
+  body.replaceChildren(
+    h('div', { class: 'community-head' }, h('span', {}, 'Downloads'), h('strong', {}, 'Checking…')),
+    h('p', { class: 'community-note' }, 'Reading public GitHub release assets.'),
+    metricsLink());
+  Downloads.fetchGithubReleases(subject.repository.url, { fetch })
+    .then((provider) => {
+      const observation = Downloads.observeGithubReleaseDownloads({
+        subject,
+        config,
+        releases: provider.releases,
+        truncated: provider.truncated,
+      });
+      if (!observation.releases.length) {
+        body.replaceChildren(
+          h('div', { class: 'community-head' }, h('span', {}, 'Downloads'), h('strong', {}, 'No builds yet')),
+          h('p', { class: 'community-note' }, 'No configured human installer artifacts are currently published.'),
+          metricsLink());
+        return;
+      }
+      body.replaceChildren(
+        h('div', { class: 'community-head' }, h('span', {}, 'Downloads'), h('strong', {}, `${observation.totalDownloads} total`)),
+        miniDownloadTable(config, observation),
+        h('p', { class: 'community-note' }, 'GitHub asset downloads · not unique people, installs or upgrades.', provider.truncated ? ' Provider history is partially read.' : ''),
+        metricsLink());
+    })
+    .catch((error) => body.replaceChildren(
+      h('div', { class: 'community-head' }, h('span', {}, 'Downloads'), h('strong', {}, 'Unavailable')),
+      h('p', { class: 'community-note' }, `GitHub download counts could not be observed right now (${error.message}). This is not zero activity.`),
+      metricsLink()));
+  return wrap;
+}
+
+function leadProject(subject, lens, downloadsCatalog) {
   const stable = Catalog.buildFor(subject, 'stable');
   const main = Catalog.buildFor(subject, 'main');
   const bonds = lens.pathways.filter((pathway) => pathway.disposition === 'SCAE_FAMILY').length;
@@ -287,6 +367,7 @@ function leadProject(subject, lens) {
       h('nav', { class: 'screens', 'aria-label': `${subject.label} screens` }, lens.screens.map((screen) => h('a', { href: Catalog.lensHref(subject, { screen: screen.screenRef }) }, h('span', { class: `m ${screen.mapped}`, 'aria-hidden': 'true' }), screen.label))),
       related.length ? [h('div', { class: 'label' }, 'Related boards'), boardLinks(related)] : null,
       trials.length ? [h('div', { class: 'label' }, 'Earlier attempts for this project'), boardLinks(trials)] : null,
+      communityDownloads(subject, downloadsCatalog),
       facts(subject)),
     h('div', { class: 'builds' },
       h('h4', {}, 'Builds'),
@@ -297,7 +378,7 @@ function leadProject(subject, lens) {
       subject.lens.anyCommit ? anyCommitForm(subject) : null));
 }
 
-function pendingProject(subject) {
+function pendingProject(subject, downloadsCatalog) {
   const headSlot = h('p', { class: 'headline' }, 'Checking GitHub…');
   liveHead(subject).then((live) => headSlot.replaceChildren(`${live.branch} on GitHub is at `, h('code', {}, short(live.head.sha)), ` · ${day(live.head.date)} · ${live.head.message}`))
     .catch((error) => headSlot.replaceChildren(`Could not check GitHub right now (${error.message}).`));
@@ -309,6 +390,7 @@ function pendingProject(subject) {
       headSlot,
       h('div', { class: 'pending' }, h('p', {}, subject.lens.reason), h('p', {}, h('b', {}, 'Next: '), subject.lens.next)),
       subject.boards.length ? [h('div', { class: 'label' }, 'Boards'), boardLinks(subject.boards)] : null,
+      communityDownloads(subject, downloadsCatalog),
       facts(subject)));
 }
 
@@ -322,7 +404,12 @@ function draftsLine() {
 }
 
 async function boot() {
-  const catalog = Catalog.normalizeLensCatalog(await fetchJson(`${LENS_DIR}catalog.json`));
+  const [rawCatalog, rawDownloads] = await Promise.all([
+    fetchJson(`${LENS_DIR}catalog.json`),
+    fetchJson(COMMUNITY_DOWNLOADS),
+  ]);
+  const catalog = Catalog.normalizeLensCatalog(rawCatalog);
+  const downloadsCatalog = Downloads.normalizeCommunityDownloadsCatalog(rawDownloads);
   const withLens = catalog.subjects.filter((subject) => Catalog.defaultBuildFor(subject));
   const lenses = await Promise.all(withLens.map(async (subject) => {
     const build = Catalog.defaultBuildFor(subject);
@@ -332,8 +419,8 @@ async function boot() {
   app.replaceChildren(...[
     h('div', { class: 'intro' }, h('h1', {}, 'Projects'),
       h('p', {}, 'Subjects VexBoard can project or relate. Open a Screen Lens at its Stable build, its Main build or any commit, follow related boards, and descend to VexWork for Project and lifecycle truth.')),
-    withLens.map((subject, i) => leadProject(subject, lenses[i])),
-    others.length ? h('div', { class: 'others' }, others.map(pendingProject)) : null,
+    withLens.map((subject, i) => leadProject(subject, lenses[i], downloadsCatalog)),
+    others.length ? h('div', { class: 'others' }, others.map((subject) => pendingProject(subject, downloadsCatalog))) : null,
     catalog.trials.length ? h('details', { id: 'trials', class: 'trials-section' },
       h('summary', {}, 'Earlier canvas trials'),
       h('p', { class: 'lede' }, 'These boards came before the Screen Lens. They stay readable as provenance, but new work starts from a subject above.'),

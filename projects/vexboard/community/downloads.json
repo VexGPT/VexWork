@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "vexboard.community-downloads/v1",
+  "catalogRef": "catalog.vexboard.community-downloads",
+  "subjects": [
+    {
+      "subjectRef": "subject.vexlife-prod",
+      "provider": "GITHUB_RELEASE_ASSETS",
+      "platforms": [
+        { "platformRef": "platform.macos", "label": "macOS" },
+        { "platformRef": "platform.windows", "label": "Windows" }
+      ],
+      "artifactRules": [
+        {
+          "artifactRef": "installer.macos.apple-silicon",
+          "platformRef": "platform.macos",
+          "architecture": "Apple Silicon",
+          "nameSuffix": ".dmg"
+        }
+      ],
+      "channelRules": [
+        {
+          "channelRef": "channel.stable-release",
+          "label": "Stable release",
+          "prerelease": false,
+          "tagPattern": "^v\\d+\\.\\d+\\.\\d+",
+          "versionLabel": "TAG"
+        },
+        {
+          "channelRef": "channel.preview",
+          "label": "Preview",
+          "prerelease": true,
+          "versionLabel": "TARGET_SHORT_SHA"
+        }
+      ]
+    }
+  ]
+}
