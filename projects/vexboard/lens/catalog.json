@@ -106,27 +106,24 @@
             "buildRef": "stable",
             "label": "Stable",
             "summary": "Merged Product Screen Lens currentness checkpoint.",
-            "commit": "14206ba97e47e107c4999e89f514c8beaf24224a",
+            "commit": "02d9c7a6248d693189cfce44fca93b4a6500832a",
             "lens": "vexlife-prod.screen-lens.json",
-            "since": "2026-11-20",
-            "observedAt": "2026-11-20",
+            "since": "2026-12-01",
+            "observedAt": "2026-11-30",
             "evidence": [
-              "github.pull.vexlife-prod.437",
-              "github.pull.vexwork.366",
-              "github.pull.vexwork.367",
-              "human.victor.lived-screen-lens-acceptance-2026-11-20"
+              "human.victor.vexlife-prod-current-main-stable-acceptance-2026-12-01"
             ],
-            "sourceBlobSha1": "3cd26dca14b7380dc480726c2033d426ec347e0d"
+            "sourceBlobSha1": "4664200971233612ca62834d6579aa6dd6e2de51"
           },
           {
             "buildRef": "main",
             "label": "Main",
             "summary": "Latest Product-owned exported Screen Lens on main.",
-            "commit": "a0edba10c93a95dae1a16d0f915f07788c5112ba",
+            "commit": "02d9c7a6248d693189cfce44fca93b4a6500832a",
             "branch": "main",
-            "lens": "vexlife-prod.main.screen-lens.json",
-            "observedAt": "2026-11-21",
-            "sourceBlobSha1": "151f70a766cce67b7a3f9ee54111dfa0f737e6f7"
+            "lens": "vexlife-prod.screen-lens.json",
+            "observedAt": "2026-11-30",
+            "sourceBlobSha1": "4664200971233612ca62834d6579aa6dd6e2de51"
           }
         ]
       },
