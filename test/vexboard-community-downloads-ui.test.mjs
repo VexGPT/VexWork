@@ -3,7 +3,6 @@ import fs from 'node:fs';
 import test from 'node:test';
 
 const projects = fs.readFileSync(new URL('../vexboard/projects.html', import.meta.url), 'utf8');
-const projects = fs.readFileSync(new URL('../vexboard/projects.html', import.meta.url), 'utf8');
 const metrics = fs.readFileSync(new URL('../vexboard/metrics.html', import.meta.url), 'utf8');
 const rawConfig = JSON.parse(fs.readFileSync(new URL('../projects/vexboard/community/downloads.json', import.meta.url), 'utf8'));
 
@@ -25,15 +24,6 @@ test('Projects keeps Community downloads on the Product side and shows only the 
   assert.match(projects, /GitHub asset downloads · not unique people, installs or upgrades\./);
   assert.match(projects, /No downloadable Product builds are configured for this subject yet\./);
   assert.match(projects, /Downloads\.metricsHref\(subject, '\.\/metrics\.html'\)/);
-  assert.doesNotMatch(projects, /DOWNLOADS.*buildFor|buildFor.*DOWNLOADS/i, 'Community downloads remain separate from Screen Lens build pointers');
-});
-
-test('Projects keeps Community downloads on the Product side and shows only the three most recent release rows', () => {
-  assert.match(projects, /h\\('div', \\{ class: 'label' \\}, 'Community'\\)/);
-  assert.match(projects, /Downloads\\.recentReleaseDownloads\\(observation, 3\\)/);
-  assert.match(projects, /GitHub asset downloads · not unique people, installs or upgrades\\./);
-  assert.match(projects, /No downloadable Product builds are configured for this subject yet\\./);
-  assert.match(projects, /Downloads\\.metricsHref\\(subject, '\\.\\/metrics\\.html'\\)/);
   assert.doesNotMatch(projects, /DOWNLOADS.*buildFor|buildFor.*DOWNLOADS/i, 'Community downloads remain separate from Screen Lens build pointers');
 });
 
