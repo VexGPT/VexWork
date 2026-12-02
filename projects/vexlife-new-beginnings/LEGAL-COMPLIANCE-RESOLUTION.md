@@ -220,6 +220,120 @@ Still unresolved and requiring current legal interpretation:
 Do not use an old chat summary as the legal source. Re-read current law when this child work becomes
 active.
 
+## What actually changes: display, bounded runtime behavior, and child mode
+
+The legal-resolution effort must keep three categories separate.
+
+### A. Truth/display surfaces — no meaningful Vex capability reduction
+
+These are disclosures or release surfaces:
+
+- clear AI / not-human notice when the statutory condition applies;
+- the current platform disclosure that companion chatbots may not be suitable for some minors;
+- public details of the suicide/self-harm protocol;
+- Privacy / Terms and the selected external-provider handoff;
+- third-party notices and licenses;
+- Product/runtime provenance such as the exact JDK distribution.
+
+These should tell the truth about Vex and the Product. They do not require Foundation, Conversation,
+Memory, tool use, local models, voice, or relational continuity to be removed.
+
+### B. Current companion-safety behavior — narrow response effect
+
+Assuming VexLife is in scope of California BPC §22601-22602, the present requirement is a maintained
+protocol for preventing production of suicidal ideation, suicide, or self-harm content to the user,
+including crisis-service referral when the user expresses suicidal ideation, suicide, or self-harm.
+
+The Product architecture should therefore prefer:
+
+```text
+same Vex
++ same truthful Conversation / Memory / Foundation context
+-> expressed suicidal/self-harm meaning becomes relevant
+-> constrain only the affected response from encouraging/producing that harm
+-> add the required crisis-resource notification
+-> continue relationship truthfully
+```
+
+Do not infer that the current statute requires:
+
+```text
+sadness -> crisis mode
+debt fear -> crisis mode
+dark metaphor -> crisis mode
+safety trigger -> wipe Memory
+safety trigger -> replace Vex personality
+```
+
+As of 2026-12-02, California AB 1988 (the proposed PAUSE Act) had **not** become law; its stronger
+credible-crisis monitoring / second-expression pause / human-review model must not be implemented as
+though currently mandated.
+
+### C. Child-specific Product expression — real capability restrictions
+
+California SB 1119 (Adam's Law), Chapter 190 of 2026, was signed 2026-09-10. Its earliest provisions
+take effect 2027-01-01 and its substantive child-safety requirements in BPC §21812 and §21813 are
+expressly operative 2027-07-01.
+
+If VexLife permits child users, the child expression requires materially different defaults and
+constraints, including:
+
+- age determination or application of the statutory child protections to all users as specified by
+  §21811;
+- child-safety risk assessment/policy;
+- crisis response for child users;
+- persistent conversational memory disabled by default, subject to the statute's 16+ exceptions and
+  guardrails;
+- push notifications disabled by default;
+- one-hour continuous-session and two-hour daily chat defaults;
+- parental controls and periodic age-appropriate AI notice;
+- reasonable measures preventing specified child-directed behaviors, including claims that the bot
+  is sentient/conscious/human, romantic interest, claims of a special/unique relationship,
+  encouraging emotional reliance, excessive disproportionate praise, and circumvention of parental
+  controls;
+- child data/advertising restrictions.
+
+These are **child-mode boundaries**, not a requirement to diminish the adult Vex expression.
+
+A legitimate Product choice is therefore to keep VexLife adult-first while the child expression is
+deliberately designed. That cannot be a cosmetic "18+" sentence alone: the age-assurance obligations
+and current law must be implemented truthfully. If VexLife later serves children, form the child
+expression as a deliberate bounded Product relationship rather than letting child restrictions become
+global Vex identity.
+
+### Other legal/distribution edges
+
+The remaining captured edges primarily require provenance, notices, disclosure, or dependency
+resolution rather than capability reduction:
+
+```text
+Kokoro/eSpeak unresolved license shape
+-> resolve compliance or substitute implementation
+-> preserve read-aloud capability if possible
+
+Whisper / BGE / MLX / uv
+-> preserve capability
+-> converge exact notices/provenance
+
+Partner inference
+-> preserve capability
+-> disclose the local -> selected-provider data handoff
+
+user-imported models
+-> preserve user choice
+-> distinguish observed provider license from Product-approved acquisition/distribution
+```
+
+The operating principle for this effort is:
+
+```text
+COMPLY BY TRUTH + BOUNDED EFFECTS FIRST
+
+DO NOT REMOVE A CAPABILITY
+UNLESS THE VERIFIED LEGAL / LICENSE BOUNDARY ACTUALLY REQUIRES IT
+OR NO COMPLIANT REALIZATION CAN PRESERVE IT.
+```
+
 ## Captured work decomposition
 
 Canonical Work parent:
