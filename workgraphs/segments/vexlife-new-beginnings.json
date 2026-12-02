@@ -1056,6 +1056,148 @@
       ],
       "authorityDisposition": "NO_AUTHORITY",
       "effectDisposition": "NO_EFFECTS"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workDisposition": "ACTIVE",
+      "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+      "nextProcessRefs": [],
+      "createdAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "parentWorkRefOrNull": "work.vexlife.new-beginnings.outcome",
+      "label": "VexLife public trust + legal compliance resolution",
+      "purpose": "Preserve VexLife's intended human relationship while resolving the legal, licensing, privacy and public-distribution boundaries that became concrete in the 2026-12-02 audit. Keep observed Product facts, legal interpretation, unresolved counsel questions and human-protected Vex design intentions distinct; compliance must constrain only the effects it rightfully owns and must not silently become Vex's Foundation, Conversation, Memory or relationship owner.",
+      "workClass": "OUTCOME",
+      "state": "CAPTURED",
+      "priorityClass": "HIGH",
+      "dependencyRefs": [],
+      "repositoryRefs": [
+        "repo.vexwork",
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
+        "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
+        "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b"
+      ],
+      "authorityDisposition": "NO_AUTHORITY",
+      "effectDisposition": "NO_EFFECTS"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workDisposition": "ACTIVE",
+      "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+      "nextProcessRefs": [],
+      "createdAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
+      "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "label": "Resolve companion safety obligations without replacing Vex's relationship",
+      "purpose": "Reverify the current legal classification and exact companion-chatbot/safety obligations that apply to VexLife, then form the smallest Product relationship that satisfies verified requirements while preserving Vex's existing Foundation, Conversation, Memory and context. Preserve the audit distinction GENERALIZED_DISTRESS != EXPRESSED_SUICIDAL_OR_SELF_HARM_MEANING and do not reduce explicit meaning to a magic keyword list.",
+      "workClass": "TASK",
+      "state": "CAPTURED",
+      "priorityClass": "HIGH",
+      "dependencyRefs": [],
+      "repositoryRefs": [
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
+        "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
+        "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
+        "repo.vexlife-prod:docs/foundation/FOUNDATIONAL-FIELD.md",
+        "repo.vexlife-prod:docs/foundation/DIRECT-PERSONAL-COMPANION.md"
+      ],
+      "authorityDisposition": "NO_AUTHORITY",
+      "effectDisposition": "NO_EFFECTS"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workDisposition": "ACTIVE",
+      "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+      "nextProcessRefs": [],
+      "createdAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.kokoro-license-boundary",
+      "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "label": "Resolve Kokoro / phonemizer / eSpeak distribution-license boundary",
+      "purpose": "Trace the exact Kokoro browser module, model and transitive phonemizer/eSpeak bytes and licenses; determine the legal effect of VexLife's dynamic CDN loading/distribution shape; and pin exact module/model provenance. Preserve the unresolved state: neither 'Kokoro is Apache so everything is resolved' nor 'eSpeak is GPL so VexLife must become GPL' has been established.",
+      "workClass": "TASK",
+      "state": "CAPTURED",
+      "priorityClass": "HIGH",
+      "dependencyRefs": [],
+      "repositoryRefs": [
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
+        "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
+        "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
+        "github.pull.vexlife-prod.128",
+        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/web/VexLifeWebP1RuntimeArtifacts.kt"
+      ],
+      "authorityDisposition": "NO_AUTHORITY",
+      "effectDisposition": "NO_EFFECTS"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workDisposition": "ACTIVE",
+      "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+      "nextProcessRefs": [],
+      "createdAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
+      "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "label": "Derive third-party distribution truth from existing Product owners",
+      "purpose": "Derive one release-facing component/legal projection from existing artifact, model, runtime and package owners rather than create a second hand-maintained dependency registry. Distinguish bundled, Product-downloaded, user-supplied and remote-service relationships; converge required licenses/notices and exact JDK runtime provenance into released-artifact proof.",
+      "workClass": "TASK",
+      "state": "CAPTURED",
+      "priorityClass": "HIGH",
+      "dependencyRefs": [],
+      "repositoryRefs": [
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
+        "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
+        "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
+        "repo.vexlife-prod:build.gradle.kts",
+        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/localasr/VexLifeLocalAsrArtifacts.kt",
+        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/model/heretic/HereticModelCatalog.kt",
+        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt"
+      ],
+      "authorityDisposition": "NO_AUTHORITY",
+      "effectDisposition": "NO_EFFECTS"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workDisposition": "ACTIVE",
+      "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+      "nextProcessRefs": [],
+      "createdAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
+      "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "label": "Make local custody and selected external-provider boundaries truthful",
+      "purpose": "Resolve the Product Privacy/Terms/AI-disclosure surface so VexLife can truthfully distinguish Vex-owned local state from content deliberately sent through a user-selected Partner provider, while keeping provider terms and user-selected third-party model licenses under their rightful authorities.",
+      "workClass": "TASK",
+      "state": "CAPTURED",
+      "priorityClass": "HIGH",
+      "dependencyRefs": [],
+      "repositoryRefs": [
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
+        "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
+        "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
+        "repo.vexlife-prod:docs/foundation/PARTNER-INFERENCE.md",
+        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/partner/VexLifePartnerProviderCatalog.kt",
+        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt"
+      ],
+      "authorityDisposition": "NO_AUTHORITY",
+      "effectDisposition": "NO_EFFECTS"
     }
   ],
   "transitions": [
