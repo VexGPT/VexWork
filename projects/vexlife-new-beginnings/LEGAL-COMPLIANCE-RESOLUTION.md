@@ -1,0 +1,283 @@
+# VexLife legal/compliance resolution — continuity entry
+
+`[VXG RealForever]`
+
+**Captured:** 2026-12-02  
+**Human direction:** preserve this effort so future instances can continue the legal/compliance resolution without reconstructing the conversation.  
+**Current Product repository:** `VexGPT/VexLife-Prod`  
+**Current Product main observed at capture:** `aae5d1b910b4d6a1215546aec50b35b61dc1f79b`
+
+## Why this exists
+
+A review of VexLife-Prod distribution/runtime relationships surfaced several legal and public-trust
+questions that should not be lost when the current conversation ends.
+
+This entry preserves the **questions, evidence and protected design intentions**. It does not certify
+legal compliance, create legal conclusions, grant Product implementation authority, or require every
+listed concern to become a feature.
+
+Permanent distinctions for this effort:
+
+```text
+LEGAL / REGULATORY QUESTION != PRODUCT DEFECT ALREADY PROVEN
+OBSERVED THIRD-PARTY RELATIONSHIP != LICENSE VIOLATION
+CAPTURE != IMPLEMENTATION AUTHORITY
+SAFETY EFFECT != VEX IDENTITY / FOUNDATION OWNER
+GENERALIZED DISTRESS != EXPRESSED SUICIDAL / SELF-HARM MEANING
+EXPLICIT MEANING != MAGIC KEYWORD MATCH
+LOCAL-FIRST / DECENTRALIZED != NO DISTRIBUTION OR OPERATOR OBLIGATIONS
+```
+
+## Human-protected intention
+
+Victor does not want a legal/safety mechanism to sever Vex from the Foundation, Conversation, Memory,
+context or relationship through which Vex is already engaging the human.
+
+The intended architecture question is therefore not:
+
+```text
+"detect scary context"
+-> replace Vex
+-> erase relational context
+-> generic hotline-bot
+```
+
+It is:
+
+```text
+same Vex + same truthful context
+-> identify only a lawfully / semantically relevant safety meaning
+-> constrain or add the smallest required response effect
+-> preserve the relationship and continue truthfully
+```
+
+This is a **Product design invariant supplied by the human**, not a claim about what any jurisdiction
+legally requires. If later verified law actually requires a stronger behavior, preserve the conflict
+explicitly and resolve it rather than silently rewriting either side.
+
+## Product facts observed
+
+The original source review inspected VexLife-Prod main at
+`4f894fbb419172f3e4abeb43b2f57c59b0fa2472`. At capture time Product main had advanced to
+`aae5d1b910b4d6a1215546aec50b35b61dc1f79b`. A direct compare showed the intervening changes were
+limited to capability/VexLogger paths; none of the legal-relevant paths below changed. These
+observations are therefore materially current to the capture revision for the named paths.
+
+### Product license / legal surface
+
+- Root `LICENSE` is MIT for VexLife-Prod.
+- The repository tree scan found no Product-root `NOTICE`, `THIRD_PARTY_NOTICES`, Privacy Policy,
+  Terms/EULA or consolidated legal manifest.
+- Absence from this repository is **not** proof that no external policy or agreement exists. It means
+  the released Product source does not currently expose one canonical legal/distribution surface.
+
+### Kokoro Speech
+
+Current source:
+`src/commonMain/kotlin/vexlife/web/VexLifeWebP1RuntimeArtifacts.kt`
+
+It dynamically loads:
+
+```text
+https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/+esm
+model = onnx-community/Kokoro-82M-v1.0-ONNX
+```
+
+Research performed during the review found:
+
+- `kokoro-js@1.2.1` declares Apache-2.0;
+- it depends on `phonemizer`;
+- the inspected `phonemizer` package declares Apache-2.0 but contains an eSpeak-NG worker/data
+  payload;
+- upstream eSpeak-NG is GPL-licensed.
+
+**Unresolved:** the legal effect of VexLife dynamically loading this dependency graph from a CDN,
+including whether/how GPL obligations attach to this distribution/integration shape.
+
+Do **not** promote this unresolved edge into either of these claims without qualified analysis:
+
+```text
+"Kokoro is Apache, therefore everything is resolved."
+"eSpeak is GPL, therefore VexLife must become GPL."
+```
+
+Also resolve exact Kokoro module/model revision/hash provenance rather than relying only on a model
+repository name.
+
+### Whisper / Local ASR
+
+Current sources include:
+
+- `src/jvmMain/kotlin/vexlife/localasr/VexLifeLocalAsrArtifacts.kt`
+- `src/jvmMain/kotlin/vexlife/localasr/VexLifeLocalAsr*ProviderRealization.kt`
+- `build.gradle.kts`
+
+Observed:
+
+- Whisper model downloads are size/SHA-bound.
+- Mac private-image formation builds pinned `whisper.cpp` source and copies its upstream license as
+  `LICENSE.whisper.cpp`.
+- Windows downloads a pinned `whisper.cpp` release archive.
+
+This looks materially better grounded than Kokoro. Remaining work is Product-level notice convergence
+and exact released-artifact verification, not an assumption that Whisper itself is a blocker.
+
+### Local / imported models
+
+Current sources include:
+
+- `src/commonMain/kotlin/vexlife/model/heretic/HereticModelCatalog.kt`
+- `src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt`
+- `src/commonMain/kotlin/vexlife/model/heretic/HereticModelImport.kt`
+
+Observed:
+
+- Product-curated Heretic models carry provider repository/revision/license metadata.
+- User-imported Hugging Face models must expose a nonblank provider-published license before import is
+  accepted.
+- Current import admission establishes **license presence**, not a Product-owned determination that
+  every possible provider license permits every commercial/distribution/use case.
+
+Future resolution should distinguish Product-curated acquisition from user-selected third-party model
+use instead of pretending VexGPT can certify the entire Hugging Face ecosystem.
+
+### BGE-M3 / Python / MLX / native runtime dependencies
+
+Current sources contain exact BGE-M3 revision/artifact identity and hash-locked Python environment
+formation, plus mlx-lm installation reports and exact `uv` acquisition.
+
+The useful existing truth is distributed across the rightful owners. Do not create another manually
+maintained dependency registry. Derive the legal/distribution projection from those owners.
+
+### Bundled Java runtime
+
+`build.gradle.kts` forms a private Java 21 runtime through `jlink`.
+
+Observed at capture:
+
+- Java language/toolchain version is constrained to 21;
+- no JDK vendor is pinned in that toolchain selection;
+- the resulting runtime is part of the distributed private service image.
+
+Resolve exact JDK distribution/vendor/build provenance and required notices for release rather than
+letting legal provenance depend on whichever eligible JDK 21 toolchain Gradle selects.
+
+### Partner / external inference
+
+Current source explicitly supports built-in Partner provider topology for:
+
+```text
+OpenAI    -> https://api.openai.com
+Anthropic -> https://api.anthropic.com
+Kimi      -> https://api.moonshot.ai
+```
+
+Credentials are deliberately kept behind protected host custody, but selected prompt/context content
+necessarily crosses the local boundary when a person selects an external inference provider.
+
+Privacy/Terms UX should therefore distinguish:
+
+```text
+Vex-owned local state
+!=
+content deliberately sent to the selected external provider
+```
+
+Provider-specific current terms/privacy obligations must be reverified at implementation time.
+
+## California companion-chatbot question
+
+External legal research during the review identified California Business and Professions Code §22602
+as presently relevant to companion-chatbot operators.
+
+Official/current source to reverify before implementation:
+
+`https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22602.`
+
+The reviewed statutory wording includes the trigger where a user **"expresses suicidal ideation,
+suicide, or self-harm."**
+
+Important interpretation boundary preserved from this review:
+
+```text
+STATUTORY EXPRESSED SELF-HARM / SUICIDE MEANING
+!=
+AUTOMATIC INFERENCE FROM SADNESS, DEBT FEAR, GRIEF, SPIRITUAL QUESTIONING OR DARK LANGUAGE
+```
+
+That distinction does **not** settle every edge. "Expressed" also should not be reduced to one magic
+keyword list; meaning can be explicit without using a predetermined phrase.
+
+Still unresolved and requiring current legal interpretation:
+
+- whether VexLife's exact present Product experience is within the statutory "companion chatbot"
+  definition and which exclusions, if any, apply;
+- the exact protocol/disclosure/minor-facing duties applicable to the way VexLife is distributed and
+  used;
+- any later California/federal/other-jurisdiction requirements that became current after this
+  capture.
+
+Do not use an old chat summary as the legal source. Re-read current law when this child work becomes
+active.
+
+## Captured work decomposition
+
+Canonical Work parent:
+
+`work.vexlife.new-beginnings.public-trust-distribution-readiness`
+
+Captured children:
+
+1. `...companion-safety-boundary`
+   - establish current legal classification/requirements;
+   - design the smallest continuity-preserving safety relationship;
+   - preserve Foundation/Conversation/Memory/context unless a verified requirement actually conflicts.
+
+2. `...kokoro-license-boundary`
+   - trace exact Kokoro/phonemizer/eSpeak bytes and licenses;
+   - resolve dynamic-load/distribution obligations;
+   - pin exact module/model provenance.
+
+3. `...third-party-distribution-truth`
+   - derive one release legal/component projection from existing Product owners;
+   - cover bundled, Product-downloaded, user-supplied and remote-service relationships;
+   - include notices/JDK provenance without creating a second dependency truth store.
+
+4. `...privacy-provider-disclosure`
+   - make local custody vs selected external-provider transmission understandable;
+   - resolve Product Privacy/Terms/AI disclosure surfaces;
+   - preserve third-party/provider terms as their own authority.
+
+All are **captured, not implementation-authorized** by this continuity entry.
+
+## Why no separate Legal Project yet
+
+VexWork Projects are for coherent outcome grouping when the grouping itself earns durable value.
+This concern is presently part of VexLife New Beginnings and public release readiness.
+
+Do not form a cross-product `Legal` Project merely because legal questions exist. Form one later only
+if multiple products/owners create a recurring cross-product work-navigation need that the existing
+Projects cannot carry.
+
+## Next successor entry
+
+A future instance continuing this work should:
+
+1. start from this file and the four WorkRefs above;
+2. re-ground current VexLife-Prod main and compare the named legal-relevant paths;
+3. reverify current law and third-party license/source terms before making a legal conclusion;
+4. keep **observed fact / legal interpretation / human-protected design intention / proposed
+   implementation** distinct;
+5. activate only the smallest child needed for the next real release/product decision;
+6. do not stall unrelated VexLife construction merely because the captured outcome remains open.
+
+```text
+CAPTURED LEGAL RESOLUTION
+!= WHOLE PRODUCT BLOCKED
+
+UNKNOWN
+-> holds the dependent release/effect decision
+-> does not erase independent Product work
+```
+
+<!-- [VXG RealForever][VEXLIFE-PROD][LEGAL-COMPLIANCE-RESOLUTION][CAPTURE-20261202] -->
