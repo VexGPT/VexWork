@@ -194,9 +194,40 @@ OFFICIAL MAC RELEASE
 Exact candidate at this checkpoint:
 
 `github.pull.vexlife-prod.742`  
-head `6301ab40ba1a7185925e701926bbe381e7a214bd`
+head `67070fe3b19e3c25dafea38528792276acc1bac8`
 
 This candidate is still **DRAFT**. Do not describe it as merged or release-proved.
+
+#### Current 2026 known-minor correction
+
+A later exact statute recheck found an important distinction that must survive succession.
+
+California BPC §22602(c) is already effective in 2026 for a user the operator **knows is a minor**:
+AI disclosure, a default AI/not-human + take-a-break reminder at least every three hours of continuing
+interaction, and safeguards against specified sexual content.
+
+#742 now carries the least-invasive current realization:
+
+```text
+AI identity
+-> already global/persistent
+
+three-hour AI + break reminder
+-> applied to everyone
+-> no age-surveillance owner required
+
+minor sexual-content guard
+-> applies when existing context explicitly establishes under-18 status
+-> no age inference from writing style/interests/stereotypes
+```
+
+This does **not** settle every minor/age-assurance requirement or the later Adam's Law regime.
+
+California BPC §22603 is also an explicit remaining legal-review edge before terminal statutory claims:
+annual reporting begins July 1, 2027 and the section separately says operators shall use
+evidence-based methods for measuring suicidal ideation. Do not invent a clinical screener merely to
+make this Work item look complete; reverify the clause with qualified legal/clinical interpretation
+and then bind the smallest rightful Product relationship.
 
 #### Current honest holds
 
