@@ -194,7 +194,7 @@ OFFICIAL MAC RELEASE
 Exact candidate at this checkpoint:
 
 `github.pull.vexlife-prod.742`  
-head `67070fe3b19e3c25dafea38528792276acc1bac8`
+head `ff7816461899bc7432283348b57f18a05a568f10`
 
 This candidate is still **DRAFT**. Do not describe it as merged or release-proved.
 
