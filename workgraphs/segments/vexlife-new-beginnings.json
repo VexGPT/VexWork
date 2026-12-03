@@ -1063,13 +1063,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-03T00:00:01.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.outcome",
       "label": "VexLife public trust + legal compliance resolution",
       "purpose": "Preserve VexLife's intended human relationship while resolving the legal, licensing, privacy and public-distribution boundaries that became concrete in the 2026-12-02 audit. Keep observed Product facts, legal interpretation, unresolved counsel questions and human-protected Vex design intentions distinct; compliance must constrain only the effects it rightfully owns and must not silently become Vex's Foundation, Conversation, Memory or relationship owner.",
       "workClass": "OUTCOME",
-      "state": "CAPTURED",
+      "state": "RUNNING",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1079,10 +1079,12 @@
       "sourceRefs": [
         "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
         "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
-        "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b"
+        "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
       ],
-      "authorityDisposition": "NO_AUTHORITY",
-      "effectDisposition": "NO_EFFECTS"
+      "authorityDisposition": "AUTHORIZED_BOUNDED",
+      "effectDisposition": "EFFECTS_BOUND"
     },
     {
       "schemaVersion": "vexwork.work-item/v1",
@@ -1090,13 +1092,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-03T00:00:01.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve companion safety obligations without replacing Vex's relationship",
       "purpose": "Reverify the current legal classification and exact companion-chatbot/safety obligations that apply to VexLife, then form the smallest Product relationship that satisfies verified requirements while preserving Vex's existing Foundation, Conversation, Memory and context. Preserve the audit distinction GENERALIZED_DISTRESS != EXPRESSED_SUICIDAL_OR_SELF_HARM_MEANING and do not reduce explicit meaning to a magic keyword list.",
       "workClass": "TASK",
-      "state": "CAPTURED",
+      "state": "READY",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1107,10 +1109,12 @@
         "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
         "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
         "repo.vexlife-prod:docs/foundation/FOUNDATIONAL-FIELD.md",
-        "repo.vexlife-prod:docs/foundation/DIRECT-PERSONAL-COMPANION.md"
+        "repo.vexlife-prod:docs/foundation/DIRECT-PERSONAL-COMPANION.md",
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
       ],
-      "authorityDisposition": "NO_AUTHORITY",
-      "effectDisposition": "NO_EFFECTS"
+      "authorityDisposition": "AUTHORIZED_BOUNDED",
+      "effectDisposition": "EFFECTS_BOUND"
     },
     {
       "schemaVersion": "vexwork.work-item/v1",
@@ -1118,13 +1122,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-03T00:00:01.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.kokoro-license-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve Kokoro / phonemizer / eSpeak distribution-license boundary",
       "purpose": "Trace the exact Kokoro browser module, model and transitive phonemizer/eSpeak bytes and licenses; determine the legal effect of VexLife's dynamic CDN loading/distribution shape; and pin exact module/model provenance. Preserve the unresolved state: neither 'Kokoro is Apache so everything is resolved' nor 'eSpeak is GPL so VexLife must become GPL' has been established.",
       "workClass": "TASK",
-      "state": "CAPTURED",
+      "state": "READY",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1135,10 +1139,12 @@
         "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
         "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
         "github.pull.vexlife-prod.128",
-        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/web/VexLifeWebP1RuntimeArtifacts.kt"
+        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/web/VexLifeWebP1RuntimeArtifacts.kt",
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
       ],
-      "authorityDisposition": "NO_AUTHORITY",
-      "effectDisposition": "NO_EFFECTS"
+      "authorityDisposition": "AUTHORIZED_BOUNDED",
+      "effectDisposition": "EFFECTS_BOUND"
     },
     {
       "schemaVersion": "vexwork.work-item/v1",
@@ -1146,13 +1152,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-03T00:00:01.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Derive third-party distribution truth from existing Product owners",
       "purpose": "Derive one release-facing component/legal projection from existing artifact, model, runtime and package owners rather than create a second hand-maintained dependency registry. Distinguish bundled, Product-downloaded, user-supplied and remote-service relationships; converge required licenses/notices and exact JDK runtime provenance into released-artifact proof.",
       "workClass": "TASK",
-      "state": "CAPTURED",
+      "state": "READY",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1165,10 +1171,12 @@
         "repo.vexlife-prod:build.gradle.kts",
         "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/localasr/VexLifeLocalAsrArtifacts.kt",
         "repo.vexlife-prod:src/commonMain/kotlin/vexlife/model/heretic/HereticModelCatalog.kt",
-        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt"
+        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt",
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
       ],
-      "authorityDisposition": "NO_AUTHORITY",
-      "effectDisposition": "NO_EFFECTS"
+      "authorityDisposition": "AUTHORIZED_BOUNDED",
+      "effectDisposition": "EFFECTS_BOUND"
     },
     {
       "schemaVersion": "vexwork.work-item/v1",
@@ -1176,13 +1184,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-02T23:33:00.000Z",
+      "updatedAt": "2026-12-03T00:00:01.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Make local custody and selected external-provider boundaries truthful",
       "purpose": "Resolve the Product Privacy/Terms/AI-disclosure surface so VexLife can truthfully distinguish Vex-owned local state from content deliberately sent through a user-selected Partner provider, while keeping provider terms and user-selected third-party model licenses under their rightful authorities.",
       "workClass": "TASK",
-      "state": "CAPTURED",
+      "state": "READY",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1194,10 +1202,40 @@
         "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
         "repo.vexlife-prod:docs/foundation/PARTNER-INFERENCE.md",
         "repo.vexlife-prod:src/commonMain/kotlin/vexlife/partner/VexLifePartnerProviderCatalog.kt",
-        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt"
+        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt",
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
       ],
-      "authorityDisposition": "NO_AUTHORITY",
-      "effectDisposition": "NO_EFFECTS"
+      "authorityDisposition": "AUTHORIZED_BOUNDED",
+      "effectDisposition": "EFFECTS_BOUND"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workDisposition": "ACTIVE",
+      "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+      "nextProcessRefs": [],
+      "createdAt": "2026-12-03T00:00:01.000Z",
+      "updatedAt": "2026-12-03T00:00:01.000Z",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
+      "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "label": "Preserve local ownership while making VexGPT support easy to reach",
+      "purpose": "Make the official VexLife distribution remain independently usable on a person's own computer while VexGPT support stays optional and easy to reach. Define official-vs-community distribution identity, self-help/local documentation, human-approved diagnostic sharing, and the support boundary without creating always-on telemetry or making a support subscription a runtime dependency.",
+      "workClass": "TASK",
+      "state": "RUNNING",
+      "priorityClass": "HIGH",
+      "dependencyRefs": [],
+      "repositoryRefs": [
+        "repo.vexwork",
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4",
+        "repo.vexlife-prod:README.md"
+      ],
+      "authorityDisposition": "AUTHORIZED_BOUNDED",
+      "effectDisposition": "EFFECTS_BOUND"
     }
   ],
   "transitions": [
@@ -1849,6 +1887,287 @@
         "github.commit.vexlife-prod.27617e4b67753ecc3f3beb22871927210d25820a"
       ],
       "createdAt": "2026-11-21T16:58:00.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.captured-decomposed.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "priorState": "CAPTURED",
+      "nextState": "DECOMPOSED",
+      "reason": "Victor accepted the local-first/open-source + optional-support direction and confirmed that the previously captured legal/compliance edges should be carried durably rather than reconstructed from chat. The parent outcome is now explicitly decomposed into bounded safety, license, distribution-truth, privacy/provider and support-topology children.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md",
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.decomposed-plan-validated.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "priorState": "DECOMPOSED",
+      "nextState": "PLAN_VALIDATED",
+      "reason": "The human-approved plan is to keep VexLife locally usable without paid support, make external connections deliberate and visible, make official-release responsibilities release-owned, preserve Vex continuity, and automate routine readiness checks from existing Product owners instead of making Victor the recurring compliance operator.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.plan-validated-ready.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "priorState": "PLAN_VALIDATED",
+      "nextState": "READY",
+      "reason": "Victor delegated bounded continuation for ordinary investigation, implementation, proof and currentization. The outcome may proceed without repeated authorization while preserving target-repository ownership and returning genuine human-only choices.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.ready-running.delegated-continuation-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
+      "priorState": "READY",
+      "nextState": "RUNNING",
+      "reason": "Begin the delegated public-trust/distribution-readiness trajectory by forming the local-first support boundary as the next grounded child while the other verified legal/license/privacy children remain ready for their own current-source descent.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.companion-safety-boundary.captured-decomposed.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
+      "priorState": "CAPTURED",
+      "nextState": "DECOMPOSED",
+      "reason": "Victor accepted this previously captured edge as part of the coherent public-trust/distribution-readiness outcome. Preserve the child boundary rather than collapsing it into generic legal work.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.companion-safety-boundary.decomposed-plan-validated.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
+      "priorState": "DECOMPOSED",
+      "nextState": "PLAN_VALIDATED",
+      "reason": "The child may be resolved through current source/law/provider evidence and the smallest rightful Product implementation, with no capability removal unless the verified boundary actually requires it or no compliant realization preserves the intended meaning.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.companion-safety-boundary.plan-validated-ready.delegated-continuation-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
+      "priorState": "PLAN_VALIDATED",
+      "nextState": "READY",
+      "reason": "Bounded continuation is authorized. Exact Product authoring still requires current target-repository ownership/currentness; legal conclusions remain evidence-bound rather than assumed.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.kokoro-license-boundary.captured-decomposed.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.kokoro-license-boundary",
+      "priorState": "CAPTURED",
+      "nextState": "DECOMPOSED",
+      "reason": "Victor accepted this previously captured edge as part of the coherent public-trust/distribution-readiness outcome. Preserve the child boundary rather than collapsing it into generic legal work.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.kokoro-license-boundary.decomposed-plan-validated.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.kokoro-license-boundary",
+      "priorState": "DECOMPOSED",
+      "nextState": "PLAN_VALIDATED",
+      "reason": "The child may be resolved through current source/law/provider evidence and the smallest rightful Product implementation, with no capability removal unless the verified boundary actually requires it or no compliant realization preserves the intended meaning.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.kokoro-license-boundary.plan-validated-ready.delegated-continuation-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.kokoro-license-boundary",
+      "priorState": "PLAN_VALIDATED",
+      "nextState": "READY",
+      "reason": "Bounded continuation is authorized. Exact Product authoring still requires current target-repository ownership/currentness; legal conclusions remain evidence-bound rather than assumed.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.third-party-distribution-truth.captured-decomposed.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
+      "priorState": "CAPTURED",
+      "nextState": "DECOMPOSED",
+      "reason": "Victor accepted this previously captured edge as part of the coherent public-trust/distribution-readiness outcome. Preserve the child boundary rather than collapsing it into generic legal work.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.third-party-distribution-truth.decomposed-plan-validated.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
+      "priorState": "DECOMPOSED",
+      "nextState": "PLAN_VALIDATED",
+      "reason": "The child may be resolved through current source/law/provider evidence and the smallest rightful Product implementation, with no capability removal unless the verified boundary actually requires it or no compliant realization preserves the intended meaning.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.third-party-distribution-truth.plan-validated-ready.delegated-continuation-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
+      "priorState": "PLAN_VALIDATED",
+      "nextState": "READY",
+      "reason": "Bounded continuation is authorized. Exact Product authoring still requires current target-repository ownership/currentness; legal conclusions remain evidence-bound rather than assumed.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.privacy-provider-disclosure.captured-decomposed.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
+      "priorState": "CAPTURED",
+      "nextState": "DECOMPOSED",
+      "reason": "Victor accepted this previously captured edge as part of the coherent public-trust/distribution-readiness outcome. Preserve the child boundary rather than collapsing it into generic legal work.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.privacy-provider-disclosure.decomposed-plan-validated.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
+      "priorState": "DECOMPOSED",
+      "nextState": "PLAN_VALIDATED",
+      "reason": "The child may be resolved through current source/law/provider evidence and the smallest rightful Product implementation, with no capability removal unless the verified boundary actually requires it or no compliant realization preserves the intended meaning.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.privacy-provider-disclosure.plan-validated-ready.delegated-continuation-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
+      "priorState": "PLAN_VALIDATED",
+      "nextState": "READY",
+      "reason": "Bounded continuation is authorized. Exact Product authoring still requires current target-repository ownership/currentness; legal conclusions remain evidence-bound rather than assumed.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.local-first-support.captured-decomposed.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
+      "priorState": "CAPTURED",
+      "nextState": "DECOMPOSED",
+      "reason": "Victor explicitly chose the local-product / optional-support shape: VexLife should remain independently usable on the person's computer while VexGPT support is available when wanted.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.local-first-support.decomposed-plan-validated.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
+      "priorState": "DECOMPOSED",
+      "nextState": "PLAN_VALIDATED",
+      "reason": "The support boundary is decomposed into official-vs-community identity, self-help/local docs, local diagnostic preparation with human review, explicit sharing, and optional contact with VexGPT. Always-on telemetry and support-gated runtime continuity are outside the intended Product.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.local-first-support.plan-validated-ready.human-direction-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
+      "priorState": "PLAN_VALIDATED",
+      "nextState": "READY",
+      "reason": "Victor authorized ordinary engineering continuation of this support/distribution boundary subject to current VexLife-Prod source ownership and proof.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.local-first-support.ready-running.delegated-continuation-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
+      "priorState": "READY",
+      "nextState": "RUNNING",
+      "reason": "Start by grounding current VexLife-Prod release/help/support/distribution source so the smallest rightful Product owner can carry the accepted local-first and optional-support meaning.",
+      "actorRef": "actor.victor.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
+        "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
+      ],
+      "createdAt": "2026-12-03T00:00:01.000Z"
     }
   ],
   "sourceRefs": [
