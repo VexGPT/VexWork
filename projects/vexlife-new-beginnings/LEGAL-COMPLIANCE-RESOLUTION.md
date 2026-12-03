@@ -679,7 +679,7 @@ Captured children:
    - resolve Product Privacy/Terms/AI disclosure surfaces;
    - preserve third-party/provider terms as their own authority.
 
-All are **captured, not implementation-authorized** by this continuity entry.
+At the initial capture checkpoint these children were **CAPTURED / NO_AUTHORITY / NO_EFFECTS**. That historical state was later superseded by Victor's explicit bounded delegation under **Human decision — local product, optional support, delegated completion**. Current authority/state must be read from the live VexWork segment, not inferred from this initial-capture sentence.
 
 ## Why no separate Legal Project yet
 
@@ -694,7 +694,7 @@ Projects cannot carry.
 
 A future instance continuing this work should:
 
-1. start from this file and the four WorkRefs above;
+1. start from this file and the live `work.vexlife.new-beginnings.public-trust-distribution-readiness` parent + children in the New Beginnings segment;
 2. re-ground current VexLife-Prod main and compare the named legal-relevant paths;
 3. reverify current law and third-party license/source terms before making a legal conclusion;
 4. keep **observed fact / legal interpretation / human-protected design intention / proposed
