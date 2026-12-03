@@ -194,7 +194,7 @@ OFFICIAL MAC RELEASE
 Exact candidate at this checkpoint:
 
 `github.pull.vexlife-prod.742`  
-head `ff7816461899bc7432283348b57f18a05a568f10`
+head `986f9959d5ab7e26099f674abfa6d2237cdef6ef`
 
 This candidate is still **DRAFT**. Do not describe it as merged or release-proved.
 
@@ -235,6 +235,27 @@ annual reporting begins July 1, 2027 and the section separately says operators s
 evidence-based methods for measuring suicidal ideation. Do not invent a clinical screener merely to
 make this Work item look complete; reverify the clause with qualified legal/clinical interpretation
 and then bind the smallest rightful Product relationship.
+
+#### 2027 currentization warning
+
+The universal three-hour AI/break reminder in #742 is deliberately a **2026 current-law realization**,
+not permanent Product law.
+
+SB 1119 (Chapter 190, Statutes of 2026) amends §22602 and removes the current subdivision (c) structure
+when the non-urgency amendment becomes effective in 2027; the broader Adam's Law child-safety
+requirements have their own operative dates, including major §21812/§21813 duties on July 1, 2027.
+
+Therefore:
+
+```text
+CURRENT 2026 THREE-HOUR REMINDER
+!= PERMANENT VEX IDENTITY
+!= PERMANENT LEGAL REQUIREMENT
+```
+
+A successor crossing the 2027 law change must re-read current statute and either remove, retain as a
+deliberate Product choice, or replace that presentation relationship under the then-current child
+safety owner. Do not leave it forever merely because it once satisfied 2026 law.
 
 #### Current honest holds
 
