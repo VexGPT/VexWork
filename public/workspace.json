@@ -31927,6 +31927,36 @@
   "parkingLot": {
     "items": [
       {
+        "workRef": "work.vexlife-prod.safe-write-body-custody",
+        "label": "Keep workspace file-version custody in the body",
+        "purpose": "Preserve the later safe-write reliability improvement: keep exact observed file-version custody in the Product body so stale-write protection does not depend on the selected model reproducing an expectedSha256 token; revisit only when workspace mutation or builder autonomy returns to foreground.",
+        "workClass": "POTENTIAL",
+        "state": "CAPTURED",
+        "workDisposition": "PARKED",
+        "priorityClass": "LOW",
+        "parentWorkRefOrNull": null,
+        "childWorkRefs": [],
+        "dependencyRefs": [],
+        "repositoryRefs": [
+          "repo.vexlife-prod"
+        ],
+        "sourceRefs": [
+          "github.issue.vexwork.456",
+          "github.pull.vexlife-prod.753",
+          "github.issue.vexwork.447",
+          "github.pull.vexlife-prod.760",
+          "docs/process/CAPTURE-DISCOVERED-WORK.md"
+        ],
+        "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+        "nextProcessRefs": [],
+        "authorityDisposition": "NO_AUTHORITY",
+        "effectDisposition": "NO_EFFECTS",
+        "createdAt": "2026-12-03T18:16:13.000Z",
+        "updatedAt": "2026-12-03T18:16:13.000Z",
+        "transitionHistory": [],
+        "graphRef": "workgraph.vexwork.foundation"
+      },
+      {
         "workRef": "work.vexlife.memory-depth-exploration.long-horizon-memory-expansion.physical-shard-adapter",
         "label": "Potential — physical shard-manifest / partition adapter when measured pressure earns it",
         "purpose": "If five-year proof shows filesystem-directory, append/validation, backup or recovery pressure that the derived index alone does not solve, implement the accepted SHARD_MANIFEST relationship so stable object identity survives relocation/split/compaction. Choose physical partitioning from measured owner behavior; DAY/CONTEXT/RELATIONSHIP/SEARCH shards remain logical many-to-many views and directory neatness alone does not justify migration.",

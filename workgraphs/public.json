@@ -29,6 +29,7 @@
     "work.vexboard.projection-consolidation.outcome",
     "work.vexlife-android.current-state-refinement.outcome",
     "work.vexlife-prod.end-to-end-tests.outcome",
+    "work.vexlife-prod.safe-write-body-custody",
     "work.vexlife.application-level-settings.outcome",
     "work.vexlife.local-voice-input.outcome",
     "work.vexlife.memory-depth-exploration.outcome",
@@ -8303,6 +8304,34 @@
       "nextProcessRefs": [],
       "createdAt": "2026-11-18T14:27:00.000Z",
       "updatedAt": "2026-11-20T08:14:00.003Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workRef": "work.vexlife-prod.safe-write-body-custody",
+      "parentWorkRefOrNull": null,
+      "label": "Keep workspace file-version custody in the body",
+      "purpose": "Preserve the later safe-write reliability improvement: keep exact observed file-version custody in the Product body so stale-write protection does not depend on the selected model reproducing an expectedSha256 token; revisit only when workspace mutation or builder autonomy returns to foreground.",
+      "workClass": "POTENTIAL",
+      "state": "CAPTURED",
+      "priorityClass": "LOW",
+      "dependencyRefs": [],
+      "repositoryRefs": [
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "github.issue.vexwork.456",
+        "github.pull.vexlife-prod.753",
+        "github.issue.vexwork.447",
+        "github.pull.vexlife-prod.760",
+        "docs/process/CAPTURE-DISCOVERED-WORK.md"
+      ],
+      "authorityDisposition": "NO_AUTHORITY",
+      "effectDisposition": "NO_EFFECTS",
+      "createdAt": "2026-12-03T18:16:13.000Z",
+      "updatedAt": "2026-12-03T18:16:13.000Z",
+      "workDisposition": "PARKED",
+      "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
+      "nextProcessRefs": []
     },
     {
       "schemaVersion": "vexwork.work-item/v1",
