@@ -1063,7 +1063,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:28:04.000Z",
+      "updatedAt": "2026-12-03T00:31:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.outcome",
       "label": "VexLife public trust + legal compliance resolution",
@@ -1084,7 +1084,8 @@
         "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4",
         "github.pull.vexlife-prod.742",
         "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
-        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8"
+        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
+        "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1095,7 +1096,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:28:04.000Z",
+      "updatedAt": "2026-12-03T00:31:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve companion safety obligations without replacing Vex's relationship",
@@ -1120,7 +1121,8 @@
         "repo.vexlife-prod:docs/foundation/COMPANION-SAFETY.md",
         "repo.vexlife-prod:src/commonMain/kotlin/vexlife/safety/VexLifeCompanionSafetyPolicy.kt",
         "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/companion/DirectPromptContext.kt",
-        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8"
+        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
+        "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1131,7 +1133,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:28:04.000Z",
+      "updatedAt": "2026-12-03T00:31:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.kokoro-license-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve Kokoro / phonemizer / eSpeak distribution-license boundary",
@@ -1161,7 +1163,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:28:04.000Z",
+      "updatedAt": "2026-12-03T00:31:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Derive third-party distribution truth from existing Product owners",
@@ -1188,7 +1190,8 @@
         "repo.vexlife-prod:tools/legal/generate-third-party-notices.sh",
         "repo.vexlife-prod:tools/release/prove-mac-candidate.sh",
         "repo.vexlife-prod:tools/release/publish-mac-release.sh",
-        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8"
+        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
+        "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1199,7 +1202,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:28:04.000Z",
+      "updatedAt": "2026-12-03T00:31:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Make local custody and selected external-provider boundaries truthful",
@@ -1224,7 +1227,8 @@
         "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
         "repo.vexlife-prod:site/legal.html",
         "repo.vexlife-prod:localization/strings/source/workspace.json",
-        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8"
+        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
+        "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1235,7 +1239,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-03T00:00:01.000Z",
-      "updatedAt": "2026-12-03T00:28:04.000Z",
+      "updatedAt": "2026-12-03T00:31:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Preserve local ownership while making VexGPT support easy to reach",
@@ -1260,7 +1264,8 @@
         "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
         "repo.vexlife-prod:site/legal.html",
         "repo.vexlife-prod:src/commonMain/kotlin/vexlife/web/VexLifeWebP1ExperienceMarkup.kt",
-        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8"
+        "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
+        "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
