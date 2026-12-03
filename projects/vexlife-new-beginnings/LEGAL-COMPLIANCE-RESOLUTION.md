@@ -55,6 +55,118 @@ This is a **Product design invariant supplied by the human**, not a claim about 
 legally requires. If later verified law actually requires a stronger behavior, preserve the conflict
 explicitly and resolve it rather than silently rewriting either side.
 
+## Human decision — local product, optional support, delegated completion
+
+On 2026-12-02 Victor accepted the following Product direction and delegated bounded continuation of this
+outcome so future workers do not need to return merely to ask permission to investigate, implement,
+test, review, currentize and continue ordinary necessities.
+
+### Product promise
+
+```text
+VexLife
+-> runs locally on the person's own computer
+-> remains usable without a VexGPT support subscription
+-> keeps Conversation / Memory / local models local by default
+-> does not require VexGPT to continuously possess the person's Vex
+-> connects to external providers only through deliberate human choice
+-> makes the local -> external-provider boundary understandable
+-> offers VexGPT support as an optional relationship, not a runtime dependency
+```
+
+The official VexGPT release owns the responsibilities that come with VexGPT choosing to distribute and
+represent that release: applicable notices, provenance, truthful Product disclosures, bounded safety
+behavior, release verification, and the support boundary VexGPT actually promises.
+
+Community/self-managed use remains distinct:
+
+```text
+OPEN SOURCE
+!= VEXGPT OPERATES EVERY FORK
+
+OFFICIAL VEXLIFE RELEASE
+!= EVERY DOWNSTREAM MODIFICATION
+
+OPTIONAL SUPPORT
+!= ALWAYS-ON TELEMETRY
+
+NO SUPPORT SUBSCRIPTION
+!= VEX STOPS WORKING
+```
+
+### Support expression
+
+The intended support surface is deliberately simple:
+
+```text
+Help & Support
+
+self-help / local docs
+OR
+prepare support request locally
+  -> show the human what diagnostic material would be shared
+  -> human chooses what to share
+  -> contact VexGPT
+```
+
+Do not introduce hidden support surveillance merely because support is offered.
+
+### Delegated execution posture
+
+Within this bounded outcome, a future worker may continue:
+
+```text
+ground current source / law / provider terms
+-> investigate
+-> propose the smallest rightful implementation
+-> author only after target-repository currentness and ownership are established
+-> test / review / prove
+-> update VexWork currentness
+-> continue the next unresolved edge
+```
+
+Routine engineering/legal-research continuation does not require Victor to re-authorize every step.
+
+Return to Victor for a genuine human choice, including at minimum:
+
+- whether VexLife intentionally offers a child expression rather than remaining adult-first while that
+  experience is designed;
+- a material change to what VexGPT promises as paid/official support;
+- an unresolved license or legal tradeoff where two compliant Product meanings remain and the choice
+  changes what Victor intends to give people;
+- any effect whose required authority is human-only or whose current source owner explicitly requires
+  human acceptance.
+
+This delegation does **not** authorize a worker to invent legal conclusions, ignore current law,
+override target-repository coordination, remove capabilities merely because a legal question exists,
+or make a safety mechanism the semantic owner of Vex.
+
+### Release operating principle
+
+```text
+OFFICIAL VEXLIFE CANDIDATE
+-> Public Trust + Distribution Readiness
+
+1. applicable dependency/license relationships resolved?
+2. required notices/provenance present?
+3. local vs external data boundaries truthful?
+4. applicable safety behavior present?
+5. supported-age expression truthful?
+6. support boundary truthful?
+
+PASS
+-> official release may proceed on this dimension
+
+FAIL / UNKNOWN
+-> hold only the dependent release/effect edge
+-> repair the exact failed relationship
+-> do not globally diminish unrelated Vex capability
+```
+
+The desired long-term shape is for these checks to derive from existing Product owners and become as
+automatic as the source permits, so Victor is not the recurring human dependency for routine
+compliance bookkeeping.
+
 ## Product facts observed
 
 The original source review inspected VexLife-Prod main at
