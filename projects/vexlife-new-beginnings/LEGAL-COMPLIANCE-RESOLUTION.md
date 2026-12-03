@@ -141,6 +141,21 @@ This delegation does **not** authorize a worker to invent legal conclusions, ign
 override target-repository coordination, remove capabilities merely because a legal question exists,
 or make a safety mechanism the semantic owner of Vex.
 
+### Current Product realization
+
+The first Product-source consumer is now formed as VexLife-Prod PR #741:
+
+```text
+github.pull.vexlife-prod.741
+-> docs/foundation/LOCAL-FIRST-DISTRIBUTION-SUPPORT.md
+-> docs/foundation/INDEX.md route
+```
+
+That candidate owns only the stable Product promise and owner map. It intentionally does not mutate
+Diagnostics, release mechanics, the live Settings/Screen Lens, Partner inference, payment/account
+systems, or legal/safety behavior. Those consumers remain separate so active source custody is not
+collapsed into one legal-themed PR.
+
 ### Release operating principle
 
 ```text
