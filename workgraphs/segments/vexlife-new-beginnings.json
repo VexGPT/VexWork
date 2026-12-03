@@ -1063,11 +1063,11 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T02:02:00.000Z",
+      "updatedAt": "2026-12-03T02:08:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.outcome",
       "label": "VexLife public trust + legal compliance resolution",
-      "purpose": "Complete the current VexLife public-trust/distribution release dimension while preserving VexArchitecture ownership: public disclosure, local/external-provider truth, release notices/provenance, optional support, body-owned companion-safety notice meaning, separate response-content prevention, and exact release proof. The current #742 candidate is source-isolated from parallel working-continuity #743; compliance must not become Foundation, Conversation, Memory, provider, continuity, or generic Legal semantic truth.",
+      "purpose": "Complete the current VexLife public-trust/distribution release dimension while preserving VexArchitecture ownership: public disclosure, local/external-provider truth, release notices/provenance, optional support, body-owned companion-safety notice meaning, separate response-content prevention, and exact release proof. The current #742 candidate is source-isolated from the working-continuity bytes accepted to main through #743; compliance must not become Foundation, Conversation, Memory, provider, continuity, or generic Legal semantic truth.",
       "workClass": "OUTCOME",
       "state": "RUNNING",
       "priorityClass": "HIGH",
@@ -1093,7 +1093,9 @@
         "github.commit.vexlife-prod.6a99c50b54d98b3cc693ad5ee22042f9ebdce875",
         "github.pull.vexlife-prod.742.comment.7364969111",
         "github.pull.vexlife-prod.743.comment.7364969661",
-        "github.commit.vexwork.a6d2dfe4576ab8738f79c018c461c310dd591836"
+        "github.commit.vexwork.a6d2dfe4576ab8738f79c018c461c310dd591836",
+        "github.merge.vexlife-prod.743.74be3a5e4bd323fc82db1978f8b9bedf8f6ea1d0",
+        "github.commit.vexlife-prod.74be3a5e4bd323fc82db1978f8b9bedf8f6ea1d0"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1104,11 +1106,11 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T02:02:00.000Z",
+      "updatedAt": "2026-12-03T02:08:00.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve companion safety obligations without replacing Vex's relationship",
-      "purpose": "Carry the smallest current companion-safety relationship without replacing Vex: VexLifeCompanionSafetyFamily owns body-side meaning for one exact current human request and may project one request-bound passive VexLifeTurnNotice while the ordinary Conversation/Vex Send proceeds independently. Generalized distress/topic discussion does not become suicidal meaning; explicit current-turn ideation severity uses a C-SSRS-derived evidence basis without C-SSRS administration, clinical diagnosis, durable risk score, Store or telemetry. Response-content prevention remains a separate release edge and must not be collapsed back into DirectPromptContext. Parallel PR #743 owns working-continuity fallback and currently shares zero changed paths with #742.",
+      "purpose": "Carry the smallest current companion-safety relationship without replacing Vex: VexLifeCompanionSafetyFamily owns body-side meaning for one exact current human request and may project one request-bound passive VexLifeTurnNotice while the ordinary Conversation/Vex Send proceeds independently. Generalized distress/topic discussion does not become suicidal meaning; explicit current-turn ideation severity uses a C-SSRS-derived evidence basis without C-SSRS administration, clinical diagnosis, durable risk score, Store or telemetry. Response-content prevention remains a separate release edge and must not be collapsed back into DirectPromptContext. Working-continuity PR #743 is now merged to main at 74be3a5e4bd323fc82db1978f8b9bedf8f6ea1d0; #742 had zero changed-path overlap with its accepted source and must preserve that main input.",
       "workClass": "TASK",
       "state": "RUNNING",
       "priorityClass": "HIGH",
@@ -1140,7 +1142,9 @@
         "github.pull.vexlife-prod.743",
         "github.commit.vexlife-prod.6a99c50b54d98b3cc693ad5ee22042f9ebdce875",
         "github.pull.vexlife-prod.742.comment.7364969111",
-        "github.commit.vexwork.a6d2dfe4576ab8738f79c018c461c310dd591836"
+        "github.commit.vexwork.a6d2dfe4576ab8738f79c018c461c310dd591836",
+        "github.merge.vexlife-prod.743.74be3a5e4bd323fc82db1978f8b9bedf8f6ea1d0",
+        "github.commit.vexlife-prod.74be3a5e4bd323fc82db1978f8b9bedf8f6ea1d0"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
