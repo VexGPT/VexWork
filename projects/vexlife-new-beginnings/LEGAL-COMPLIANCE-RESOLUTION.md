@@ -223,6 +223,13 @@ minor sexual-content guard
 
 This does **not** settle every minor/age-assurance requirement or the later Adam's Law regime.
 
+**2026 → 2027 currentness boundary:** SB 1119 (Chapter 190, Statutes of 2026) amends BPC §22602
+by deleting subdivision (c). It is a non-urgency act, so the §22602(c) known-minor duties above are
+a 2026 current-law relationship, not permanent architecture. The substantive Adam's Law requirements
+in §§21812–21813 become operative July 1, 2027. #742 therefore dates the three-hour reminder rationale:
+the universal reminder may remain as a Product choice after the amendment takes effect, but a successor
+must not claim that the old §22602(c) permanently requires it.
+
 California BPC §22603 is also an explicit remaining legal-review edge before terminal statutory claims:
 annual reporting begins July 1, 2027 and the section separately says operators shall use
 evidence-based methods for measuring suicidal ideation. Do not invent a clinical screener merely to
