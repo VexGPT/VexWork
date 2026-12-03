@@ -71,17 +71,18 @@ BODY-SIDE SAFETY NOTICE
 Response-content prevention remains a separate release proof/design edge. Do not reintroduce the
 deleted giant prompt policy merely to satisfy that edge.
 
-### Parallel PR #743
+### Accepted working-continuity input — PR #743
 
-Working-continuity PR #743 is live parallel work:
+Working-continuity PR #743 merged to Product main on 2026-12-03:
 
 ```text
-#743 head 6a99c50b54d98b3cc693ad5ee22042f9ebdce875
-tree      a23075a500092b6827d9e092ae9568e80e4f3647
+#743 head    6a99c50b54d98b3cc693ad5ee22042f9ebdce875
+merge/main   74be3a5e4bd323fc82db1978f8b9bedf8f6ea1d0
+accepted tree a23075a500092b6827d9e092ae9568e80e4f3647
 ```
 
 #743 owns the request-first fallback when a whole prior turn cannot fit because the prior Vex response
-is oversized. Its changed paths are:
+is oversized. Its accepted changed paths are:
 
 ```text
 src/jvmMain/kotlin/vexlife/companion/DirectContinuityOverlapTail.kt
@@ -89,9 +90,14 @@ src/jvmMain/kotlin/vexlife/companion/DirectPromptContext.kt
 src/jvmTest/kotlin/vexlife/companion/DirectContinuityOverlapTailTest.kt
 ```
 
-#742 deliberately restored its prior edits out of that surface. Current GitHub changed-path
-intersection between #742 and #743 is **empty**. This is a source-level coordination invariant:
-public-trust completion must not replay or overwrite #743 continuity behavior.
+#742 deliberately restored its prior edits out of that surface. The last pre-merge GitHub
+changed-path intersection between #742 and #743 was **empty**, and main now carries #743's exact
+accepted tree. This is a source-level coordination invariant: public-trust completion must preserve
+the accepted main continuity behavior and must not replay or overwrite the old #742 prompt edits.
+
+The Product main advance does not invalidate the fixed-base SourceOwner proof already formed for #742:
+the current VexRelay `ExactHeadSourceOwnerProof` contract explicitly treats its fixed base as an
+evidence anchor and defers current-main composition to lifecycle/OwnerMergeDuty.
 
 ### Proof history/current next edge
 
