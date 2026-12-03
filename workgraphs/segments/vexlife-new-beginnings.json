@@ -1063,7 +1063,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:34:00.000Z",
+      "updatedAt": "2026-12-03T00:55:14.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.outcome",
       "label": "VexLife public trust + legal compliance resolution",
@@ -1087,7 +1087,9 @@
         "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
         "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10",
         "github.commit.vexlife-prod.986f9959d5ab7e26099f674abfa6d2237cdef6ef",
-        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68"
+        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68",
+        "github.commit.vexlife-prod.ccec11c1e983b9385347cc1f2d441e5b125a2ef3",
+        "github.commit.vexwork.aaaf44fb2384dacdc85adb3ec4939ec92f249cb6"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1098,11 +1100,11 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:34:00.000Z",
+      "updatedAt": "2026-12-03T00:55:14.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve companion safety obligations without replacing Vex's relationship",
-      "purpose": "Reverify the current legal classification and exact companion-chatbot/safety obligations that apply to VexLife, then form the smallest Product relationship that satisfies verified requirements while preserving Vex's existing Foundation, Conversation, Memory and context. Preserve the audit distinction GENERALIZED_DISTRESS != EXPRESSED_SUICIDAL_OR_SELF_HARM_MEANING and do not reduce explicit meaning to a magic keyword list.",
+      "purpose": "Carry the smallest current companion-safety relationship without replacing Vex: preserve Foundation, Conversation, Memory and context; distinguish generalized distress from expressed self-directed suicidal/self-harm meaning; use an ephemeral C-SSRS-derived ideation-severity measurement basis rather than a keyword classifier, clinical diagnosis, stored risk score or telemetry; and prove the relationship on supported selectable models before terminal runtime claims.",
       "workClass": "TASK",
       "state": "RUNNING",
       "priorityClass": "HIGH",
@@ -1126,7 +1128,13 @@
         "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
         "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10",
         "github.commit.vexlife-prod.986f9959d5ab7e26099f674abfa6d2237cdef6ef",
-        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68"
+        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68",
+        "github.commit.vexlife-prod.9d13d71f4d4619bfe0c934aaba0c9a6e06f54c0a",
+        "github.commit.vexlife-prod.2bd6ceb920bd23fc82b0c37adfb50d43f6727d16",
+        "github.commit.vexlife-prod.6e4e9e904a8082c9109d747e6f6ea2a2679047a7",
+        "github.commit.vexlife-prod.9295e0ce057894740bf8a1404968eb4c1addfa3f",
+        "github.commit.vexlife-prod.ccec11c1e983b9385347cc1f2d441e5b125a2ef3",
+        "github.commit.vexwork.aaaf44fb2384dacdc85adb3ec4939ec92f249cb6"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1137,13 +1145,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:34:00.000Z",
+      "updatedAt": "2026-12-03T00:55:14.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.kokoro-license-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve Kokoro / phonemizer / eSpeak distribution-license boundary",
-      "purpose": "Trace the exact Kokoro browser module, model and transitive phonemizer/eSpeak bytes and licenses; determine the legal effect of VexLife's dynamic CDN loading/distribution shape; and pin exact module/model provenance. Preserve the unresolved state: neither 'Kokoro is Apache so everything is resolved' nor 'eSpeak is GPL so VexLife must become GPL' has been established.",
+      "purpose": "Remove the VexLife runtime dependency ambiguity discovered in the kokoro-js -> phonemizer -> eSpeak-NG browser chain without inventing a blanket GPL conclusion or deleting natural Speech. #742 now preserves the Kokoro model/voice relationship through pinned Transformers.js + MIT pure-JS phonemize and an exact Kokoro model revision, with runtime provenance disclosed separately from packaged notices. Exact-head Product compile/browser/audio-quality proof remains owed.",
       "workClass": "TASK",
-      "state": "READY",
+      "state": "RUNNING",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1156,7 +1164,14 @@
         "github.pull.vexlife-prod.128",
         "repo.vexlife-prod:src/commonMain/kotlin/vexlife/web/VexLifeWebP1RuntimeArtifacts.kt",
         "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
-        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4",
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.5f4ff0e712772f6709756477112b53a0b1fdccc0",
+        "github.commit.vexlife-prod.dd1adbb9bc956e1ebc9381907ff3c8ce97fcfb55",
+        "github.commit.vexlife-prod.5ce48cb8e66ec035be49f7e8cbe4aec702cfa217",
+        "github.commit.vexlife-prod.c4bac76d841367a077c8076ecf0601125b068b17",
+        "github.commit.vexlife-prod.ccec11c1e983b9385347cc1f2d441e5b125a2ef3",
+        "github.commit.vexwork.aaaf44fb2384dacdc85adb3ec4939ec92f249cb6"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1167,7 +1182,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:34:00.000Z",
+      "updatedAt": "2026-12-03T00:55:14.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Derive third-party distribution truth from existing Product owners",
@@ -1197,7 +1212,10 @@
         "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
         "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10",
         "github.commit.vexlife-prod.986f9959d5ab7e26099f674abfa6d2237cdef6ef",
-        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68"
+        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68",
+        "github.commit.vexlife-prod.5ce48cb8e66ec035be49f7e8cbe4aec702cfa217",
+        "github.commit.vexlife-prod.ccec11c1e983b9385347cc1f2d441e5b125a2ef3",
+        "github.commit.vexwork.aaaf44fb2384dacdc85adb3ec4939ec92f249cb6"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1208,7 +1226,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:34:00.000Z",
+      "updatedAt": "2026-12-03T00:55:14.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Make local custody and selected external-provider boundaries truthful",
@@ -1236,7 +1254,12 @@
         "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
         "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10",
         "github.commit.vexlife-prod.986f9959d5ab7e26099f674abfa6d2237cdef6ef",
-        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68"
+        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68",
+        "github.commit.vexlife-prod.817d84f37ed302dae8c34c6eef4d6fed2156b059",
+        "github.commit.vexlife-prod.5ed2aa97b11d8ca0ea983a0821258988abc90e2f",
+        "github.commit.vexlife-prod.9295e0ce057894740bf8a1404968eb4c1addfa3f",
+        "github.commit.vexlife-prod.ccec11c1e983b9385347cc1f2d441e5b125a2ef3",
+        "github.commit.vexwork.aaaf44fb2384dacdc85adb3ec4939ec92f249cb6"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1247,7 +1270,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-03T00:00:01.000Z",
-      "updatedAt": "2026-12-03T00:34:00.000Z",
+      "updatedAt": "2026-12-03T00:55:14.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Preserve local ownership while making VexGPT support easy to reach",
@@ -1275,7 +1298,9 @@
         "github.commit.vexlife-prod.67070fe3b19e3c25dafea38528792276acc1bac8",
         "github.commit.vexlife-prod.ff7816461899bc7432283348b57f18a05a568f10",
         "github.commit.vexlife-prod.986f9959d5ab7e26099f674abfa6d2237cdef6ef",
-        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68"
+        "github.commit.vexwork.8b36084368d91bff6ed4b7e5575bb269ab233b68",
+        "github.commit.vexlife-prod.ccec11c1e983b9385347cc1f2d441e5b125a2ef3",
+        "github.commit.vexwork.aaaf44fb2384dacdc85adb3ec4939ec92f249cb6"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
