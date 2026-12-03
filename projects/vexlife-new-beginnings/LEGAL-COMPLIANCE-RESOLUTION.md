@@ -156,6 +156,137 @@ Diagnostics, release mechanics, the live Settings/Screen Lens, Partner inference
 systems, or legal/safety behavior. Those consumers remain separate so active source custody is not
 collapsed into one legal-themed PR.
 
+### Minimum implementation candidate — VexLife-Prod #742
+
+The human approved carrying the minimum current burden into Product source.
+
+VexLife-Prod PR #742 is stacked on #741 and currently forms four bounded relationships:
+
+```text
+PUBLIC PAGES
+-> site/legal.html
+-> AI identity
+-> local-first / selected external-provider disclosure
+-> published companion-safety protocol + 988
+-> minors-suitability disclosure
+-> open-source / official-release / support boundary
+
+INSTALLED PRODUCT
+-> persistent localized "AI companion · not human"
+-> Settings -> About & Legal
+-> external navigation to one public Legal & Trust source
+
+COMPANION TURN
+-> VexLifeCompanionSafetyPolicy
+-> separate stable prompt component
+-> not Foundational Field / Conversation / Memory
+-> semantic meaning boundary, not keyword classification
+
+OFFICIAL MAC RELEASE
+-> THIRD-PARTY-NOTICES.txt
+-> generated from exact proved candidate
+-> packaged Java runtime/legal tree
+-> packaged conventional notices
+-> packaged JAR META-INF notices
+-> published beside Preview/Stable artifacts
+```
+
+Exact candidate at this checkpoint:
+
+`github.pull.vexlife-prod.742`  
+head `6301ab40ba1a7185925e701926bbe381e7a214bd`
+
+This candidate is still **DRAFT**. Do not describe it as merged or release-proved.
+
+#### Current honest holds
+
+1. **Screen Lens integration**
+   - #742 adds seven real Blueprint/VexWeb coordinates.
+   - the committed `docs/lens/vexlife-prod.screen-lens.json` is therefore expected to be stale.
+   - current open PR #432 already owns the Screen Lens source/projection surface.
+   - do not hand-edit the generated Lens or steal that owner; reconcile/regenerate through the current
+     owner after source currentization.
+
+2. **Companion safety lived/model proof**
+   - source proves the stable safety instruction is separately materialized and evidence-bound;
+   - it does not prove every selectable model will follow that policy reliably;
+   - perform bounded model/lived evaluation before claiming the runtime safety relationship terminal.
+
+3. **Kokoro runtime-loaded license relationship**
+   - the generated notices work covers bytes carried by the proved private-service candidate;
+   - Kokoro/phonemizer/eSpeak is still a separate runtime/CDN relationship and remains unresolved;
+   - do not let the generated notices artifact masquerade as resolution of that edge.
+
+4. **Child expression**
+   - current minimum surfaces carry the minors-suitability disclosure;
+   - child-mode / age-assurance behavior remains a future human/Product decision, not silently global
+     adult restrictions.
+
+### VexArchitecture participation rule
+
+The legal/public-trust work must participate in VexArchitecture rather than become a new architecture
+above it.
+
+Canonical references at this checkpoint:
+
+- `vgong24/Vextreme/pages/vexarchitecture-first-stable-body.html`
+  - blob `328e1fdaffd59ced8f06584d28d769b90dae9a5e`
+  - origin `vgong24/VexLife-Android#209`
+  - accepted head `b0a76ba1063c653c0db6781ff0314766a7b0347f`
+- `vgong24/Vextreme/pages/vexarchitecture-live-demonstration.html`
+  - blob `03e2764ec120a189467292e79132114fba1b84bd`
+
+Architecture guidance for this effort:
+
+```text
+ONE QUESTION -> ONE RIGHTFUL OWNER
+
+Family / semantic meaning
+!= Execution custody
+!= outside/provider truth
+!= Store/durable admission
+!= chronology
+!= convergence / relationship truth
+!= presentation
+
+Presentation manifests truth; it does not become truth owner.
+Execution keeps custody; it does not become the feature.
+Chronology remains chronology.
+Relationship truth may be new without stealing ownership of its inputs.
+Reuse the questions; do not copy an example mechanically.
+Partner is earned only by a real independently-owned external participant.
+```
+
+Applied here:
+
+```text
+legal/public disclosure
+-> Presentation / public trust projection
+
+companion response constraint
+-> dedicated bounded safety policy component in prompt materialization
+-> NOT Foundation / Memory / Conversation owner
+
+third-party notices
+-> Release-derived projection from exact packaged owners
+-> NOT second dependency registry
+
+support diagnostics
+-> existing Diagnostics owner
+-> NOT new telemetry owner
+
+external provider disclosure
+-> projection of Partner/provider boundary
+-> NOT provider/inference owner
+
+release readiness
+-> convergence/check over existing owner truth
+-> NOT another semantic State store
+```
+
+A successor should ask "which existing owner already answers this question?" before adding any new
+legal class, registry, service, Family, Store, or lifecycle.
+
 ### Release operating principle
 
 ```text
