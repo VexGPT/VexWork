@@ -7,6 +7,108 @@
 **Current Product repository:** `VexGPT/VexLife-Prod`  
 **Current Product main observed at capture:** `aae5d1b910b4d6a1215546aec50b35b61dc1f79b`
 
+## Current implementation checkpoint — body-owned safety + parallel continuity isolation
+
+This section is the current entry for the active implementation shape. Historical investigation below
+is preserved as formation history; where it still names `VexLifeCompanionSafetyPolicy` or a permanent
+Companion prompt component, this section supersedes that implementation shape.
+
+Current Product candidate:
+
+```text
+VexLife-Prod #742
+head  8dddcd03e4bf6e72b542901875253825edb5ce98
+tree  f2d33031bbf8d7fc529da7e0a6850bdb0d09f660
+base  a24710f932acefb955802c980cc7aa4df13a406c (#741)
+state DRAFT
+```
+
+Victor supplied the current VexArchitecture Builder Field Guide + Live Demonstration and clarified the
+intended relationship:
+
+```text
+Vex = conversational participant
+VexLife = body / Product semantic owner
+
+exact human Send
+├─ ordinary Conversation / Vex response continues
+└─ VexLife body observes the exact current request
+   └─ VexLifeCompanionSafetyFamily
+      └─ current-turn semantic State
+         └─ optional VexLifeTurnNotice
+            └─ passive existing overlay/snackbar Presentation
+```
+
+Current source therefore removes the earlier full safety taxonomy from normal
+`DirectPromptContext` materialization. The body relationship now owns only current-request safety
+meaning and a request-bound passive notice. Presentation consumes that projection; it does not own
+detection meaning. The notice is not Conversation, Memory, Foundation, a model prompt, a Store,
+telemetry, or a clinical/risk profile.
+
+The reusable `VexLifeTurnNotice` is intentionally only presentation grammar. It does not create a
+generic Legal/Compliance semantic root. Other future Product owners may earn other notice categories
+without moving their meaning into Companion Safety.
+
+Current explicit source owners:
+
+```text
+src/commonMain/kotlin/vexlife/safety/VexLifeCompanionSafetyFamily.kt
+src/commonMain/kotlin/vexlife/notice/VexLifeTurnNotice.kt
+src/jvmMain/kotlin/vexlife/service/VexLifeCompanionSafetyServiceRoutes.kt
+src/commonMain/kotlin/vexlife/service/VexLifeProdServiceContract.kt
+src/commonMain/kotlin/vexlife/web/VexLifeWebP1RuntimeArtifacts.kt
+docs/foundation/COMPANION-SAFETY.md
+```
+
+Current boundary:
+
+```text
+BODY-SIDE SAFETY NOTICE
+!= RESPONSE-CONTENT PREVENTION
+!= VEX CONVERSATION
+```
+
+Response-content prevention remains a separate release proof/design edge. Do not reintroduce the
+deleted giant prompt policy merely to satisfy that edge.
+
+### Parallel PR #743
+
+Working-continuity PR #743 is live parallel work:
+
+```text
+#743 head 6a99c50b54d98b3cc693ad5ee22042f9ebdce875
+tree      a23075a500092b6827d9e092ae9568e80e4f3647
+```
+
+#743 owns the request-first fallback when a whole prior turn cannot fit because the prior Vex response
+is oversized. Its changed paths are:
+
+```text
+src/jvmMain/kotlin/vexlife/companion/DirectContinuityOverlapTail.kt
+src/jvmMain/kotlin/vexlife/companion/DirectPromptContext.kt
+src/jvmTest/kotlin/vexlife/companion/DirectContinuityOverlapTailTest.kt
+```
+
+#742 deliberately restored its prior edits out of that surface. Current GitHub changed-path
+intersection between #742 and #743 is **empty**. This is a source-level coordination invariant:
+public-trust completion must not replay or overwrite #743 continuity behavior.
+
+### Proof history/current next edge
+
+- A005 was the first real Product proof and exposed prompt-shape/test/Lens findings.
+- A006 generated the Product-owned Lens in an isolated clone and reduced the old prompt-centric JVM
+  failure set to two, but that trajectory was superseded by the architecture correction before those
+  two tests were patched.
+- A005/A006 do **not** prove the current `8dddcd03...` body-owned candidate.
+- next current proof edge is fresh Product-owned Lens derivation + JVM/string preproof from the exact
+  current head, followed by commit of exact generated Lens bytes and a clean exact-head Mac
+  SourceOwner proof.
+- natural-voice lived quality, body-notice lived behavior, separate response-content safety,
+  #716 site integration, Assurance/currentness and final raw Git/GitHack human witness remain owed.
+
+The July 2027 child-safety currentization remains separately PARKED post-release and does not block
+this 2026 trajectory.
+
 ## Why this exists
 
 A review of VexLife-Prod distribution/runtime relationships surfaced several legal and public-trust
