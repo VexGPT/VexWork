@@ -1063,7 +1063,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:00:01.000Z",
+      "updatedAt": "2026-12-03T00:20:46.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.outcome",
       "label": "VexLife public trust + legal compliance resolution",
@@ -1081,7 +1081,9 @@
         "human.direction.vexlife-prod.legal-compliance-resolution.20261202",
         "github.commit.vexlife-prod.aae5d1b910b4d6a1215546aec50b35b61dc1f79b",
         "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
-        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4",
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1092,13 +1094,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:00:01.000Z",
+      "updatedAt": "2026-12-03T00:20:46.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Resolve companion safety obligations without replacing Vex's relationship",
       "purpose": "Reverify the current legal classification and exact companion-chatbot/safety obligations that apply to VexLife, then form the smallest Product relationship that satisfies verified requirements while preserving Vex's existing Foundation, Conversation, Memory and context. Preserve the audit distinction GENERALIZED_DISTRESS != EXPRESSED_SUICIDAL_OR_SELF_HARM_MEANING and do not reduce explicit meaning to a magic keyword list.",
       "workClass": "TASK",
-      "state": "READY",
+      "state": "RUNNING",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1111,7 +1113,12 @@
         "repo.vexlife-prod:docs/foundation/FOUNDATIONAL-FIELD.md",
         "repo.vexlife-prod:docs/foundation/DIRECT-PERSONAL-COMPANION.md",
         "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
-        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4",
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
+        "repo.vexlife-prod:docs/foundation/COMPANION-SAFETY.md",
+        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/safety/VexLifeCompanionSafetyPolicy.kt",
+        "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/companion/DirectPromptContext.kt"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1152,13 +1159,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:00:01.000Z",
+      "updatedAt": "2026-12-03T00:20:46.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Derive third-party distribution truth from existing Product owners",
       "purpose": "Derive one release-facing component/legal projection from existing artifact, model, runtime and package owners rather than create a second hand-maintained dependency registry. Distinguish bundled, Product-downloaded, user-supplied and remote-service relationships; converge required licenses/notices and exact JDK runtime provenance into released-artifact proof.",
       "workClass": "TASK",
-      "state": "READY",
+      "state": "RUNNING",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1173,7 +1180,12 @@
         "repo.vexlife-prod:src/commonMain/kotlin/vexlife/model/heretic/HereticModelCatalog.kt",
         "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt",
         "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
-        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4",
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
+        "repo.vexlife-prod:tools/legal/generate-third-party-notices.sh",
+        "repo.vexlife-prod:tools/release/prove-mac-candidate.sh",
+        "repo.vexlife-prod:tools/release/publish-mac-release.sh"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1184,13 +1196,13 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-02T23:33:00.000Z",
-      "updatedAt": "2026-12-03T00:00:01.000Z",
+      "updatedAt": "2026-12-03T00:20:46.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Make local custody and selected external-provider boundaries truthful",
       "purpose": "Resolve the Product Privacy/Terms/AI-disclosure surface so VexLife can truthfully distinguish Vex-owned local state from content deliberately sent through a user-selected Partner provider, while keeping provider terms and user-selected third-party model licenses under their rightful authorities.",
       "workClass": "TASK",
-      "state": "READY",
+      "state": "RUNNING",
       "priorityClass": "HIGH",
       "dependencyRefs": [],
       "repositoryRefs": [
@@ -1204,7 +1216,11 @@
         "repo.vexlife-prod:src/commonMain/kotlin/vexlife/partner/VexLifePartnerProviderCatalog.kt",
         "repo.vexlife-prod:src/jvmMain/kotlin/vexlife/model/heretic/HuggingFaceModelInspection.kt",
         "human.authorization.vexlife.public-trust-distribution-readiness.20261202",
-        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4"
+        "github.commit.vexwork.2f953f0c52fd044e3bb34135117b9b71e51e1eb4",
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
+        "repo.vexlife-prod:site/legal.html",
+        "repo.vexlife-prod:localization/strings/source/workspace.json"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -1215,7 +1231,7 @@
       "formationProcessRefOrNull": "process.vexwork.capture-discovered-work",
       "nextProcessRefs": [],
       "createdAt": "2026-12-03T00:00:01.000Z",
-      "updatedAt": "2026-12-03T00:02:36.000Z",
+      "updatedAt": "2026-12-03T00:20:46.000Z",
       "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.local-first-support-boundary",
       "parentWorkRefOrNull": "work.vexlife.new-beginnings.public-trust-distribution-readiness",
       "label": "Preserve local ownership while making VexGPT support easy to reach",
@@ -1235,7 +1251,11 @@
         "repo.vexlife-prod:README.md",
         "github.pull.vexlife-prod.741",
         "github.commit.vexlife-prod.a24710f932acefb955802c980cc7aa4df13a406c",
-        "repo.vexlife-prod:docs/foundation/LOCAL-FIRST-DISTRIBUTION-SUPPORT.md"
+        "repo.vexlife-prod:docs/foundation/LOCAL-FIRST-DISTRIBUTION-SUPPORT.md",
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
+        "repo.vexlife-prod:site/legal.html",
+        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/web/VexLifeWebP1ExperienceMarkup.kt"
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
@@ -2171,6 +2191,51 @@
         "projects/vexlife-new-beginnings/LEGAL-COMPLIANCE-RESOLUTION.md"
       ],
       "createdAt": "2026-12-03T00:00:01.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.companion-safety.ready-running.pr742-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.companion-safety-boundary",
+      "priorState": "READY",
+      "nextState": "RUNNING",
+      "reason": "VexLife-Prod #742 forms a separate stable Companion safety prompt component and published protocol while preserving Foundation/Conversation/Memory ownership. Source proof is formed; model-quality/lived evaluation remains owed.",
+      "actorRef": "actor.chatgpt.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
+        "repo.vexlife-prod:docs/foundation/COMPANION-SAFETY.md"
+      ],
+      "createdAt": "2026-12-03T00:20:46.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.third-party-truth.ready-running.pr742-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.third-party-distribution-truth",
+      "priorState": "READY",
+      "nextState": "RUNNING",
+      "reason": "VexLife-Prod #742 forms THIRD-PARTY-NOTICES.txt from exact packaged candidate legal material and wires it into Mac candidate proof/publication. Runtime/CDN relationships such as Kokoro remain separate unresolved edges.",
+      "actorRef": "actor.chatgpt.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
+        "repo.vexlife-prod:tools/legal/generate-third-party-notices.sh"
+      ],
+      "createdAt": "2026-12-03T00:20:46.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife.new-beginnings.public-trust.privacy-provider.ready-running.pr742-20261202",
+      "workRef": "work.vexlife.new-beginnings.public-trust-distribution-readiness.privacy-provider-disclosure",
+      "priorState": "READY",
+      "nextState": "RUNNING",
+      "reason": "VexLife-Prod #742 forms one public Legal & Trust surface plus localized in-app About & Legal disclosure for local custody, deliberately selected external providers, AI identity and minors suitability. Provider-specific terms remain current-source work.",
+      "actorRef": "actor.chatgpt.vexlife-public-trust.20261202",
+      "sourceRefs": [
+        "github.pull.vexlife-prod.742",
+        "github.commit.vexlife-prod.6301ab40ba1a7185925e701926bbe381e7a214bd",
+        "repo.vexlife-prod:site/legal.html"
+      ],
+      "createdAt": "2026-12-03T00:20:46.000Z"
     }
   ],
   "sourceRefs": [
