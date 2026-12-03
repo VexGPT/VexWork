@@ -1304,6 +1304,36 @@
       ],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
       "effectDisposition": "EFFECTS_BOUND"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
+      "workDisposition": "PARKED",
+      "formationProcessRefOrNull": null,
+      "nextProcessRefs": [],
+      "createdAt": "2026-12-03T01:16:00.000Z",
+      "updatedAt": "2026-12-03T01:16:00.000Z",
+      "workRef": "work.vexlife.new-beginnings.post-release-2027-child-safety-currentization",
+      "parentWorkRefOrNull": "work.vexlife.new-beginnings.outcome",
+      "label": "Post-release — 2027 child-safety currentization",
+      "purpose": "After the current 2026 VexLife public-trust release is terminal, re-read then-current law and current Product truth before the July 1, 2027 child-safety transition. Determine the smallest required child-specific realization without prematurely adding age surveillance, personal-data telemetry, clinical scoring, or global adult restrictions. This is explicitly post-release follow-up work and does not block the current #741/#742 release trajectory.",
+      "workClass": "POTENTIAL",
+      "state": "CAPTURED",
+      "priorityClass": "NORMAL",
+      "dependencyRefs": [
+        "work.vexlife.new-beginnings.public-trust-distribution-readiness"
+      ],
+      "repositoryRefs": [
+        "repo.vexwork",
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "human.direction.vexlife.public-trust.post-release-child-currentization.20261203",
+        "github.pull.vexwork.455",
+        "github.pull.vexlife-prod.742",
+        "repo.vexlife-prod:docs/foundation/COMPANION-SAFETY.md"
+      ],
+      "authorityDisposition": "NO_AUTHORITY",
+      "effectDisposition": "NO_EFFECTS"
     }
   ],
   "transitions": [
