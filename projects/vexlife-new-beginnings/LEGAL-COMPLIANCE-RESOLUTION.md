@@ -189,12 +189,20 @@ OFFICIAL MAC RELEASE
 -> packaged conventional notices
 -> packaged JAR META-INF notices
 -> published beside Preview/Stable artifacts
+
+RUNTIME NATURAL VOICE
+-> same Kokoro model / selected voice relationship
+-> pinned @huggingface/transformers@3.5.1
+-> pinned phonemize@2.0.1 pure-JS English G2P
+-> exact Kokoro model revision 1939ad2a8e416c0acfeecc08a694d14ef25f2231
+-> prior kokoro-js -> phonemizer -> eSpeak-NG runtime chain removed
+-> runtime-downloaded provenance disclosed separately from packaged notices
 ```
 
 Exact candidate at this checkpoint:
 
 `github.pull.vexlife-prod.742`  
-head `986f9959d5ab7e26099f674abfa6d2237cdef6ef`
+head `ccec11c1e983b9385347cc1f2d441e5b125a2ef3`
 
 This candidate is still **DRAFT**. Do not describe it as merged or release-proved.
 
@@ -230,11 +238,23 @@ in §§21812–21813 become operative July 1, 2027. #742 therefore dates the thr
 the universal reminder may remain as a Product choice after the amendment takes effect, but a successor
 must not claim that the old §22602(c) permanently requires it.
 
-California BPC §22603 is also an explicit remaining legal-review edge before terminal statutory claims:
-annual reporting begins July 1, 2027 and the section separately says operators shall use
-evidence-based methods for measuring suicidal ideation. Do not invent a clinical screener merely to
-make this Work item look complete; reverify the clause with qualified legal/clinical interpretation
-and then bind the smallest rightful Product relationship.
+California BPC §22603(a)'s annual reporting begins July 1, 2027. Subdivision (d) separately says an
+operator shall use evidence-based methods for measuring suicidal ideation; because §22603 became
+effective January 1, 2026 and subdivision (d) is not textually limited by subdivision (a)'s July 2027
+reporting date, this trajectory now treats the measurement obligation as a **present 2026 Product
+relationship** rather than parking it with future reporting.
+
+#742 now carries the smallest source relationship found for that obligation: the existing stable
+Companion safety component uses an ephemeral semantic measurement derived from the validated
+Columbia-Suicide Severity Rating Scale (C-SSRS) ideation-severity constructs to distinguish no
+suicidal ideation/general distress, passive wish-to-die meaning, active suicidal thoughts, method,
+intent and specific plan/intent. It expressly does **not** claim to administer the C-SSRS, make a
+clinical diagnosis, persist a suicide-risk score, or create telemetry/keyword classification.
+
+This resolves the missing Product-method design at source level. Exact-head execution and bounded
+model/lived evaluation are still required before claiming the runtime relationship proved; future
+§22603(a) reporting/count aggregation remains a separate 2027 owner and must not be implemented early
+as personal-data telemetry.
 
 #### 2027 currentization warning
 
@@ -259,24 +279,39 @@ safety owner. Do not leave it forever merely because it once satisfied 2026 law.
 
 #### Current honest holds
 
-1. **Screen Lens integration**
+1. **Exact-head Product proof**
+   - #742 source has materially advanced beyond the prior handoff and is still DRAFT;
+   - current candidate head is `ccec11c1e983b9385347cc1f2d441e5b125a2ef3`;
+   - no hosted/host `jvmTest`, `checkVexLifeStrings`, or source-owned Mac candidate PASS has been observed on this head;
+   - source review, standalone worker syntax proof, and authored tests are not substitutes for that execution.
+
+2. **Screen Lens integration**
    - #742 adds seven real Blueprint/VexWeb coordinates.
    - the committed `docs/lens/vexlife-prod.screen-lens.json` is therefore expected to be stale.
    - current open PR #432 already owns the Screen Lens source/projection surface.
    - do not hand-edit the generated Lens or steal that owner; reconcile/regenerate through the current
-     owner after source currentization.
+     owner after source proof/currentization.
 
-2. **Companion safety lived/model proof**
-   - source proves the stable safety instruction is separately materialized and evidence-bound;
-   - it does not prove every selectable model will follow that policy reliably;
+3. **Companion safety lived/model proof**
+   - source proves the stable safety instruction and C-SSRS-derived ephemeral measurement method are
+     separately materialized and evidence-bound;
+   - it does not prove every selectable model will preserve the no-ideation/passive/active/method/
+     intent/plan distinctions reliably;
    - perform bounded model/lived evaluation before claiming the runtime safety relationship terminal.
 
-3. **Kokoro runtime-loaded license relationship**
-   - the generated notices work covers bytes carried by the proved private-service candidate;
-   - Kokoro/phonemizer/eSpeak is still a separate runtime/CDN relationship and remains unresolved;
-   - do not let the generated notices artifact masquerade as resolution of that edge.
+4. **Natural-voice runtime proof**
+   - #742 no longer loads the prior `kokoro-js -> phonemizer -> eSpeak-NG` runtime chain;
+   - the replacement preserves Kokoro synthesis through pinned Transformers.js, pure-JS `phonemize`
+     and an exact Kokoro model revision;
+   - standalone generated-worker JavaScript syntax was checked before source placement, but Product
+     compile/browser/audio quality on the exact candidate remains to be proved.
 
-4. **Child expression**
+5. **Home-page / public-site owner integration**
+   - #742 owns the minimum Legal & Trust source;
+   - current open PR #716 owns the substantial home-page/site arrival surface;
+   - reconcile the legal route through that owner rather than letting #742 become the broad site owner.
+
+6. **Child expression**
    - current minimum surfaces carry the minors-suitability disclosure;
    - child-mode / age-assurance behavior remains a future human/Product decision, not silently global
      adult restrictions.
@@ -390,36 +425,43 @@ observations are therefore materially current to the capture revision for the na
 
 ### Kokoro Speech
 
-Current source:
-`src/commonMain/kotlin/vexlife/web/VexLifeWebP1RuntimeArtifacts.kt`
-
-It dynamically loads:
+The original Product relationship dynamically loaded:
 
 ```text
 https://cdn.jsdelivr.net/npm/kokoro-js@1.2.1/+esm
 model = onnx-community/Kokoro-82M-v1.0-ONNX
 ```
 
-Research performed during the review found:
+The review established that `kokoro-js@1.2.1` declares Apache-2.0 but depends on
+`phonemizer@1.2.1`, whose source wraps eSpeak-NG worker/data while the package itself declares
+Apache-2.0. Upstream eSpeak-NG is GPL-family licensed, and upstream license questions remained open.
+That evidence was sufficient to establish a **dependency/provenance ambiguity**, not to conclude that
+VexLife itself must be GPL.
 
-- `kokoro-js@1.2.1` declares Apache-2.0;
-- it depends on `phonemizer`;
-- the inspected `phonemizer` package declares Apache-2.0 but contains an eSpeak-NG worker/data
-  payload;
-- upstream eSpeak-NG is GPL-licensed.
-
-**Unresolved:** the legal effect of VexLife dynamically loading this dependency graph from a CDN,
-including whether/how GPL obligations attach to this distribution/integration shape.
-
-Do **not** promote this unresolved edge into either of these claims without qualified analysis:
+Rather than retain that ambiguity in VexLife's runtime and repeatedly litigate it at release time,
+#742 now removes the disputed runtime path from the Product:
 
 ```text
-"Kokoro is Apache, therefore everything is resolved."
-"eSpeak is GPL, therefore VexLife must become GPL."
+natural Kokoro voice
+-> @huggingface/transformers@3.5.1
+-> phonemize@2.0.1 (pure-JS English G2P)
+-> onnx-community/Kokoro-82M-v1.0-ONNX
+   revision 1939ad2a8e416c0acfeecc08a694d14ef25f2231
+-> same browser-local synthesis / selected Kokoro voice relationship
+
+NOT
+-> kokoro-js@1.2.1
+-> phonemizer
+-> eSpeak-NG
 ```
 
-Also resolve exact Kokoro module/model revision/hash provenance rather than relying only on a model
-repository name.
+The replacement is source-pinned and publicly disclosed. Runtime-downloaded natural-voice components
+remain distinct from `THIRD-PARTY-NOTICES.txt`, which covers packaged Mac release bytes. The old
+abstract licensing question is preserved as historical rationale; it is no longer a VexLife runtime
+dependency blocker on the #742 candidate.
+
+Remaining obligation: exact-head Product compile/browser/lived voice proof, including pronunciation
+quality and audio generation. Do not turn source topology into an invented lived PASS.
 
 ### Whisper / Local ASR
 
