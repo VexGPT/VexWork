@@ -64,6 +64,47 @@ human-recognized coherent whole
 Deprecated `project.self-development`-era naming is provenance only and is not the future Project
 architecture.
 
+## Current executable continuation — Journey Walker patient zero
+
+PR767 has now earned an exact source checkpoint for its Direct Personal Companion reliability body:
+
+~~~text
+SourceOwner             PASS
+Independent Assurance   CLEAR
+exact candidate         6cd152aa2acb3b8dc00733b1f24453a93d5f2773
+next feature gate       real-surface whole-route witness
+~~~
+
+That creates a concrete consumer for the Project's older Journey / crawler direction. The active bounded work is:
+
+~~~text
+work.vexlife-prod.end-to-end-tests.journey-walker-real-surface
+~~~
+
+Its first job is not to create a universal test DSL. It is to let an AI instance walk PR767's actual
+browser experience through stable Product identities, semantic waits and exact real-service truth,
+while retaining indexed screenshot / DOM-state / download / log evidence so Victor does not have to
+be the mechanical button operator.
+
+Transfer from Android remains relationship-based:
+
+~~~text
+human-readable journey
+-> stable production identity
+-> target-specific driver realization
+-> independent evidence / expected observation
+-> optional visual capture
+
+TARGET DRIVER != PRODUCT TRUTH OWNER
+SCREENSHOT != SEMANTIC STATE
+AUTOMATED WALK PASS != AUTOMATIC HUMAN LIVED PASS
+~~~
+
+The browser patient zero stays Product-local until a second real consumer proves a shared SDK-level
+mechanic. PR767 itself remains frozen while the external walker is developed; a material Product
+contradiction discovered by the walk returns to PR767 classification rather than being patched around
+in test infrastructure.
+
 ## Why this is its own VexWork Project
 
 VexLife-Prod is still evolving rapidly. Kotlin classes, stores, service routes, renderer structure and provider adapters may change while the intended experience remains stable.
