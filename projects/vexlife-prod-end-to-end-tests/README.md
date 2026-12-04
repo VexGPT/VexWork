@@ -64,6 +64,50 @@ human-recognized coherent whole
 Deprecated `project.self-development`-era naming is provenance only and is not the future Project
 architecture.
 
+## Completed executable continuation — Journey Walker patient zero
+
+The first real-surface Journey Walker patient zero is terminal.
+
+~~~text
+VexLife-Prod PR767
+-> full real Product route PASS
+-> zero run-owned residue
+-> merged as accepted Product source
+
+VexLife-Prod PR773
+-> reusable Journey Walker + AGENTS.md discovery route
+-> merged on Product main
+
+VexLife-Prod PR774
+-> one-ZIP / one-command / one-human-facing-RETURN host handoff
+-> merged on Product main
+~~~
+
+Accepted coordinates:
+
+~~~text
+PR767 merge  87a3176ecedd159113203e39bc86b78f6472305a
+PR773 merge  1a22ea22e4a0d498d74342a01ed94a728edb7e5f
+PR774 merge  38622c165b5bef09cbb1d13de9f9bfeed4972097
+~~~
+
+The patient-zero route proved ordinary Send, read-position ownership, Jump Latest, real
+Stop/cancellation, Conversation-scoped stopped presentation, fresh Send after Stop, Diagnostics ZIP,
+Context Profile export, original-selection restoration and zero test-owned Conversation residue.
+
+Fresh Product instances now discover the reusable route through:
+
+~~~text
+VexLife-Prod AGENTS.md
+-> docs/foundation/TEST-PROOF-FOUNDATION.md
+-> tools/journey-walker/README.md
+~~~
+
+The browser realization remains Product-local. Do not reactivate this completed work merely to build
+another feature journey: consume the merged Walker and add the smallest target-specific route needed
+by the new feature. Broad SDK/framework extraction still waits for a materially different second
+consumer.
+
 ## Why this is its own VexWork Project
 
 VexLife-Prod is still evolving rapidly. Kotlin classes, stores, service routes, renderer structure and provider adapters may change while the intended experience remains stable.
