@@ -166,6 +166,48 @@
     },
     {
       "schemaVersion": "vexwork.work-item/v1",
+      "workRef": "work.vexlife-prod.end-to-end-tests.journey-walker-real-surface",
+      "parentWorkRefOrNull": "work.vexlife-prod.end-to-end-tests.outcome",
+      "label": "A3W — reusable real-surface Journey Walker",
+      "purpose": "Use PR767 as the first real browser patient zero for a reusable Journey Walker: drive stable Product element identities through actual VexLife-Prod UI, wait on semantic observations rather than timing choreography, capture indexed viewport screenshots/state/download/log evidence, return one resumable run package, and extract only repeated test mechanics so future AI instances can author additional human journeys without rebuilding browser automation or creating test-owned Product truth.",
+      "workClass": "TASK",
+      "state": "RUNNING",
+      "priorityClass": "IMMEDIATE",
+      "dependencyRefs": [],
+      "authorityDisposition": "AUTHORIZED_BOUNDED",
+      "effectDisposition": "EFFECTS_BOUND",
+      "formationProcessRefOrNull": "process.vexwork.form-project",
+      "workDisposition": "ACTIVE",
+      "repositoryRefs": [
+        "repo.vexwork",
+        "repo.vexlife-prod"
+      ],
+      "sourceRefs": [
+        "project.vexlife-prod.end-to-end-tests",
+        "projects/vexlife-prod-end-to-end-tests/README.md",
+        "repo.vexlife-prod:docs/foundation/TEST-PROOF-FOUNDATION.md",
+        "repo.vexlife-prod:docs/foundation/DIRECT-PERSONAL-COMPANION.md",
+        "repo.vexlife-prod:src/commonMain/kotlin/vexlife/companion/DirectPersonalCompanionExperienceGraph.kt",
+        "github.pull.vexlife-prod.767",
+        "github.comment.vexlife-prod.767.7408071732",
+        "github.comment.vexlife-prod.767.7408425556",
+        "github.comment.vexlife-prod.767.7408455603",
+        "repo.vexlife-android:app/src/journeyTest/kotlin/com/vextreme/vexlife/android/testing/journey/VexJourney.kt",
+        "repo.vexlife-android:docs/foundation/JOURNEY-INSTRUMENTATION.md",
+        "repo.vexlife-android:docs/foundation/SCREEN-CRAWLER-EVIDENCE.md",
+        "repo.vextreme-sdk:lib/cross-platform-tests/vexstream-v4-android-lived-proof.js",
+        "https://vgong24.github.io/Vextreme/pages/vexarchitecture-first-stable-body.html",
+        "https://vgong24.github.io/Vextreme/pages/vexarchitecture-live-demonstration.html",
+        "human.direction.vexlife-prod.journey-walker.20261204"
+      ],
+      "nextProcessRefs": [
+        "process.vexwork.quality-review"
+      ],
+      "createdAt": "2026-12-04T10:23:00.000Z",
+      "updatedAt": "2026-12-04T10:23:00.000Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-item/v1",
       "workRef": "work.vexlife-prod.end-to-end-tests.live-validation",
       "parentWorkRefOrNull": "work.vexlife-prod.end-to-end-tests.outcome",
       "label": "A4 — live-model and lived-lifecycle validation",
