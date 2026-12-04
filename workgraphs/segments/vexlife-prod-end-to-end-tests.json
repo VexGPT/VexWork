@@ -171,7 +171,7 @@
       "label": "A3W — reusable real-surface Journey Walker",
       "purpose": "Use PR767 as the first real browser patient zero for a reusable Journey Walker: drive stable Product element identities through actual VexLife-Prod UI, wait on semantic observations rather than timing choreography, capture indexed viewport screenshots/state/download/log evidence, return one resumable run package, and extract only repeated test mechanics so future AI instances can author additional human journeys without rebuilding browser automation or creating test-owned Product truth.",
       "workClass": "TASK",
-      "state": "RUNNING",
+      "state": "COMPLETED",
       "priorityClass": "IMMEDIATE",
       "dependencyRefs": [],
       "authorityDisposition": "AUTHORIZED_BOUNDED",
@@ -199,13 +199,14 @@
         "https://vgong24.github.io/Vextreme/pages/vexarchitecture-first-stable-body.html",
         "https://vgong24.github.io/Vextreme/pages/vexarchitecture-live-demonstration.html",
         "human.direction.vexlife-prod.journey-walker.20261204",
-        "github.pull.vexlife-prod.773"
+        "github.pull.vexlife-prod.773",
+        "github.pull.vexlife-prod.774",
+        "github.comment.vexlife-prod.767.7421372707",
+        "github.comment.vexlife-prod.773.7421593883"
       ],
-      "nextProcessRefs": [
-        "process.vexwork.quality-review"
-      ],
+      "nextProcessRefs": [],
       "createdAt": "2026-12-04T10:23:00.000Z",
-      "updatedAt": "2026-12-04T10:50:00.000Z"
+      "updatedAt": "2026-12-04T19:17:43.000Z"
     },
     {
       "schemaVersion": "vexwork.work-item/v1",
@@ -855,6 +856,22 @@
         "git.commit.vexwork.fa7caa35cd6d6f7d541e9721234f071a2eef8fd9"
       ],
       "createdAt": "2026-11-20T08:14:00.007Z"
+    },
+    {
+      "schemaVersion": "vexwork.work-transition/v1",
+      "transitionRef": "transition.vexlife-prod.end-to-end-tests.journey-walker-real-surface.running.completed.patient-zero-terminal-20261204",
+      "workRef": "work.vexlife-prod.end-to-end-tests.journey-walker-real-surface",
+      "priorState": "RUNNING",
+      "nextState": "COMPLETED",
+      "reason": "PR767 completed the full real-surface patient-zero route and merged; PR773 landed the reusable Journey Walker plus repository discovery route; PR774 landed the host RETURN handoff. The admitted work is therefore complete without promoting the patient-zero mechanics into an unearned universal framework.",
+      "actorRef": "actor.chatgpt.vexlife-prod-journey-walker-terminal",
+      "sourceRefs": [
+        "github.pull.vexlife-prod.767",
+        "github.pull.vexlife-prod.773",
+        "github.pull.vexlife-prod.774",
+        "github.comment.vexlife-prod.767.7421372707"
+      ],
+      "createdAt": "2026-12-04T19:17:43.000Z"
     }
   ],
   "sourceRefs": [
