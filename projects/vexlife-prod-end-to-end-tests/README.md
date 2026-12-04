@@ -64,46 +64,49 @@ human-recognized coherent whole
 Deprecated `project.self-development`-era naming is provenance only and is not the future Project
 architecture.
 
-## Current executable continuation — Journey Walker patient zero
+## Completed executable continuation — Journey Walker patient zero
 
-PR767 has now earned an exact source checkpoint for its Direct Personal Companion reliability body:
-
-~~~text
-SourceOwner             PASS
-Independent Assurance   CLEAR
-exact candidate         6cd152aa2acb3b8dc00733b1f24453a93d5f2773
-next feature gate       real-surface whole-route witness
-~~~
-
-That creates a concrete consumer for the Project's older Journey / crawler direction. The active bounded work is:
+The first real-surface Journey Walker patient zero is terminal.
 
 ~~~text
-work.vexlife-prod.end-to-end-tests.journey-walker-real-surface
+VexLife-Prod PR767
+-> full real Product route PASS
+-> zero run-owned residue
+-> merged as accepted Product source
+
+VexLife-Prod PR773
+-> reusable Journey Walker + AGENTS.md discovery route
+-> merged on Product main
+
+VexLife-Prod PR774
+-> one-ZIP / one-command / one-human-facing-RETURN host handoff
+-> merged on Product main
 ~~~
 
-Its first job is not to create a universal test DSL. It is to let an AI instance walk PR767's actual
-browser experience through stable Product identities, semantic waits and exact real-service truth,
-while retaining indexed screenshot / DOM-state / download / log evidence so Victor does not have to
-be the mechanical button operator.
-
-Transfer from Android remains relationship-based:
+Accepted coordinates:
 
 ~~~text
-human-readable journey
--> stable production identity
--> target-specific driver realization
--> independent evidence / expected observation
--> optional visual capture
-
-TARGET DRIVER != PRODUCT TRUTH OWNER
-SCREENSHOT != SEMANTIC STATE
-AUTOMATED WALK PASS != AUTOMATIC HUMAN LIVED PASS
+PR767 merge  87a3176ecedd159113203e39bc86b78f6472305a
+PR773 merge  1a22ea22e4a0d498d74342a01ed94a728edb7e5f
+PR774 merge  38622c165b5bef09cbb1d13de9f9bfeed4972097
 ~~~
 
-The browser patient zero stays Product-local until a second real consumer proves a shared SDK-level
-mechanic. PR767 itself remains frozen while the external walker is developed; a material Product
-contradiction discovered by the walk returns to PR767 classification rather than being patched around
-in test infrastructure.
+The patient-zero route proved ordinary Send, read-position ownership, Jump Latest, real
+Stop/cancellation, Conversation-scoped stopped presentation, fresh Send after Stop, Diagnostics ZIP,
+Context Profile export, original-selection restoration and zero test-owned Conversation residue.
+
+Fresh Product instances now discover the reusable route through:
+
+~~~text
+VexLife-Prod AGENTS.md
+-> docs/foundation/TEST-PROOF-FOUNDATION.md
+-> tools/journey-walker/README.md
+~~~
+
+The browser realization remains Product-local. Do not reactivate this completed work merely to build
+another feature journey: consume the merged Walker and add the smallest target-specific route needed
+by the new feature. Broad SDK/framework extraction still waits for a materially different second
+consumer.
 
 ## Why this is its own VexWork Project
 
