@@ -5,7 +5,7 @@
 // rightful Product localization source into the shared inventory contract.
 //
 //   node scripts/build-localization-inventory.mjs --fetch
-//   node scripts/build-localization-inventory.mjs --fetch --check
+//   node scripts/build-localization-inventory.mjs --fetch --build all --check
 //   node scripts/build-localization-inventory.mjs --subject vexlife-prod --fetch
 //   node scripts/build-localization-inventory.mjs --subject vexlife-android --source <checkout>
 
@@ -46,6 +46,7 @@ function parseArgs(argv) {
     else throw new Error(`unexpected argument ${arg}`);
   }
   if (args.fetch && args.source) throw new Error('choose --fetch or --source, not both');
+  if (args.source && args.build === 'all') throw new Error('--source requires one exact --build');
   if (args.source && !args.subject) throw new Error('--source requires one --subject because Products have separate repositories');
   return args;
 }
@@ -53,6 +54,11 @@ function parseArgs(argv) {
 const readJson = (relative) => JSON.parse(fs.readFileSync(path.join(ROOT, relative), 'utf8'));
 const stable = (value) => JSON.stringify(value, null, 2) + '\n';
 const git = (cwd, ...args) => execFileSync('git', ['-C', cwd, ...args], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+// Read committed bytes, not mutable checkout files. A matching HEAD alone is not
+// proof that the working tree still contains Product-owned source.
+const sourceBytes = (source, commit, resource) => execFileSync('git', ['-C', source, 'show', `${commit}:${resource}`], {
+  encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 32 * 1024 * 1024,
+});
 
 function subjectFor(catalog, slug) {
   const subject = catalog.subjects.find((row) => row.slug === slug || row.subjectRef === slug);
@@ -80,9 +86,7 @@ const PRODUCERS = Object.freeze({
     sourcePaths: androidSourcePaths,
     project({ subject, buildRef, lens, source }) {
       const sourceStrings = androidSourcePaths(subject).flatMap((resource) => {
-        const file = path.join(source, resource);
-        if (!fs.existsSync(file)) throw new Error(`missing Android string resource ${resource}`);
-        return androidSourceStrings(fs.readFileSync(file, 'utf8'), { sourcePath: resource });
+        return androidSourceStrings(sourceBytes(source, lens.sourceSnapshot.commit, resource), { sourcePath: resource });
       });
       return projectAndroidLocalizationInventoryFromSourceStrings({
         subjectRef: subject.subjectRef,
@@ -97,9 +101,7 @@ const PRODUCERS = Object.freeze({
     sourcePaths: () => [...VEXLIFE_PROD_STRING_SOURCE_PATHS],
     project({ subject, buildRef, lens, source }) {
       const sourceFiles = Object.fromEntries(VEXLIFE_PROD_STRING_SOURCE_PATHS.map((sourcePath) => {
-        const file = path.join(source, sourcePath);
-        if (!fs.existsSync(file)) throw new Error(`missing VexLife Prod localization source ${sourcePath}`);
-        return [sourcePath, fs.readFileSync(file, 'utf8')];
+        return [sourcePath, sourceBytes(source, lens.sourceSnapshot.commit, sourcePath)];
       }));
       return projectVexLifeProdLocalizationInventory({
         subjectRef: subject.subjectRef,
@@ -204,11 +206,11 @@ function sourceCheckoutFor({ args, subject, build, producer }) {
   };
 }
 
-function buildOne({ args, catalog, subjectSlug }) {
+function buildOne({ args, catalog, subjectSlug, buildRef }) {
   const subject = subjectFor(catalog, subjectSlug);
   const producer = PRODUCERS[subject.slug];
   if (!producer) throw new Error(`${subject.slug} has no Localization source adapter yet`);
-  const build = buildFor(subject, args.build);
+  const build = buildFor(subject, buildRef);
   const lens = readJson(path.posix.join(LENS_DIR, build.lens));
   const { source, temporary } = sourceCheckoutFor({ args, subject, build, producer });
 
@@ -218,7 +220,7 @@ function buildOne({ args, catalog, subjectSlug }) {
       ...buildLocalizationArtifacts({
         catalog,
         subjectSlug: subject.slug,
-        buildRef: args.build,
+        buildRef,
         lens,
         source,
       }),
@@ -232,7 +234,14 @@ function main() {
   const args = parseArgs(process.argv.slice(2));
   const catalog = readJson(CATALOG);
   const subjects = args.subject ? [args.subject] : supportedLocalizationSubjects();
-  const built = subjects.map((subjectSlug) => buildOne({ args, catalog, subjectSlug }));
+  // The producer registry owns admission; the catalog owns standing build identity.
+  // No Stable/Main allowlist of historical pins or counts (screen-lens.localization.bind).
+  const built = subjects.flatMap((subjectSlug) => {
+    const subject = subjectFor(catalog, subjectSlug);
+    const builds = args.build === 'all' ? subject.lens.builds.map((row) => row.buildRef) : [args.build];
+    return builds.map((buildRef) => buildOne({ args, catalog, subjectSlug, buildRef }));
+  });
+  if (!built.length) throw new Error('no standing Localization builds selected');
 
   fs.mkdirSync(path.join(ROOT, OUTPUT_DIR), { recursive: true });
   const stale = [];
@@ -256,7 +265,7 @@ function main() {
     console.error(JSON.stringify({
       state: 'STALE',
       build: args.build,
-      subjects: built.map((result) => result.subject.slug),
+      subjects: built.map((result) => `${result.subject.slug}:${result.inventory.buildRef}`),
       stale,
       fix: 'npm run localization:build',
     }, null, 2));
@@ -270,6 +279,7 @@ function main() {
     build: args.build,
     subjects: built.map((result) => ({
       subject: result.subject.slug,
+      buildRef: result.inventory.buildRef,
       sourceCommit: result.inventory.sourceSnapshot.commit,
       summary: result.inventory.summary,
     })),

@@ -1,0 +1,80 @@
+name: VexBoard Screen Lens Integrity
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-head:
+    name: Screen Lens exact-head integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Bind witness to checkout
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          mkdir -p .screen-lens-proof
+          {
+            printf 'base=%s\n' "$BASE_SHA"
+            printf 'head=%s\n' "$(git rev-parse HEAD)"
+            printf 'tree=%s\n' "$(git rev-parse HEAD^{tree})"
+            node --version
+            npm --version
+            git --version
+          } | tee .screen-lens-proof/identity.txt
+          cp projects/vexboard/lens/catalog.json .screen-lens-proof/catalog.json
+      - name: Repository and generated-currentness witness
+        id: repository
+        run: |
+          set -o pipefail
+          npm run review 2>&1 | tee .screen-lens-proof/repository.log
+      - name: Exact Product source witness
+        id: source
+        if: ${{ !cancelled() }}
+        run: |
+          set -o pipefail
+          npm run localization:check 2>&1 | tee .screen-lens-proof/localization.log
+      - name: Install pinned browser proof dependencies
+        id: install
+        if: ${{ !cancelled() }}
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npx playwright --version | tee .screen-lens-proof/browser-version.txt
+      - name: Lived Screen Lens experience witness
+        id: experience
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: |
+          set -o pipefail
+          npm run lens:experience 2>&1 | tee .screen-lens-proof/browser.log
+      - name: Record witness outcomes (not Relay terminal authority)
+        if: always()
+        env:
+          REPOSITORY: ${{ steps.repository.outcome }}
+          SOURCE: ${{ steps.source.outcome }}
+          BROWSER: ${{ steps.experience.outcome }}
+        run: |
+          mkdir -p .screen-lens-proof
+          printf 'repository=%s\nsource=%s\nbrowser=%s\n' "$REPOSITORY" "$SOURCE" "$BROWSER" | tee .screen-lens-proof/outcomes.txt
+          test "$REPOSITORY" = success && test "$SOURCE" = success && test "$BROWSER" = success
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screen-lens-integrity-${{ github.run_id }}-${{ github.run_attempt }}
+          path: .screen-lens-proof/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30

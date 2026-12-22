@@ -255,7 +255,7 @@ function promote(args) {
     fs.writeFileSync(ctx.adapterFile, stable(pinTo(adapter, commit)));
   }
   fs.writeFileSync(path.join(ROOT, CATALOG), stable(result.catalog));
-  console.log(JSON.stringify({ state: 'PASS', promoted: true, subject: ctx.subject.slug, from: before, to: commit, next: 'npm run lens:verify, then commit the catalog, adapter and lens' }, null, 2));
+  console.log(JSON.stringify({ state: 'PASS', promoted: true, subject: ctx.subject.slug, from: before, to: commit, next: 'npm run localization:build && npm run components:build && npm run review; prove all affected Screen Lens relationships before integration' }, null, 2));
 }
 
 function remoteHead(url, branch) {

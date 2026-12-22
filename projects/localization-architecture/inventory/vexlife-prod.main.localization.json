@@ -7,8 +7,8 @@
   "sourceSnapshot": {
     "repositoryRef": "repo.vexlife-prod",
     "repositoryUrl": "https://github.com/VexGPT/VexLife-Prod",
-    "commit": "a0edba10c93a95dae1a16d0f915f07788c5112ba",
-    "observedAt": "2026-11-21"
+    "commit": "02d9c7a6248d693189cfce44fca93b4a6500832a",
+    "observedAt": "2026-11-30"
   },
   "producer": {
     "ref": "producer.vexboard.localization.vexlife-prod-string-catalog",
@@ -24,70 +24,70 @@
       "localeRef": "ar",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "de",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "es",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "fr",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "hi",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "ja",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "ko",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "pt",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "zh-Hans",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     },
     {
       "localeRef": "zh-Hant",
       "role": "VARIANT",
       "completeness": "OBSERVED_COMPLETE",
-      "observedStringCount": 1029,
+      "observedStringCount": 1085,
       "missingStringCount": 0
     }
   ],
@@ -1112,6 +1112,90 @@
       "sourceStringRef": "vexlife-prod:workspace.button.voice-input-stop",
       "sourceKey": "workspace.button.voice-input-stop",
       "sourceValue": "Stop local dictation",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.button.workspace-checks-allow",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.allow-checks",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "elementKind": "BUTTON",
+      "bindingRole": "LABEL",
+      "textRole": "LABEL",
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-checks-allow",
+      "sourceKey": "workspace.button.workspace-checks-allow",
+      "sourceValue": "Allow checks",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.button.workspace-checks-revoke",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.stop-checks",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "elementKind": "BUTTON",
+      "bindingRole": "LABEL",
+      "textRole": "LABEL",
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-checks-revoke",
+      "sourceKey": "workspace.button.workspace-checks-revoke",
+      "sourceValue": "Stop checks",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.button.workspace-effects-allow",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.allow-changes",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "elementKind": "BUTTON",
+      "bindingRole": "LABEL",
+      "textRole": "LABEL",
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-effects-allow",
+      "sourceKey": "workspace.button.workspace-effects-allow",
+      "sourceValue": "Allow changes",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.button.workspace-effects-revoke",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.stop-changes",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "elementKind": "BUTTON",
+      "bindingRole": "LABEL",
+      "textRole": "LABEL",
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-effects-revoke",
+      "sourceKey": "workspace.button.workspace-effects-revoke",
+      "sourceValue": "Stop changes",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.button.workspace-runs-allow",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.allow-tests",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "elementKind": "BUTTON",
+      "bindingRole": "LABEL",
+      "textRole": "LABEL",
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-runs-allow",
+      "sourceKey": "workspace.button.workspace-runs-allow",
+      "sourceValue": "Allow tests",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.button.workspace-runs-revoke",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.stop-tests",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "elementKind": "BUTTON",
+      "bindingRole": "LABEL",
+      "textRole": "LABEL",
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-runs-revoke",
+      "sourceKey": "workspace.button.workspace-runs-revoke",
+      "sourceValue": "Stop tests",
       "sourcePath": "localization/strings/source/workspace.json"
     },
     {
@@ -2949,6 +3033,76 @@
       "sourcePath": "localization/strings/source/workspace.json"
     },
     {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.description.first-local-start-ready-to-send",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation.response-progress",
+      "parentElementRef": "element.vexlife-workspace.companion.conversation",
+      "elementKind": "TEXT",
+      "bindingRole": "SUPPORTING",
+      "textRole": "SUPPORTING",
+      "sourceStringRef": "vexlife-prod:workspace.description.first-local-start-ready-to-send",
+      "sourceKey": "workspace.description.first-local-start-ready-to-send",
+      "sourceValue": "You can send now. The first local reply may take a little longer. This startup step doesn’t happen on every message.",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.description.first-local-start-sent",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation.response-progress",
+      "parentElementRef": "element.vexlife-workspace.companion.conversation",
+      "elementKind": "TEXT",
+      "bindingRole": "SUPPORTING",
+      "textRole": "SUPPORTING",
+      "sourceStringRef": "vexlife-prod:workspace.description.first-local-start-sent",
+      "sourceKey": "workspace.description.first-local-start-sent",
+      "sourceValue": "Your message is in. Vex is finishing local startup before answering. This startup step doesn’t happen on every message.",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.description.follow-up-readiness-preparing",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation.response-progress",
+      "parentElementRef": "element.vexlife-workspace.companion.conversation",
+      "elementKind": "TEXT",
+      "bindingRole": "SUPPORTING",
+      "textRole": "SUPPORTING",
+      "sourceStringRef": "vexlife-prod:workspace.description.follow-up-readiness-preparing",
+      "sourceKey": "workspace.description.follow-up-readiness-preparing",
+      "sourceValue": "Vex is preparing the current conversation for faster follow-ups.",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.description.follow-up-readiness-successor-reset",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation.response-progress",
+      "parentElementRef": "element.vexlife-workspace.companion.conversation",
+      "elementKind": "TEXT",
+      "bindingRole": "SUPPORTING",
+      "textRole": "SUPPORTING",
+      "sourceStringRef": "vexlife-prod:workspace.description.follow-up-readiness-successor-reset",
+      "sourceKey": "workspace.description.follow-up-readiness-successor-reset",
+      "sourceValue": "Vex is starting fresh follow-up preparation from the current conversation.",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.description.follow-up-readiness-will-prepare",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation.response-progress",
+      "parentElementRef": "element.vexlife-workspace.companion.conversation",
+      "elementKind": "TEXT",
+      "bindingRole": "SUPPORTING",
+      "textRole": "SUPPORTING",
+      "sourceStringRef": "vexlife-prod:workspace.description.follow-up-readiness-will-prepare",
+      "sourceKey": "workspace.description.follow-up-readiness-will-prepare",
+      "sourceValue": "Vex will prepare the current conversation for faster follow-ups as you continue.",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
       "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.description.home-boundary",
       "surfaceRef": "screen.vexlife-workspace",
       "screenRef": "screen.vexlife-workspace",
@@ -4402,6 +4556,20 @@
       "sourceStringRef": "vexlife-prod:workspace.heading.conversation-empty-private",
       "sourceKey": "workspace.heading.conversation-empty-private",
       "sourceValue": "Private conversation",
+      "sourcePath": "localization/strings/source/workspace.json"
+    },
+    {
+      "occurrenceRef": "occurrence.localization.vexlife-prod.workspace.heading.first-local-start",
+      "surfaceRef": "screen.vexlife-workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation.response-progress",
+      "parentElementRef": "element.vexlife-workspace.companion.conversation",
+      "elementKind": "TEXT",
+      "bindingRole": "TITLE",
+      "textRole": "TITLE",
+      "sourceStringRef": "vexlife-prod:workspace.heading.first-local-start",
+      "sourceKey": "workspace.heading.first-local-start",
+      "sourceValue": "Starting Vex locally",
       "sourcePath": "localization/strings/source/workspace.json"
     },
     {
@@ -14306,32 +14474,6 @@
       }
     },
     {
-      "sourceStringRef": "vexlife-prod:setup.status.model-recommended",
-      "sourceKey": "setup.status.model-recommended",
-      "sourceValue": "recommended for this Mac",
-      "sourcePath": "localization/strings/source/setup.json",
-      "formatSignature": "",
-      "placeholders": [],
-      "mapped": false,
-      "occurrenceRefs": [],
-      "elementRefs": [],
-      "screenRefs": [],
-      "surfaceRefs": [],
-      "bindingRoles": [],
-      "localeVariants": {
-        "ar": "موصى به لهذا الـ Mac",
-        "de": "für diesen Mac empfohlen",
-        "es": "recomendado para este Mac",
-        "fr": "recommandé pour ce Mac",
-        "hi": "इस Mac के लिए सुझाया गया",
-        "ja": "この Mac におすすめ",
-        "ko": "이 Mac에 권장",
-        "pt": "recomendado para este Mac",
-        "zh-Hans": "推荐用于这台 Mac",
-        "zh-Hant": "推薦用於這台 Mac"
-      }
-    },
-    {
       "sourceStringRef": "vexlife-prod:setup.status.model-size-mismatch",
       "sourceKey": "setup.status.model-size-mismatch",
       "sourceValue": "{affected} GiB of files do not match their expected size",
@@ -17182,6 +17324,32 @@
       }
     },
     {
+      "sourceStringRef": "vexlife-prod:workspace.button.partner-api-connect",
+      "sourceKey": "workspace.button.partner-api-connect",
+      "sourceValue": "Connect to API",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الاتصال بواجهة API",
+        "de": "Mit API verbinden",
+        "es": "Conectar a la API",
+        "fr": "Se connecter à l’API",
+        "hi": "API से कनेक्ट करें",
+        "ja": "API に接続",
+        "ko": "API에 연결",
+        "pt": "Conectar à API",
+        "zh-Hans": "连接 API",
+        "zh-Hant": "連接 API"
+      }
+    },
+    {
       "sourceStringRef": "vexlife-prod:workspace.button.private-begin",
       "sourceKey": "workspace.button.private-begin",
       "sourceValue": "Go private",
@@ -18275,6 +18443,222 @@
         "pt": "Parar ditado local",
         "zh-Hans": "停止本地听写",
         "zh-Hant": "停止本機聽寫"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-checks-allow",
+      "sourceKey": "workspace.button.workspace-checks-allow",
+      "sourceValue": "Allow checks",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.button.workspace-checks-allow"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.settings.local-sources.allow-checks"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "LABEL"
+      ],
+      "localeVariants": {
+        "ar": "السماح بالفحوصات",
+        "de": "Prüfungen erlauben",
+        "es": "Permitir comprobaciones",
+        "fr": "Autoriser les vérifications",
+        "hi": "जाँच की अनुमति दें",
+        "ja": "チェックを許可",
+        "ko": "검사 허용",
+        "pt": "Permitir verificações",
+        "zh-Hans": "允许检查",
+        "zh-Hant": "允許檢查"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-checks-revoke",
+      "sourceKey": "workspace.button.workspace-checks-revoke",
+      "sourceValue": "Stop checks",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.button.workspace-checks-revoke"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.settings.local-sources.stop-checks"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "LABEL"
+      ],
+      "localeVariants": {
+        "ar": "إيقاف الفحوصات",
+        "de": "Prüfungen stoppen",
+        "es": "Detener comprobaciones",
+        "fr": "Arrêter les vérifications",
+        "hi": "जाँच रोकें",
+        "ja": "チェックを停止",
+        "ko": "검사 중지",
+        "pt": "Parar verificações",
+        "zh-Hans": "停止检查",
+        "zh-Hant": "停止檢查"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-effects-allow",
+      "sourceKey": "workspace.button.workspace-effects-allow",
+      "sourceValue": "Allow changes",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.button.workspace-effects-allow"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.settings.local-sources.allow-changes"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "LABEL"
+      ],
+      "localeVariants": {
+        "ar": "السماح بالتغييرات",
+        "de": "Änderungen erlauben",
+        "es": "Permitir cambios",
+        "fr": "Autoriser les modifications",
+        "hi": "बदलाव की अनुमति दें",
+        "ja": "変更を許可",
+        "ko": "변경 허용",
+        "pt": "Permitir alterações",
+        "zh-Hans": "允许更改",
+        "zh-Hant": "允許變更"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-effects-revoke",
+      "sourceKey": "workspace.button.workspace-effects-revoke",
+      "sourceValue": "Stop changes",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.button.workspace-effects-revoke"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.settings.local-sources.stop-changes"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "LABEL"
+      ],
+      "localeVariants": {
+        "ar": "إيقاف التغييرات",
+        "de": "Änderungen stoppen",
+        "es": "Detener cambios",
+        "fr": "Arrêter les modifications",
+        "hi": "बदलाव रोकें",
+        "ja": "変更を停止",
+        "ko": "변경 중지",
+        "pt": "Parar alterações",
+        "zh-Hans": "停止更改",
+        "zh-Hant": "停止變更"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-runs-allow",
+      "sourceKey": "workspace.button.workspace-runs-allow",
+      "sourceValue": "Allow tests",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.button.workspace-runs-allow"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.settings.local-sources.allow-tests"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "LABEL"
+      ],
+      "localeVariants": {
+        "ar": "السماح بالاختبارات",
+        "de": "Tests erlauben",
+        "es": "Permitir pruebas",
+        "fr": "Autoriser les tests",
+        "hi": "परीक्षण की अनुमति दें",
+        "ja": "テストを許可",
+        "ko": "테스트 허용",
+        "pt": "Permitir testes",
+        "zh-Hans": "允许测试",
+        "zh-Hant": "允許測試"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.button.workspace-runs-revoke",
+      "sourceKey": "workspace.button.workspace-runs-revoke",
+      "sourceValue": "Stop tests",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.button.workspace-runs-revoke"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.settings.local-sources.stop-tests"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "LABEL"
+      ],
+      "localeVariants": {
+        "ar": "إيقاف الاختبارات",
+        "de": "Tests stoppen",
+        "es": "Detener pruebas",
+        "fr": "Arrêter les tests",
+        "hi": "परीक्षण रोकें",
+        "ja": "テストを停止",
+        "ko": "테스트 중지",
+        "pt": "Parar testes",
+        "zh-Hans": "停止测试",
+        "zh-Hant": "停止測試"
       }
     },
     {
@@ -23338,6 +23722,186 @@
       }
     },
     {
+      "sourceStringRef": "vexlife-prod:workspace.description.first-local-start-ready-to-send",
+      "sourceKey": "workspace.description.first-local-start-ready-to-send",
+      "sourceValue": "You can send now. The first local reply may take a little longer. This startup step doesn’t happen on every message.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.description.first-local-start-ready-to-send"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.conversation.response-progress"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "SUPPORTING"
+      ],
+      "localeVariants": {
+        "ar": "يمكنك الإرسال الآن. قد يستغرق الرد المحلي الأول وقتًا أطول قليلًا. لا تتكرر خطوة التشغيل هذه مع كل رسالة.",
+        "de": "Du kannst jetzt senden. Die erste lokale Antwort kann etwas länger dauern. Dieser Startschritt wiederholt sich nicht bei jeder Nachricht.",
+        "es": "Puedes enviar ahora. La primera respuesta local puede tardar un poco más. Este paso de inicio no se repite con cada mensaje.",
+        "fr": "Vous pouvez envoyer maintenant. La première réponse locale peut prendre un peu plus de temps. Cette étape de démarrage ne se répète pas à chaque message.",
+        "hi": "आप अभी भेज सकते हैं। पहला स्थानीय जवाब थोड़ा अधिक समय ले सकता है। यह स्टार्टअप चरण हर संदेश पर दोहराया नहीं जाता।",
+        "ja": "今すぐ送信できます。最初のローカル返信には少し時間がかかることがあります。この起動手順はメッセージごとには繰り返されません。",
+        "ko": "지금 보내도 됩니다. 첫 로컬 답변은 조금 더 오래 걸릴 수 있습니다. 이 시작 단계는 메시지마다 반복되지 않습니다.",
+        "pt": "Você já pode enviar. A primeira resposta local pode demorar um pouco mais. Esta etapa de inicialização não se repete a cada mensagem.",
+        "zh-Hans": "你现在就可以发送。第一条本地回复可能会多花一点时间。这个启动步骤不会在每条消息上重复。",
+        "zh-Hant": "你現在就可以傳送。第一則本機回覆可能會多花一點時間。這個啟動步驟不會在每則訊息上重複。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.description.first-local-start-sent",
+      "sourceKey": "workspace.description.first-local-start-sent",
+      "sourceValue": "Your message is in. Vex is finishing local startup before answering. This startup step doesn’t happen on every message.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.description.first-local-start-sent"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.conversation.response-progress"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "SUPPORTING"
+      ],
+      "localeVariants": {
+        "ar": "تم إرسال رسالتك. يُكمل Vex التشغيل المحلي قبل الرد. لا تتكرر خطوة التشغيل هذه مع كل رسالة.",
+        "de": "Deine Nachricht ist angekommen. Vex schließt den lokalen Start ab, bevor es antwortet. Dieser Startschritt wiederholt sich nicht bei jeder Nachricht.",
+        "es": "Tu mensaje ya está enviado. Vex está terminando el inicio local antes de responder. Este paso de inicio no se repite con cada mensaje.",
+        "fr": "Votre message est bien parti. Vex termine son démarrage local avant de répondre. Cette étape de démarrage ne se répète pas à chaque message.",
+        "hi": "आपका संदेश पहुँच गया है। जवाब देने से पहले Vex स्थानीय स्टार्टअप पूरा कर रहा है। यह स्टार्टअप चरण हर संदेश पर दोहराया नहीं जाता।",
+        "ja": "メッセージは届いています。Vex は返信する前にローカル起動を完了しています。この起動手順はメッセージごとには繰り返されません。",
+        "ko": "메시지가 전달되었습니다. Vex가 답변하기 전에 로컬 시작을 마무리하고 있습니다. 이 시작 단계는 메시지마다 반복되지 않습니다.",
+        "pt": "Sua mensagem foi enviada. O Vex está concluindo a inicialização local antes de responder. Esta etapa de inicialização não se repete a cada mensagem.",
+        "zh-Hans": "你的消息已经送达。Vex 正在完成本地启动，然后就会回复。这个启动步骤不会在每条消息上重复。",
+        "zh-Hant": "你的訊息已經送達。Vex 正在完成本機啟動，然後就會回覆。這個啟動步驟不會在每則訊息上重複。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.description.follow-up-readiness-preparing",
+      "sourceKey": "workspace.description.follow-up-readiness-preparing",
+      "sourceValue": "Vex is preparing the current conversation for faster follow-ups.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.description.follow-up-readiness-preparing"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.conversation.response-progress"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "SUPPORTING"
+      ],
+      "localeVariants": {
+        "ar": "يُحضّر Vex المحادثة الحالية الآن لتسريع الردود اللاحقة.",
+        "de": "Vex bereitet die aktuelle Unterhaltung für schnellere Folgeantworten vor.",
+        "es": "Vex está preparando la conversación actual para que las respuestas siguientes comiencen más rápido.",
+        "fr": "Vex prépare la conversation actuelle pour accélérer le démarrage des réponses suivantes.",
+        "hi": "Vex मौजूदा बातचीत को अगले जवाब जल्दी शुरू करने के लिए तैयार कर रहा है।",
+        "ja": "Vex は現在の会話を準備し、フォローアップをより速く開始できるようにしています。",
+        "ko": "Vex가 현재 대화를 준비해 후속 응답을 더 빨리 시작할 수 있게 하고 있습니다.",
+        "pt": "O Vex está preparando a conversa atual para que as próximas respostas comecem mais rápido.",
+        "zh-Hans": "Vex 正在准备当前对话，让后续回复更快开始。",
+        "zh-Hant": "Vex 正在準備目前對話，讓後續回覆更快開始。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.description.follow-up-readiness-successor-reset",
+      "sourceKey": "workspace.description.follow-up-readiness-successor-reset",
+      "sourceValue": "Vex is starting fresh follow-up preparation from the current conversation.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.description.follow-up-readiness-successor-reset"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.conversation.response-progress"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "SUPPORTING"
+      ],
+      "localeVariants": {
+        "ar": "يبدأ Vex إعدادًا جديدًا للردود اللاحقة انطلاقًا من المحادثة الحالية.",
+        "de": "Vex beginnt die Vorbereitung für Folgeantworten neu aus der aktuellen Unterhaltung.",
+        "es": "Vex está iniciando de nuevo la preparación de respuestas siguientes a partir de la conversación actual.",
+        "fr": "Vex recommence la préparation des réponses suivantes à partir de la conversation actuelle.",
+        "hi": "Vex मौजूदा बातचीत से अगले जवाबों की तैयारी नए सिरे से शुरू कर रहा है।",
+        "ja": "Vex は現在の会話からフォローアップの準備を新しく始めています。",
+        "ko": "Vex가 현재 대화를 기준으로 후속 응답 준비를 새로 시작하고 있습니다.",
+        "pt": "O Vex está reiniciando a preparação das próximas respostas a partir da conversa atual.",
+        "zh-Hans": "Vex 正在从当前对话重新开始后续回复的准备。",
+        "zh-Hant": "Vex 正在從目前對話重新開始後續回覆的準備。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.description.follow-up-readiness-will-prepare",
+      "sourceKey": "workspace.description.follow-up-readiness-will-prepare",
+      "sourceValue": "Vex will prepare the current conversation for faster follow-ups as you continue.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.description.follow-up-readiness-will-prepare"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.conversation.response-progress"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "SUPPORTING"
+      ],
+      "localeVariants": {
+        "ar": "سيُحضّر Vex المحادثة الحالية لتسريع الردود اللاحقة مع استمرارك.",
+        "de": "Vex bereitet die aktuelle Unterhaltung für schnellere Folgeantworten vor, während du weitermachst.",
+        "es": "Vex preparará la conversación actual para que las respuestas siguientes comiencen más rápido a medida que continúes.",
+        "fr": "Vex préparera la conversation actuelle pour accélérer le démarrage des réponses suivantes à mesure que vous continuez.",
+        "hi": "आपके आगे बढ़ने पर Vex मौजूदा बातचीत को अगले जवाब जल्दी शुरू करने के लिए तैयार करेगा।",
+        "ja": "このまま続けると、Vex は現在の会話を準備し、フォローアップをより速く開始できるようにします。",
+        "ko": "계속 대화하면 Vex가 현재 대화를 준비해 후속 응답을 더 빨리 시작할 수 있게 합니다.",
+        "pt": "À medida que você continuar, o Vex preparará a conversa atual para que as próximas respostas comecem mais rápido.",
+        "zh-Hans": "随着你继续对话，Vex 会准备当前对话，让后续回复更快开始。",
+        "zh-Hant": "隨著你繼續對話，Vex 會準備目前對話，讓後續回覆更快開始。"
+      }
+    },
+    {
       "sourceStringRef": "vexlife-prod:workspace.description.home-boundary",
       "sourceKey": "workspace.description.home-boundary",
       "sourceValue": "This presentation does not open or mutate your Vex Home. Canonical Conversation and completed-turn context stay upstream in VexLife.",
@@ -23785,7 +24349,7 @@
     {
       "sourceStringRef": "vexlife-prod:workspace.description.model-cache-recommendation-27b",
       "sourceKey": "workspace.description.model-cache-recommendation-27b",
-      "sourceValue": "1 is the current lived safety floor for 27B after the earlier many-cache memory failure; it is not claimed as the fastest setting.",
+      "sourceValue": "Lower memory use is the current lived safety setting for 27B after the earlier many-cache memory failure. It is not claimed to be the fastest.",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -23796,22 +24360,22 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "القيمة 1 هي حد الأمان المثبت عمليًا حاليًا لـ 27B بعد مشكلة الذاكرة السابقة الناتجة عن تعدد إدخالات التخزين المؤقت؛ ولا يُدّعى أنها الإعداد الأسرع.",
-        "de": "1 ist der derzeit im Betrieb bestätigte Sicherheitswert für 27B nach dem früheren Speicherproblem mit vielen Caches; dies wird nicht als schnellste Einstellung behauptet.",
-        "es": "1 es el límite de seguridad actual comprobado en uso real para 27B tras el problema anterior de memoria con muchas cachés; no se afirma que sea la configuración más rápida.",
-        "fr": "1 est la limite de sécurité actuellement validée en usage réel pour 27B après le précédent problème de mémoire lié à de nombreux caches ; ce réglage n’est pas présenté comme le plus rapide.",
-        "hi": "1, पहले कई कैश के कारण हुई मेमोरी समस्या के बाद 27B के लिए वर्तमान में वास्तविक उपयोग से प्रमाणित सुरक्षा सीमा है; इसे सबसे तेज़ सेटिंग नहीं माना गया है।",
-        "ja": "1 は、以前の複数キャッシュによるメモリ問題の後に 27B で実運用確認された現在の安全値です。最速の設定であるとは主張していません。",
-        "ko": "1은 이전 다중 캐시 메모리 문제 이후 27B에서 실제 사용으로 확인된 현재 안전값입니다. 가장 빠른 설정이라고 주장하는 값은 아닙니다.",
-        "pt": "1 é o limite de segurança atual comprovado em uso real para o 27B após o problema anterior de memória com muitos caches; não é apresentado como a configuração mais rápida.",
-        "zh-Hans": "1 是 27B 在此前多缓存内存问题之后经实际运行验证的当前安全值；并不表示它是最快的设置。",
-        "zh-Hant": "1 是 27B 在此前多快取記憶體問題之後經實際執行驗證的目前安全值；並不表示它是最快的設定。"
+        "ar": "استخدام ذاكرة أقل هو إعداد الأمان المثبت عمليًا حاليًا لـ 27B بعد مشكلة الذاكرة السابقة الناتجة عن تعدد ذاكرات التخزين المؤقت. ولا يُدّعى أنه الإعداد الأسرع.",
+        "de": "Weniger Speicher zu nutzen ist nach dem früheren Speicherfehler mit vielen Caches derzeit die im Betrieb bestätigte Sicherheitseinstellung für 27B. Sie wird nicht als schnellste Einstellung bezeichnet.",
+        "es": "Menor uso de memoria es la configuración de seguridad actualmente validada en uso real para 27B tras el problema anterior de memoria con muchas cachés. No se afirma que sea la más rápida.",
+        "fr": "L’utilisation de moins de mémoire est actuellement le réglage de sécurité validé en usage réel pour 27B après l’ancien problème de mémoire lié à de nombreux caches. Il n’est pas présenté comme le réglage le plus rapide.",
+        "hi": "कम मेमोरी उपयोग, पहले कई कैश के कारण हुई मेमोरी समस्या के बाद 27B के लिए वास्तविक उपयोग में प्रमाणित मौजूदा सुरक्षित सेटिंग है। इसे सबसे तेज़ सेटिंग नहीं माना गया है।",
+        "ja": "「メモリ使用量を抑える」は、以前の複数キャッシュによるメモリ問題の後に 27B で実運用確認された現在の安全設定です。最速の設定であるとは主張していません。",
+        "ko": "'메모리 사용 줄이기'는 이전 다중 캐시 메모리 문제 이후 27B에서 실제 사용으로 확인된 현재의 안전 설정입니다. 가장 빠른 설정이라고 주장하지는 않습니다.",
+        "pt": "Menor uso de memória é a configuração de segurança atualmente validada em uso real para o 27B após o problema anterior de memória com muitos caches. Não é apresentada como a configuração mais rápida.",
+        "zh-Hans": "“较低内存占用”是 27B 在此前多缓存内存问题之后经实际运行验证的当前安全设置；并不表示它是最快的设置。",
+        "zh-Hant": "「較低記憶體占用」是 27B 在此前多快取記憶體問題之後經實際執行驗證的目前安全設定；並不表示它是最快的設定。"
       }
     },
     {
       "sourceStringRef": "vexlife-prod:workspace.description.model-cache-recommendation-4b",
       "sourceKey": "workspace.description.model-cache-recommendation-4b",
-      "sourceValue": "Standard is recommended right now. Higher levels are still experimental because the highest setting previously caused a long repetitive response and heavy memory use.",
+      "sourceValue": "More conversation ready is now recommended for 4B follow-ups. Lived testing showed much less repeated processing and a much faster next response, while Lower memory use remains available. Most conversation ready is still experimental because it previously caused a long repetitive response and heavy memory use.",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -23822,22 +24386,22 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "يُنصح حاليًا بالإعداد القياسي. لا تزال المستويات الأعلى تجريبية لأن أعلى إعداد تسبب سابقًا في استجابة تكرارية طويلة واستخدام مرتفع للذاكرة.",
-        "de": "Standard wird derzeit empfohlen. Höhere Stufen bleiben experimentell, weil die höchste Einstellung zuvor zu einer langen Wiederholungsschleife und hoher Speichernutzung führte.",
-        "es": "Se recomienda Estándar por ahora. Los niveles superiores siguen siendo experimentales porque la configuración más alta produjo antes una respuesta larga y repetitiva y un uso elevado de memoria.",
-        "fr": "Standard est recommandé pour le moment. Les niveaux supérieurs restent expérimentaux, car le réglage le plus élevé a précédemment provoqué une longue réponse répétitive et une forte utilisation de la mémoire.",
-        "hi": "अभी Standard की सलाह दी जाती है। ऊँचे स्तर अभी भी प्रयोगात्मक हैं क्योंकि सबसे ऊँची सेटिंग ने पहले लंबा दोहराव वाला जवाब और भारी मेमोरी उपयोग पैदा किया था।",
-        "ja": "現在は Standard を推奨します。高い設定はまだ実験段階です。以前、最大設定で長い反復応答と大きなメモリ使用が発生しました。",
-        "ko": "현재는 Standard를 권장합니다. 높은 단계는 아직 실험적입니다. 이전에 가장 높은 설정에서 긴 반복 응답과 높은 메모리 사용이 발생했습니다.",
-        "pt": "Standard é recomendado por enquanto. Os níveis mais altos continuam experimentais porque a configuração máxima anteriormente causou uma resposta longa e repetitiva e alto uso de memória.",
-        "zh-Hans": "目前建议使用 Standard。更高档位仍属实验性，因为最高设置此前曾导致长时间重复回复和较高的内存占用。",
-        "zh-Hant": "目前建議使用 Standard。更高檔位仍屬實驗性，因為最高設定此前曾導致長時間重複回覆和較高的記憶體佔用。"
+        "ar": "يوصى الآن بـ «إبقاء المزيد من المحادثة جاهزًا» للردود اللاحقة على 4B. أظهر الاختبار الفعلي انخفاضًا كبيرًا في المعالجة المتكررة وبدءًا أسرع بكثير للرد التالي، مع بقاء خيار «استخدام أقل للذاكرة» متاحًا. لا يزال «إبقاء أكبر قدر من المحادثة جاهزًا» تجريبيًا لأنه تسبب سابقًا في استجابة طويلة متكررة واستخدام مرتفع للذاكرة.",
+        "de": "Für Folgeantworten mit 4B wird jetzt „Mehr Unterhaltung bereithalten“ empfohlen. Im Praxistest gab es deutlich weniger wiederholte Verarbeitung und die nächste Antwort startete viel schneller; „Weniger Speicher nutzen“ bleibt weiterhin verfügbar. „Möglichst viel Unterhaltung bereithalten“ bleibt experimentell, weil es zuvor zu einer langen repetitiven Antwort und hoher Speichernutzung führte.",
+        "es": "Ahora se recomienda «Mantener más conversación lista» para las respuestas siguientes con 4B. En pruebas reales redujo mucho el procesamiento repetido y la siguiente respuesta comenzó mucho más rápido, mientras que «Menor uso de memoria» sigue disponible. «Mantener la mayor parte de la conversación lista» continúa siendo experimental porque antes produjo una respuesta larga y repetitiva y un uso elevado de memoria.",
+        "fr": "« Garder plus de conversation prête » est désormais recommandé pour les réponses suivantes avec 4B. Lors des tests réels, cela a nettement réduit le traitement répété et accéléré fortement le démarrage de la réponse suivante, tandis que « Moins de mémoire » reste disponible. « Garder le plus de conversation prête » reste expérimental, car il a auparavant provoqué une longue réponse répétitive et une forte utilisation de la mémoire.",
+        "hi": "4B के अगले जवाबों के लिए अब “ज़्यादा बातचीत तैयार रखें” की सलाह दी जाती है। वास्तविक परीक्षण में इससे दोहराई जाने वाली प्रोसेसिंग बहुत कम हुई और अगला जवाब काफी जल्दी शुरू हुआ, जबकि “कम मेमोरी उपयोग” का विकल्प उपलब्ध रहता है। “सबसे ज़्यादा बातचीत तैयार रखें” अभी भी प्रयोगात्मक है क्योंकि पहले इससे लंबा दोहराव वाला जवाब और अधिक मेमोरी उपयोग हुआ था।",
+        "ja": "4B のフォローアップでは、現在「会話をより多く準備」を推奨します。実運用テストでは繰り返し処理が大幅に減り、次の応答がかなり速く開始しました。「メモリ使用量を抑える」も引き続き選べます。「会話を最大限準備」は、以前に長い反復応答と大きなメモリ使用が発生したため、引き続き実験的です。",
+        "ko": "4B 후속 응답에는 이제 '더 많은 대화 준비'를 권장합니다. 실제 테스트에서 반복 처리가 크게 줄고 다음 응답이 훨씬 빨리 시작되었으며, '메모리 사용 줄이기' 옵션도 계속 사용할 수 있습니다. '가장 많은 대화 준비'는 이전에 긴 반복 응답과 높은 메모리 사용이 발생했기 때문에 여전히 실험적입니다.",
+        "pt": "Agora, «Manter mais conversa pronta» é recomendado para respostas seguintes com 4B. Nos testes reais, isso reduziu bastante o processamento repetido e fez a próxima resposta começar muito mais rápido, enquanto «Menor uso de memória» continua disponível. «Manter o máximo de conversa pronta» continua experimental porque anteriormente causou uma resposta longa e repetitiva e alto uso de memória.",
+        "zh-Hans": "现在建议 4B 的后续回复使用“让更多对话保持就绪”。实际测试表明，它显著减少了重复处理，并让下一次回复快得多地开始；“较低内存占用”仍然可选。“让最多对话保持就绪”仍属实验性，因为它此前曾导致长时间重复回复和较高的内存占用。",
+        "zh-Hant": "現在建議 4B 的後續回覆使用「讓更多對話保持就緒」。實際測試表明，它大幅減少了重複處理，並讓下一次回覆快得多地開始；「較低記憶體占用」仍然可選。「讓最多對話保持就緒」仍屬實驗性，因為它此前曾導致長時間重複回覆和較高的記憶體占用。"
       }
     },
     {
       "sourceStringRef": "vexlife-prod:workspace.description.model-cache-recommendation-untuned",
       "sourceKey": "workspace.description.model-cache-recommendation-untuned",
-      "sourceValue": "1 keeps the current safety floor for this model until a model-specific cache recommendation is lived-tested.",
+      "sourceValue": "Lower memory use remains the safety setting for this model until a model-specific follow-up/memory recommendation is lived-tested.",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -23848,16 +24412,16 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "تحافظ القيمة 1 على حد الأمان الحالي لهذا النموذج إلى أن يتم اختبار توصية تخزين مؤقت خاصة به عمليًا.",
-        "de": "1 behält für dieses Modell den aktuellen Sicherheitswert bei, bis eine modellspezifische Cache-Empfehlung im Betrieb getestet wurde.",
-        "es": "1 mantiene el límite de seguridad actual de este modelo hasta que se pruebe en uso real una recomendación de caché específica para él.",
-        "fr": "1 conserve la limite de sécurité actuelle pour ce modèle jusqu’à ce qu’une recommandation de cache propre à ce modèle soit validée en usage réel.",
-        "hi": "1 इस मॉडल के लिए वर्तमान सुरक्षा सीमा बनाए रखता है, जब तक मॉडल-विशिष्ट कैश अनुशंसा वास्तविक उपयोग में परीक्षित न हो जाए।",
-        "ja": "このモデル固有のキャッシュ推奨値が実運用で確認されるまでは、1 を現在の安全値として維持します。",
-        "ko": "이 모델에 맞는 캐시 권장값이 실제 사용으로 검증될 때까지 1을 현재 안전값으로 유지합니다.",
-        "pt": "1 mantém o limite de segurança atual deste modelo até que uma recomendação específica de cache seja testada em uso real.",
-        "zh-Hans": "在获得该模型专属缓存建议的实际运行验证之前，1 将继续作为当前安全值。",
-        "zh-Hant": "在獲得該模型專屬快取建議的實際執行驗證之前，1 將繼續作為目前安全值。"
+        "ar": "يبقى استخدام ذاكرة أقل هو إعداد الأمان لهذا النموذج إلى أن يتم اختبار توصية خاصة بهذا النموذج لسرعة الردود اللاحقة واستخدام الذاكرة عمليًا.",
+        "de": "Weniger Speicher zu nutzen bleibt die Sicherheitseinstellung für dieses Modell, bis eine modellspezifische Empfehlung für Folgeantworten und Speicher im Betrieb getestet wurde.",
+        "es": "Menor uso de memoria sigue siendo la configuración de seguridad de este modelo hasta que se pruebe en uso real una recomendación específica para este modelo sobre respuestas siguientes y memoria.",
+        "fr": "L’utilisation de moins de mémoire reste le réglage de sécurité pour ce modèle jusqu’à ce qu’une recommandation propre à ce modèle sur les réponses suivantes et la mémoire soit validée en usage réel.",
+        "hi": "कम मेमोरी उपयोग इस मॉडल के लिए सुरक्षित सेटिंग बनी रहती है, जब तक इस मॉडल के लिए अगले जवाबों और मेमोरी की खास अनुशंसा वास्तविक उपयोग में परीक्षित न हो जाए।",
+        "ja": "このモデル固有のフォローアップ性能とメモリに関する推奨値が実運用で確認されるまでは、「メモリ使用量を抑える」が安全設定として維持されます。",
+        "ko": "이 모델에 맞는 후속 응답/메모리 권장값이 실제 사용으로 검증될 때까지 '메모리 사용 줄이기'가 안전 설정으로 유지됩니다.",
+        "pt": "Menor uso de memória continua sendo a configuração de segurança deste modelo até que uma recomendação específica do modelo para respostas seguintes e memória seja testada em uso real.",
+        "zh-Hans": "在获得该模型专属的后续回复/内存建议并通过实际运行验证之前，“较低内存占用”将继续作为该模型的安全设置。",
+        "zh-Hant": "在獲得該模型專屬的後續回覆／記憶體建議並通過實際執行驗證之前，「較低記憶體占用」將繼續作為該模型的安全設定。"
       }
     },
     {
@@ -23889,7 +24453,7 @@
     {
       "sourceStringRef": "vexlife-prod:workspace.description.model-prompt-cache-entries",
       "sourceKey": "workspace.description.model-prompt-cache-entries",
-      "sourceValue": "Vex can keep some of the recent conversation ready between replies. Keeping more ready may reduce waiting on follow-up replies, but it uses more memory. Standard is recommended.",
+      "sourceValue": "Vex can keep recent conversation processing ready between replies. Keeping more ready may reduce repeated work and make follow-ups start faster, but it uses more memory. Vex manages the cache itself; this setting only chooses the tradeoff. Changes take effect after restarting the selected model; Conversation and Memory are not rewritten.",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -23900,16 +24464,16 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "يمكن لـ Vex إبقاء جزء من المحادثة الأخيرة جاهزًا بين الردود. إبقاء المزيد جاهزًا قد يقلل انتظار الردود التالية، لكنه يستخدم ذاكرة أكبر. يُوصى بالإعداد القياسي.",
-        "de": "Vex kann Teile der letzten Unterhaltung zwischen Antworten bereithalten. Mehr bereitzuhalten kann Wartezeit bei Folgeantworten verringern, benötigt aber mehr Speicher. Standard wird empfohlen.",
-        "es": "Vex puede mantener parte de la conversación reciente lista entre respuestas. Mantener más preparada puede reducir la espera en respuestas siguientes, pero usa más memoria. Se recomienda Estándar.",
-        "fr": "Vex peut garder une partie de la conversation récente prête entre les réponses. En garder davantage peut réduire l’attente pour les réponses suivantes, mais utilise plus de mémoire. Standard est recommandé.",
-        "hi": "Vex जवाबों के बीच हाल की बातचीत का कुछ हिस्सा तैयार रख सकता है। अधिक हिस्सा तैयार रखने से अगले जवाब का इंतज़ार कम हो सकता है, लेकिन अधिक मेमोरी लगेगी। Standard की सलाह दी जाती है।",
-        "ja": "Vex は返信の間、最近の会話の一部をすぐ使える状態に保てます。多く保つほど次の返信の待ち時間が減る可能性がありますが、より多くのメモリを使います。Standard を推奨します。",
-        "ko": "Vex는 답변 사이에 최근 대화 일부를 바로 사용할 수 있게 유지할 수 있습니다. 더 많이 유지하면 후속 답변 대기 시간이 줄 수 있지만 메모리를 더 사용합니다. Standard를 권장합니다.",
-        "pt": "O Vex pode manter parte da conversa recente pronta entre respostas. Manter mais conteúdo pronto pode reduzir a espera nas respostas seguintes, mas usa mais memória. Recomenda-se Standard.",
-        "zh-Hans": "Vex 可以在两次回复之间让最近对话的一部分保持就绪。保留得越多，后续回复的等待时间可能越短，但会占用更多内存。建议使用 Standard。",
-        "zh-Hant": "Vex 可以在兩次回覆之間讓最近對話的一部分保持就緒。保留得越多，後續回覆的等待時間可能越短，但會佔用更多記憶體。建議使用 Standard。"
+        "ar": "يمكن لـ Vex إبقاء معالجة جزء من المحادثة الأخيرة جاهزة بين الردود. إبقاء المزيد جاهزًا قد يقلل العمل المتكرر ويجعل الردود اللاحقة تبدأ أسرع، لكنه يستخدم ذاكرة أكبر. يدير Vex التخزين المؤقت بنفسه؛ هذا الإعداد يختار فقط هذا التوازن. تسري التغييرات بعد إعادة تشغيل النموذج المحدد؛ ولا تتم إعادة كتابة Conversation أو Memory.",
+        "de": "Vex kann die Verarbeitung der letzten Unterhaltung zwischen Antworten bereithalten. Mehr bereitzuhalten kann wiederholte Arbeit verringern und Folgeantworten schneller starten lassen, benötigt aber mehr Speicher. Vex verwaltet den Cache selbst; diese Einstellung wählt nur den Kompromiss. Änderungen gelten nach dem Neustart des ausgewählten Modells; Conversation und Memory werden nicht neu geschrieben.",
+        "es": "Vex puede mantener preparado el procesamiento de la conversación reciente entre respuestas. Mantener más listo puede reducir trabajo repetido y hacer que las respuestas siguientes comiencen antes, pero usa más memoria. Vex administra la caché por sí mismo; este ajuste solo elige ese equilibrio. Los cambios se aplican después de reiniciar el modelo seleccionado; Conversation y Memory no se reescriben.",
+        "fr": "Vex peut garder prêt le traitement de la conversation récente entre les réponses. En garder davantage prêt peut réduire le travail répété et accélérer le démarrage des réponses suivantes, mais utilise plus de mémoire. Vex gère lui-même le cache ; ce réglage choisit seulement ce compromis. Les changements s’appliquent après le redémarrage du modèle sélectionné ; Conversation et Memory ne sont pas réécrites.",
+        "hi": "Vex जवाबों के बीच हाल की बातचीत की प्रोसेसिंग को तैयार रख सकता है। ज़्यादा तैयार रखने से दोहराया जाने वाला काम कम हो सकता है और अगले जवाब जल्दी शुरू हो सकते हैं, लेकिन अधिक मेमोरी लगेगी। कैश को Vex खुद संभालता है; यह सेटिंग सिर्फ इस संतुलन को चुनती है। बदलाव चुने हुए मॉडल को फिर से शुरू करने के बाद लागू होते हैं; Conversation और Memory दोबारा नहीं लिखे जाते।",
+        "ja": "Vex は返信の間、最近の会話の処理を準備済みにしておけます。より多く保持すると、繰り返し処理を減らしてフォローアップの開始を速くできる可能性がありますが、より多くのメモリを使います。キャッシュ自体は Vex が管理し、この設定はそのバランスだけを選びます。変更は選択したモデルを再起動した後に反映され、Conversation と Memory は書き換えられません。",
+        "ko": "Vex는 답변 사이에 최근 대화의 처리 상태를 준비해 둘 수 있습니다. 더 많이 준비해 두면 반복 작업을 줄이고 후속 답변을 더 빨리 시작할 수 있지만 메모리를 더 사용합니다. 캐시는 Vex가 직접 관리하며, 이 설정은 그 균형만 선택합니다. 변경 사항은 선택한 모델을 다시 시작한 뒤 적용되며 Conversation과 Memory는 다시 쓰지 않습니다.",
+        "pt": "O Vex pode manter pronto o processamento da conversa recente entre respostas. Manter mais conteúdo pronto pode reduzir trabalho repetido e fazer as respostas seguintes começarem mais rápido, mas usa mais memória. O Vex gerencia o cache por conta própria; esta configuração apenas escolhe esse equilíbrio. As alterações entram em vigor após reiniciar o modelo selecionado; Conversation e Memory não são reescritas.",
+        "zh-Hans": "Vex 可以在两次回复之间保留最近对话的处理状态。保留更多内容可能减少重复处理，让后续回复更快开始，但会占用更多内存。缓存本身由 Vex 管理；此设置只选择这种取舍。更改会在重启所选模型后生效；Conversation 和 Memory 不会被重写。",
+        "zh-Hant": "Vex 可以在兩次回覆之間保留最近對話的處理狀態。保留更多內容可能減少重複處理，讓後續回覆更快開始，但會佔用更多記憶體。快取本身由 Vex 管理；此設定只選擇這種取捨。變更會在重新啟動所選模型後生效；Conversation 和 Memory 不會被重寫。"
       }
     },
     {
@@ -23962,6 +24526,58 @@
         "pt": "Escolha qual modelo local o Vex usa. Modelos menores geralmente respondem mais rápido e usam menos memória. Selecionar um modelo não muda o modelo em execução até você pressionar Iniciar.",
         "zh-Hans": "选择 Vex 使用的本地模型。较小的模型通常响应更快、占用内存更少。选择模型不会改变正在运行的模型，直到你按下“启动”。",
         "zh-Hant": "選擇 Vex 使用的本機模型。較小的模型通常回應更快、佔用記憶體更少。選擇模型不會改變正在執行的模型，直到你按下「啟動」。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.description.partner-api",
+      "sourceKey": "workspace.description.partner-api",
+      "sourceValue": "Connect VexLife to a supported external model provider while Vex keeps owning your Conversation, Memory, and model choice.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "اربط VexLife بموفّر نموذج خارجي مدعوم مع بقاء Vex مالكًا للمحادثة والذاكرة واختيار النموذج.",
+        "de": "Verbinde VexLife mit einem unterstützten externen Modellanbieter, während Vex weiterhin deine Conversation, Memory und Modellauswahl besitzt.",
+        "es": "Conecta VexLife a un proveedor de modelos externo compatible mientras Vex sigue siendo el dueño de tu Conversation, Memory y elección de modelo.",
+        "fr": "Connectez VexLife à un fournisseur de modèle externe pris en charge tout en laissant Vex propriétaire de votre Conversation, de votre Mémoire et du choix du modèle.",
+        "hi": "VexLife को किसी समर्थित बाहरी मॉडल प्रदाता से जोड़ें, जबकि Conversation, Memory और मॉडल चयन का स्वामित्व Vex के पास ही रहता है।",
+        "ja": "Vex が会話、メモリ、モデル選択の所有者であり続けたまま、VexLife を対応する外部モデルプロバイダーに接続します。",
+        "ko": "Vex가 대화, 메모리, 모델 선택의 소유권을 유지한 채 VexLife를 지원되는 외부 모델 제공자에 연결합니다.",
+        "pt": "Conecte o VexLife a um provedor de modelo externo compatível enquanto o Vex continua sendo o responsável pela sua Conversation, Memory e escolha de modelo.",
+        "zh-Hans": "将 VexLife 连接到受支持的外部模型提供商，同时仍由 Vex 掌管你的对话、记忆和模型选择。",
+        "zh-Hant": "將 VexLife 連接到支援的外部模型提供商，同時仍由 Vex 掌管你的對話、記憶和模型選擇。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.description.partner-api-held-funding",
+      "sourceKey": "workspace.description.partner-api-held-funding",
+      "sourceValue": "The connection path is built. We’re holding live provider testing because this phase isn’t funded for paid API testing yet. Connect will unlock after that testing is funded and passes.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "مسار الاتصال مبني بالفعل. نوقف اختبار الموفّر المباشر لأن هذه المرحلة لم تُموَّل بعد لاختبارات API المدفوعة. سيُفتح الاتصال بعد تمويل تلك الاختبارات واجتيازها.",
+        "de": "Der Verbindungspfad ist gebaut. Live-Anbietertests bleiben zurückgestellt, weil diese Phase noch nicht für kostenpflichtige API-Tests finanziert ist. Connect wird freigeschaltet, sobald diese Tests finanziert und bestanden sind.",
+        "es": "La ruta de conexión ya está construida. Mantenemos en pausa las pruebas en vivo con proveedores porque esta fase aún no tiene financiación para pruebas de API de pago. Conectar se habilitará cuando esas pruebas estén financiadas y aprobadas.",
+        "fr": "Le chemin de connexion est construit. Nous suspendons les tests fournisseur en direct car cette phase n’est pas encore financée pour les tests d’API payants. La connexion sera activée une fois ces tests financés et réussis.",
+        "hi": "कनेक्शन पथ बन चुका है। इस चरण में सशुल्क API परीक्षण के लिए अभी फंडिंग नहीं है, इसलिए लाइव प्रदाता परीक्षण रोका गया है। परीक्षण के लिए फंडिंग मिलने और उसके पास होने के बाद कनेक्ट अनलॉक होगा।",
+        "ja": "接続経路は構築済みです。このフェーズでは有料 API のライブテスト予算がまだないため、プロバイダーのライブテストを保留しています。テストの資金が確保され、合格した後に接続を有効にします。",
+        "ko": "연결 경로는 이미 구축되어 있습니다. 이 단계에는 유료 API 테스트 예산이 아직 없어 실시간 제공자 테스트를 보류합니다. 테스트 자금이 확보되고 통과하면 연결 기능이 열립니다.",
+        "pt": "O caminho de conexão já está construído. Os testes ao vivo com provedores estão em espera porque esta fase ainda não tem financiamento para testes de API pagos. A conexão será liberada quando esses testes forem financiados e aprovados.",
+        "zh-Hans": "连接路径已经构建完成。由于本阶段尚无付费 API 测试资金，我们暂缓实时提供商测试。等测试获得资金并通过后，“连接”将会开放。",
+        "zh-Hant": "連接路徑已經建置完成。由於本階段尚無付費 API 測試資金，我們暫緩即時提供商測試。等測試獲得資金並通過後，「連接」將會開放。"
       }
     },
     {
@@ -27539,6 +28155,42 @@
       }
     },
     {
+      "sourceStringRef": "vexlife-prod:workspace.heading.first-local-start",
+      "sourceKey": "workspace.heading.first-local-start",
+      "sourceValue": "Starting Vex locally",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": true,
+      "occurrenceRefs": [
+        "occurrence.localization.vexlife-prod.workspace.heading.first-local-start"
+      ],
+      "elementRefs": [
+        "element.vexlife-workspace.companion.conversation.response-progress"
+      ],
+      "screenRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "surfaceRefs": [
+        "screen.vexlife-workspace"
+      ],
+      "bindingRoles": [
+        "TITLE"
+      ],
+      "localeVariants": {
+        "ar": "جارٍ تشغيل Vex محليًا",
+        "de": "Vex wird lokal gestartet",
+        "es": "Iniciando Vex localmente",
+        "fr": "Démarrage local de Vex",
+        "hi": "Vex को स्थानीय रूप से शुरू किया जा रहा है",
+        "ja": "Vex をローカルで起動しています",
+        "ko": "Vex를 로컬에서 시작하는 중",
+        "pt": "Iniciando o Vex localmente",
+        "zh-Hans": "正在本地启动 Vex",
+        "zh-Hant": "正在本機啟動 Vex"
+      }
+    },
+    {
       "sourceStringRef": "vexlife-prod:workspace.heading.local-asr",
       "sourceKey": "workspace.heading.local-asr",
       "sourceValue": "Local voice recognition",
@@ -27718,6 +28370,32 @@
         "pt": "Modelos",
         "zh-Hans": "模型",
         "zh-Hant": "模型"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.heading.partner-api",
+      "sourceKey": "workspace.heading.partner-api",
+      "sourceValue": "Partner APIs",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "واجهات API للشركاء",
+        "de": "Partner-APIs",
+        "es": "API de socios",
+        "fr": "API partenaires",
+        "hi": "पार्टनर API",
+        "ja": "Partner API",
+        "ko": "파트너 API",
+        "pt": "APIs de parceiros",
+        "zh-Hans": "合作方 API",
+        "zh-Hant": "合作方 API"
       }
     },
     {
@@ -33246,7 +33924,7 @@
     {
       "sourceStringRef": "vexlife-prod:workspace.label.model-cache-level-1",
       "sourceKey": "workspace.label.model-cache-level-1",
-      "sourceValue": "Standard",
+      "sourceValue": "Lower memory use",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -33257,22 +33935,22 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "قياسي",
-        "de": "Standard",
-        "es": "Estándar",
-        "fr": "Standard",
-        "hi": "Standard",
-        "ja": "Standard",
-        "ko": "Standard",
-        "pt": "Standard",
-        "zh-Hans": "Standard",
-        "zh-Hant": "Standard"
+        "ar": "استخدام أقل للذاكرة",
+        "de": "Weniger Speicher nutzen",
+        "es": "Menor uso de memoria",
+        "fr": "Moins de mémoire",
+        "hi": "कम मेमोरी उपयोग",
+        "ja": "メモリ使用量を抑える",
+        "ko": "메모리 사용 줄이기",
+        "pt": "Menor uso de memória",
+        "zh-Hans": "较低内存占用",
+        "zh-Hant": "較低記憶體占用"
       }
     },
     {
       "sourceStringRef": "vexlife-prod:workspace.label.model-cache-level-2",
       "sourceKey": "workspace.label.model-cache-level-2",
-      "sourceValue": "More recent conversation ready",
+      "sourceValue": "More conversation ready",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -33283,22 +33961,22 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "إبقاء المزيد من المحادثة الأخيرة جاهزًا",
-        "de": "Mehr der letzten Unterhaltung bereithalten",
-        "es": "Mantener lista más conversación reciente",
-        "fr": "Garder davantage de conversation récente prête",
-        "hi": "हाल की बातचीत का अधिक हिस्सा तैयार रखें",
-        "ja": "最近の会話をより多く準備",
-        "ko": "최근 대화를 더 많이 준비",
-        "pt": "Manter mais da conversa recente pronta",
-        "zh-Hans": "让更多最近对话保持就绪",
-        "zh-Hant": "讓更多最近對話保持就緒"
+        "ar": "إبقاء المزيد من المحادثة جاهزًا",
+        "de": "Mehr Unterhaltung bereithalten",
+        "es": "Mantener más conversación lista",
+        "fr": "Garder plus de conversation prête",
+        "hi": "ज़्यादा बातचीत तैयार रखें",
+        "ja": "会話をより多く準備",
+        "ko": "더 많은 대화 준비",
+        "pt": "Manter mais conversa pronta",
+        "zh-Hans": "让更多对话保持就绪",
+        "zh-Hant": "讓更多對話保持就緒"
       }
     },
     {
       "sourceStringRef": "vexlife-prod:workspace.label.model-cache-level-3",
       "sourceKey": "workspace.label.model-cache-level-3",
-      "sourceValue": "Most recent conversation ready",
+      "sourceValue": "Most conversation ready",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -33309,16 +33987,16 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "إبقاء أكبر قدر من المحادثة الأخيرة جاهزًا",
-        "de": "Möglichst viel der letzten Unterhaltung bereithalten",
-        "es": "Mantener lista la mayor parte de la conversación reciente",
-        "fr": "Garder le plus de conversation récente prête",
-        "hi": "हाल की बातचीत का सबसे अधिक हिस्सा तैयार रखें",
-        "ja": "最近の会話を最大限準備",
-        "ko": "최근 대화를 가장 많이 준비",
-        "pt": "Manter o máximo da conversa recente pronta",
-        "zh-Hans": "让最多的最近对话保持就绪",
-        "zh-Hant": "讓最多的最近對話保持就緒"
+        "ar": "إبقاء أكبر قدر من المحادثة جاهزًا",
+        "de": "Möglichst viel Unterhaltung bereithalten",
+        "es": "Mantener la mayor parte de la conversación lista",
+        "fr": "Garder le plus de conversation prête",
+        "hi": "सबसे ज़्यादा बातचीत तैयार रखें",
+        "ja": "会話を最大限準備",
+        "ko": "가장 많은 대화 준비",
+        "pt": "Manter o máximo de conversa pronta",
+        "zh-Hans": "让最多对话保持就绪",
+        "zh-Hant": "讓最多對話保持就緒"
       }
     },
     {
@@ -33345,6 +34023,110 @@
         "pt": "novo — ainda não testado em uso real",
         "zh-Hans": "新增 — 尚未经过实际运行测试",
         "zh-Hant": "新增 — 尚未經過實際執行測試"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.label.model-capability-provider-native-tools",
+      "sourceKey": "workspace.label.model-capability-provider-native-tools",
+      "sourceValue": "Provider-native tools",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "أدوات الموفّر الأصلية",
+        "de": "Anbieter-native Tools",
+        "es": "Herramientas nativas del proveedor",
+        "fr": "Outils natifs du fournisseur",
+        "hi": "प्रदाता-नेटिव टूल",
+        "ja": "プロバイダーのネイティブツール",
+        "ko": "제공자 네이티브 도구",
+        "pt": "Ferramentas nativas do provedor",
+        "zh-Hans": "提供商原生工具",
+        "zh-Hant": "提供商原生工具"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.label.model-capability-reasoning-effort",
+      "sourceKey": "workspace.label.model-capability-reasoning-effort",
+      "sourceValue": "Reasoning effort",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "مستوى جهد الاستدلال",
+        "de": "Denkaufwand",
+        "es": "Esfuerzo de razonamiento",
+        "fr": "Effort de raisonnement",
+        "hi": "रीज़निंग प्रयास",
+        "ja": "推論の強度",
+        "ko": "추론 강도",
+        "pt": "Esforço de raciocínio",
+        "zh-Hans": "推理强度",
+        "zh-Hant": "推理強度"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.label.model-capability-vex-reach",
+      "sourceKey": "workspace.label.model-capability-vex-reach",
+      "sourceValue": "Vex reach",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "وصول Vex",
+        "de": "Vex-Zugriff",
+        "es": "Alcance de Vex",
+        "fr": "Accès de Vex",
+        "hi": "Vex पहुँच",
+        "ja": "Vex のリーチ",
+        "ko": "Vex 접근",
+        "pt": "Alcance do Vex",
+        "zh-Hans": "Vex 访问能力",
+        "zh-Hant": "Vex 存取能力"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.label.model-capability-visual-input",
+      "sourceKey": "workspace.label.model-capability-visual-input",
+      "sourceValue": "Visual input",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "إدخال مرئي",
+        "de": "Visuelle Eingabe",
+        "es": "Entrada visual",
+        "fr": "Entrée visuelle",
+        "hi": "विज़ुअल इनपुट",
+        "ja": "画像入力",
+        "ko": "시각 입력",
+        "pt": "Entrada visual",
+        "zh-Hans": "视觉输入",
+        "zh-Hant": "視覺輸入"
       }
     },
     {
@@ -33760,7 +34542,7 @@
     {
       "sourceStringRef": "vexlife-prod:workspace.label.model-prompt-cache-entries",
       "sourceKey": "workspace.label.model-prompt-cache-entries",
-      "sourceValue": "Keep recent conversation ready",
+      "sourceValue": "Follow-up readiness",
       "sourcePath": "localization/strings/source/workspace.json",
       "formatSignature": "",
       "placeholders": [],
@@ -33771,16 +34553,16 @@
       "surfaceRefs": [],
       "bindingRoles": [],
       "localeVariants": {
-        "ar": "إبقاء المحادثة الأخيرة جاهزة",
-        "de": "Letzte Unterhaltung bereithalten",
-        "es": "Mantener lista la conversación reciente",
-        "fr": "Garder la conversation récente prête",
-        "hi": "हाल की बातचीत तैयार रखें",
-        "ja": "最近の会話をすぐ使える状態にする",
-        "ko": "최근 대화를 바로 쓸 수 있게 유지",
-        "pt": "Manter a conversa recente pronta",
-        "zh-Hans": "让最近的对话保持就绪",
-        "zh-Hant": "讓最近的對話保持就緒"
+        "ar": "جاهزية الردود اللاحقة",
+        "de": "Bereitschaft für Folgeantworten",
+        "es": "Preparación para respuestas siguientes",
+        "fr": "Préparation des réponses suivantes",
+        "hi": "अगले जवाबों की तैयारी",
+        "ja": "フォローアップの準備",
+        "ko": "후속 응답 준비",
+        "pt": "Preparação para respostas seguintes",
+        "zh-Hans": "后续回复就绪",
+        "zh-Hant": "後續回覆就緒"
       }
     },
     {
@@ -33945,6 +34727,84 @@
         "pt": "mais do que este Mac tem",
         "zh-Hans": "超出这台 Mac 的容量",
         "zh-Hant": "超出這台 Mac 的容量"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.label.partner-api-key",
+      "sourceKey": "workspace.label.partner-api-key",
+      "sourceValue": "API key",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "مفتاح API",
+        "de": "API-Schlüssel",
+        "es": "Clave de API",
+        "fr": "Clé API",
+        "hi": "API कुंजी",
+        "ja": "API キー",
+        "ko": "API 키",
+        "pt": "Chave de API",
+        "zh-Hans": "API 密钥",
+        "zh-Hant": "API 金鑰"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.label.partner-api-provider",
+      "sourceKey": "workspace.label.partner-api-provider",
+      "sourceValue": "Provider",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الموفّر",
+        "de": "Anbieter",
+        "es": "Proveedor",
+        "fr": "Fournisseur",
+        "hi": "प्रदाता",
+        "ja": "プロバイダー",
+        "ko": "제공자",
+        "pt": "Provedor",
+        "zh-Hans": "提供商",
+        "zh-Hant": "提供商"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.label.partner-api-workspace",
+      "sourceKey": "workspace.label.partner-api-workspace",
+      "sourceValue": "Anthropic workspace ID (optional)",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "معرّف مساحة عمل Anthropic (اختياري)",
+        "de": "Anthropic-Workspace-ID (optional)",
+        "es": "ID de espacio de trabajo de Anthropic (opcional)",
+        "fr": "ID d’espace de travail Anthropic (facultatif)",
+        "hi": "Anthropic workspace ID (वैकल्पिक)",
+        "ja": "Anthropic ワークスペース ID（任意）",
+        "ko": "Anthropic 워크스페이스 ID(선택)",
+        "pt": "ID do workspace da Anthropic (opcional)",
+        "zh-Hans": "Anthropic 工作区 ID（可选）",
+        "zh-Hant": "Anthropic 工作區 ID（選填）"
       }
     },
     {
@@ -41410,6 +42270,84 @@
       }
     },
     {
+      "sourceStringRef": "vexlife-prod:workspace.status.model-capability-available",
+      "sourceKey": "workspace.status.model-capability-available",
+      "sourceValue": "Available now",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "متاح الآن",
+        "de": "Jetzt verfügbar",
+        "es": "Disponible ahora",
+        "fr": "Disponible maintenant",
+        "hi": "अभी उपलब्ध",
+        "ja": "今利用できます",
+        "ko": "지금 사용 가능",
+        "pt": "Disponível agora",
+        "zh-Hans": "当前可用",
+        "zh-Hant": "目前可用"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.model-capability-held",
+      "sourceKey": "workspace.status.model-capability-held",
+      "sourceValue": "Not active now",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "غير نشط الآن",
+        "de": "Derzeit nicht aktiv",
+        "es": "No está activo ahora",
+        "fr": "Non actif actuellement",
+        "hi": "अभी सक्रिय नहीं",
+        "ja": "現在は有効ではありません",
+        "ko": "현재 활성화되지 않음",
+        "pt": "Não está ativo agora",
+        "zh-Hans": "当前未启用",
+        "zh-Hant": "目前未啟用"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.model-capability-not-applicable",
+      "sourceKey": "workspace.status.model-capability-not-applicable",
+      "sourceValue": "Not used by this model",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "لا يستخدمه هذا النموذج",
+        "de": "Von diesem Modell nicht verwendet",
+        "es": "Este modelo no lo usa",
+        "fr": "Non utilisé par ce modèle",
+        "hi": "यह मॉडल इसका उपयोग नहीं करता",
+        "ja": "このモデルでは使用しません",
+        "ko": "이 모델에서는 사용하지 않음",
+        "pt": "Este modelo não usa",
+        "zh-Hans": "此模型不使用",
+        "zh-Hant": "此模型不使用"
+      }
+    },
+    {
       "sourceStringRef": "vexlife-prod:workspace.status.model-control-not-lawful",
       "sourceKey": "workspace.status.model-control-not-lawful",
       "sourceValue": "That isn't possible for this model right now.",
@@ -42209,6 +43147,110 @@
       }
     },
     {
+      "sourceStringRef": "vexlife-prod:workspace.status.partner-api-connected",
+      "sourceKey": "workspace.status.partner-api-connected",
+      "sourceValue": "Connection stored. Choose the Partner model and press Start to qualify it before use.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تم حفظ الاتصال. اختر نموذج Partner واضغط «بدء» لتأهيله قبل الاستخدام.",
+        "de": "Verbindung gespeichert. Wähle das Partner-Modell und drücke Start, um es vor der Nutzung zu qualifizieren.",
+        "es": "Conexión guardada. Elige el modelo Partner y pulsa Iniciar para cualificarlo antes de usarlo.",
+        "fr": "Connexion enregistrée. Choisissez le modèle Partner et appuyez sur Démarrer pour le qualifier avant utilisation.",
+        "hi": "कनेक्शन सेव हो गया। Partner मॉडल चुनें और उपयोग से पहले उसे क्वालिफ़ाई करने के लिए Start दबाएँ।",
+        "ja": "接続を保存しました。Partner モデルを選び、使用前に Start を押して認定してください。",
+        "ko": "연결이 저장되었습니다. Partner 모델을 선택하고 사용 전에 Start를 눌러 검증하세요.",
+        "pt": "Conexão salva. Escolha o modelo Partner e pressione Iniciar para qualificá-lo antes do uso.",
+        "zh-Hans": "连接已保存。请选择 Partner 模型并按“启动”，在使用前完成资格验证。",
+        "zh-Hant": "連接已儲存。請選擇 Partner 模型並按「啟動」，在使用前完成資格驗證。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.partner-api-held-funding",
+      "sourceKey": "workspace.status.partner-api-held-funding",
+      "sourceValue": "Live API testing is paused for this phase.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "اختبار API المباشر متوقف مؤقتًا في هذه المرحلة.",
+        "de": "Live-API-Tests sind für diese Phase pausiert.",
+        "es": "Las pruebas de API en vivo están pausadas en esta fase.",
+        "fr": "Les tests API en direct sont en pause pour cette phase.",
+        "hi": "इस चरण के लिए लाइव API परीक्षण रोक दिया गया है।",
+        "ja": "このフェーズではライブ API テストを一時停止しています。",
+        "ko": "이 단계에서는 실시간 API 테스트가 일시 중지되었습니다.",
+        "pt": "Os testes de API ao vivo estão pausados nesta fase.",
+        "zh-Hans": "此阶段的实时 API 测试已暂停。",
+        "zh-Hant": "此階段的即時 API 測試已暫停。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.partner-api-ready",
+      "sourceKey": "workspace.status.partner-api-ready",
+      "sourceValue": "Live API testing is available.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "اختبار API المباشر متاح.",
+        "de": "Live-API-Tests sind verfügbar.",
+        "es": "Las pruebas de API en vivo están disponibles.",
+        "fr": "Les tests API en direct sont disponibles.",
+        "hi": "लाइव API परीक्षण उपलब्ध है।",
+        "ja": "ライブ API テストを利用できます。",
+        "ko": "실시간 API 테스트를 사용할 수 있습니다.",
+        "pt": "Os testes de API ao vivo estão disponíveis.",
+        "zh-Hans": "实时 API 测试可用。",
+        "zh-Hant": "即時 API 測試可用。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.partner-api-unavailable",
+      "sourceKey": "workspace.status.partner-api-unavailable",
+      "sourceValue": "VexLife couldn't update this API connection.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تعذّر على VexLife تحديث اتصال API هذا.",
+        "de": "VexLife konnte diese API-Verbindung nicht aktualisieren.",
+        "es": "VexLife no pudo actualizar esta conexión de API.",
+        "fr": "VexLife n’a pas pu mettre à jour cette connexion API.",
+        "hi": "VexLife इस API कनेक्शन को अपडेट नहीं कर सका।",
+        "ja": "VexLife はこの API 接続を更新できませんでした。",
+        "ko": "VexLife가 이 API 연결을 업데이트하지 못했습니다.",
+        "pt": "O VexLife não conseguiu atualizar esta conexão de API.",
+        "zh-Hans": "VexLife 无法更新此 API 连接。",
+        "zh-Hant": "VexLife 無法更新此 API 連接。"
+      }
+    },
+    {
       "sourceStringRef": "vexlife-prod:workspace.status.private-active",
       "sourceKey": "workspace.status.private-active",
       "sourceValue": "Private",
@@ -42773,6 +43815,84 @@
         "pt": "O VexLife agora aparece em {language}.",
         "zh-Hans": "VexLife 现在以{language}显示。",
         "zh-Hant": "VexLife 現在以{language}顯示。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.sent-resource-local-copy-invalid",
+      "sourceKey": "workspace.status.sent-resource-local-copy-invalid",
+      "sourceValue": "Local copy can't be verified",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تعذّر التحقق من النسخة المحلية",
+        "de": "Lokale Kopie kann nicht überprüft werden",
+        "es": "No se puede verificar la copia local",
+        "fr": "Impossible de vérifier la copie locale",
+        "hi": "स्थानीय कॉपी सत्यापित नहीं की जा सकी",
+        "ja": "ローカルコピーを確認できません",
+        "ko": "로컬 사본을 확인할 수 없습니다",
+        "pt": "Não foi possível verificar a cópia local",
+        "zh-Hans": "无法验证本地副本",
+        "zh-Hant": "無法驗證本機副本"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.sent-resource-local-copy-unavailable",
+      "sourceKey": "workspace.status.sent-resource-local-copy-unavailable",
+      "sourceValue": "Local copy unavailable",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "النسخة المحلية غير متاحة",
+        "de": "Lokale Kopie nicht verfügbar",
+        "es": "Copia local no disponible",
+        "fr": "Copie locale indisponible",
+        "hi": "स्थानीय कॉपी उपलब्ध नहीं है",
+        "ja": "ローカルコピーを利用できません",
+        "ko": "로컬 사본을 사용할 수 없습니다",
+        "pt": "Cópia local indisponível",
+        "zh-Hans": "本地副本不可用",
+        "zh-Hant": "本機副本無法使用"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.sent-resource-review-failed",
+      "sourceKey": "workspace.status.sent-resource-review-failed",
+      "sourceValue": "This file couldn't be reviewed right now.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تعذّرت مراجعة هذا الملف الآن.",
+        "de": "Diese Datei konnte gerade nicht überprüft werden.",
+        "es": "No se pudo revisar este archivo en este momento.",
+        "fr": "Impossible de consulter ce fichier pour le moment.",
+        "hi": "इस फ़ाइल की अभी समीक्षा नहीं की जा सकी।",
+        "ja": "現在、このファイルを確認できませんでした。",
+        "ko": "지금은 이 파일을 검토할 수 없습니다.",
+        "pt": "Não foi possível revisar este arquivo agora.",
+        "zh-Hans": "目前无法查看此文件。",
+        "zh-Hant": "目前無法檢視此檔案。"
       }
     },
     {
@@ -44843,13 +45963,637 @@
         "zh-Hans": "正在停止本地听写…",
         "zh-Hant": "正在停止本機聽寫…"
       }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-allowed",
+      "sourceKey": "workspace.status.workspace-checks-allowed",
+      "sourceValue": "Checks allowed",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الفحوصات مسموحة",
+        "de": "Prüfungen erlaubt",
+        "es": "Comprobaciones permitidas",
+        "fr": "Vérifications autorisées",
+        "hi": "जाँच की अनुमति है",
+        "ja": "チェックを許可",
+        "ko": "검사 허용",
+        "pt": "Verificações permitidas",
+        "zh-Hans": "已允许检查",
+        "zh-Hant": "已允許檢查"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-already-granted",
+      "sourceKey": "workspace.status.workspace-checks-already-granted",
+      "sourceValue": "Checks are already allowed for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الفحوصات مسموحة بالفعل لهذا المجلد.",
+        "de": "Prüfungen für diesen Ordner sind bereits erlaubt.",
+        "es": "Las comprobaciones ya están permitidas para esta carpeta.",
+        "fr": "Les vérifications sont déjà autorisées pour ce dossier.",
+        "hi": "इस फ़ोल्डर की जाँच पहले से अनुमत है।",
+        "ja": "このフォルダのチェックはすでに許可されています。",
+        "ko": "이 폴더의 검사는 이미 허용되어 있습니다.",
+        "pt": "As verificações já estão permitidas para esta pasta.",
+        "zh-Hans": "已允许检查此文件夹。",
+        "zh-Hant": "已允許檢查此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-granted",
+      "sourceKey": "workspace.status.workspace-checks-granted",
+      "sourceValue": "Checks are allowed for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تم السماح بالفحوصات لهذا المجلد.",
+        "de": "Prüfungen für diesen Ordner sind erlaubt.",
+        "es": "Se permiten comprobaciones en esta carpeta.",
+        "fr": "Les vérifications sont autorisées pour ce dossier.",
+        "hi": "इस फ़ोल्डर की जाँच की अनुमति है।",
+        "ja": "このフォルダのチェックを許可しました。",
+        "ko": "이 폴더의 검사가 허용되었습니다.",
+        "pt": "As verificações estão permitidas para esta pasta.",
+        "zh-Hans": "已允许检查此文件夹。",
+        "zh-Hant": "已允許檢查此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-limit-reached",
+      "sourceKey": "workspace.status.workspace-checks-limit-reached",
+      "sourceValue": "Check access could not be granted because the Local Source limit is reached.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تعذر منح صلاحية الفحص لأن حد المصادر المحلية قد تم بلوغه.",
+        "de": "Prüfzugriff konnte nicht gewährt werden, da das Limit für lokale Quellen erreicht ist.",
+        "es": "No se pudo conceder acceso de comprobación porque se alcanzó el límite de fuentes locales.",
+        "fr": "L’accès aux vérifications n’a pas pu être accordé car la limite de sources locales est atteinte.",
+        "hi": "जाँच की पहुँच नहीं दी जा सकी क्योंकि Local Source सीमा पूरी हो गई है।",
+        "ja": "ローカルソースの上限に達しているため、チェックアクセスを許可できませんでした。",
+        "ko": "로컬 소스 한도에 도달하여 검사 권한을 부여할 수 없습니다.",
+        "pt": "Não foi possível conceder acesso de verificação porque o limite de Fontes Locais foi atingido.",
+        "zh-Hans": "已达到本地来源上限，无法授予检查权限。",
+        "zh-Hant": "已達本機來源上限，無法授予檢查權限。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-not-allowed",
+      "sourceKey": "workspace.status.workspace-checks-not-allowed",
+      "sourceValue": "Checks not allowed",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الفحوصات غير مسموحة",
+        "de": "Prüfungen nicht erlaubt",
+        "es": "Comprobaciones no permitidas",
+        "fr": "Vérifications non autorisées",
+        "hi": "जाँच की अनुमति नहीं",
+        "ja": "チェックは許可されていません",
+        "ko": "검사 허용 안 됨",
+        "pt": "Verificações não permitidas",
+        "zh-Hans": "未允许检查",
+        "zh-Hant": "未允許檢查"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-not-granted",
+      "sourceKey": "workspace.status.workspace-checks-not-granted",
+      "sourceValue": "Checks are already stopped for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الفحوصات متوقفة بالفعل لهذا المجلد.",
+        "de": "Prüfungen für diesen Ordner sind bereits gestoppt.",
+        "es": "Las comprobaciones ya están detenidas para esta carpeta.",
+        "fr": "Les vérifications sont déjà arrêtées pour ce dossier.",
+        "hi": "इस फ़ोल्डर की जाँच पहले से रुकी हुई है।",
+        "ja": "このフォルダのチェックはすでに停止されています。",
+        "ko": "이 폴더의 검사는 이미 중지되어 있습니다.",
+        "pt": "As verificações já estão interrompidas para esta pasta.",
+        "zh-Hans": "此文件夹的检查已停止。",
+        "zh-Hant": "此資料夾的檢查已停止。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-revoked",
+      "sourceKey": "workspace.status.workspace-checks-revoked",
+      "sourceValue": "Checks stopped. Vex can still read this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تم إيقاف الفحوصات. لا يزال بإمكان Vex قراءة هذا المجلد.",
+        "de": "Prüfungen gestoppt. Vex kann diesen Ordner weiterhin lesen.",
+        "es": "Comprobaciones detenidas. Vex todavía puede leer esta carpeta.",
+        "fr": "Vérifications arrêtées. Vex peut toujours lire ce dossier.",
+        "hi": "जाँच रोक दी गई है। Vex अभी भी इस फ़ोल्डर को पढ़ सकता है।",
+        "ja": "チェックを停止しました。Vex はこのフォルダを引き続き読み取れます。",
+        "ko": "검사가 중지되었습니다. Vex는 이 폴더를 계속 읽을 수 있습니다.",
+        "pt": "Verificações interrompidas. O Vex ainda pode ler esta pasta.",
+        "zh-Hans": "已停止检查。Vex 仍可读取此文件夹。",
+        "zh-Hant": "已停止檢查。Vex 仍可讀取此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-checks-source-not-current",
+      "sourceKey": "workspace.status.workspace-checks-source-not-current",
+      "sourceValue": "That folder is no longer a current Local Source.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "لم يعد هذا المجلد مصدرًا محليًا حاليًا.",
+        "de": "Dieser Ordner ist keine aktuelle lokale Quelle mehr.",
+        "es": "Esa carpeta ya no es una fuente local actual.",
+        "fr": "Ce dossier n’est plus une source locale actuelle.",
+        "hi": "वह फ़ोल्डर अब वर्तमान Local Source नहीं है।",
+        "ja": "そのフォルダは現在のローカルソースではありません。",
+        "ko": "해당 폴더는 더 이상 현재 로컬 소스가 아닙니다.",
+        "pt": "Essa pasta não é mais uma Fonte Local atual.",
+        "zh-Hans": "该文件夹已不再是当前本地来源。",
+        "zh-Hant": "該資料夾已不再是目前的本機來源。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-already-granted",
+      "sourceKey": "workspace.status.workspace-effects-already-granted",
+      "sourceValue": "Changes are already allowed for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "التغييرات مسموحة بالفعل لهذا المجلد.",
+        "de": "Änderungen für diesen Ordner sind bereits erlaubt.",
+        "es": "Los cambios ya están permitidos para esta carpeta.",
+        "fr": "Les modifications sont déjà autorisées pour ce dossier.",
+        "hi": "इस फ़ोल्डर में बदलाव पहले से अनुमत हैं।",
+        "ja": "このフォルダへの変更はすでに許可されています。",
+        "ko": "이 폴더의 변경은 이미 허용되어 있습니다.",
+        "pt": "As alterações já estão permitidas para esta pasta.",
+        "zh-Hans": "已允许更改此文件夹。",
+        "zh-Hant": "已允許變更此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-granted",
+      "sourceKey": "workspace.status.workspace-effects-granted",
+      "sourceValue": "Changes are allowed for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تم السماح بالتغييرات لهذا المجلد.",
+        "de": "Änderungen für diesen Ordner sind erlaubt.",
+        "es": "Se permiten cambios en esta carpeta.",
+        "fr": "Les modifications sont autorisées pour ce dossier.",
+        "hi": "इस फ़ोल्डर में बदलाव की अनुमति है।",
+        "ja": "このフォルダへの変更を許可しました。",
+        "ko": "이 폴더의 변경이 허용되었습니다.",
+        "pt": "As alterações estão permitidas para esta pasta.",
+        "zh-Hans": "已允许更改此文件夹。",
+        "zh-Hant": "已允許變更此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-limit-reached",
+      "sourceKey": "workspace.status.workspace-effects-limit-reached",
+      "sourceValue": "Change access could not be granted because the Local Source limit is reached.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تعذر منح صلاحية التغيير لأن حد المصادر المحلية قد تم بلوغه.",
+        "de": "Änderungszugriff konnte nicht gewährt werden, da das Limit für lokale Quellen erreicht ist.",
+        "es": "No se pudo conceder acceso de cambio porque se alcanzó el límite de fuentes locales.",
+        "fr": "L’accès aux modifications n’a pas pu être accordé car la limite de sources locales est atteinte.",
+        "hi": "बदलाव की पहुँच नहीं दी जा सकी क्योंकि Local Source सीमा पूरी हो गई है।",
+        "ja": "ローカルソースの上限に達しているため、変更アクセスを許可できませんでした。",
+        "ko": "로컬 소스 한도에 도달하여 변경 권한을 부여할 수 없습니다.",
+        "pt": "Não foi possível conceder acesso de alteração porque o limite de Fontes Locais foi atingido.",
+        "zh-Hans": "已达到本地来源上限，无法授予更改权限。",
+        "zh-Hant": "已達本機來源上限，無法授予變更權限。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-not-granted",
+      "sourceKey": "workspace.status.workspace-effects-not-granted",
+      "sourceValue": "Changes are already stopped for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "التغييرات متوقفة بالفعل لهذا المجلد.",
+        "de": "Änderungen für diesen Ordner sind bereits gestoppt.",
+        "es": "Los cambios ya están detenidos para esta carpeta.",
+        "fr": "Les modifications sont déjà arrêtées pour ce dossier.",
+        "hi": "इस फ़ोल्डर में बदलाव पहले से रोके गए हैं।",
+        "ja": "このフォルダへの変更はすでに停止されています。",
+        "ko": "이 폴더의 변경은 이미 중지되어 있습니다.",
+        "pt": "As alterações já estão interrompidas para esta pasta.",
+        "zh-Hans": "此文件夹的更改已停止。",
+        "zh-Hant": "此資料夾的變更已停止。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-read-only",
+      "sourceKey": "workspace.status.workspace-effects-read-only",
+      "sourceValue": "Read only",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "قراءة فقط",
+        "de": "Nur lesen",
+        "es": "Solo lectura",
+        "fr": "Lecture seule",
+        "hi": "केवल पढ़ने योग्य",
+        "ja": "読み取りのみ",
+        "ko": "읽기 전용",
+        "pt": "Somente leitura",
+        "zh-Hans": "只读",
+        "zh-Hant": "唯讀"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-revoked",
+      "sourceKey": "workspace.status.workspace-effects-revoked",
+      "sourceValue": "Changes stopped. Vex can still read this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تم إيقاف التغييرات. لا يزال بإمكان Vex قراءة هذا المجلد.",
+        "de": "Änderungen gestoppt. Vex kann diesen Ordner weiterhin lesen.",
+        "es": "Cambios detenidos. Vex todavía puede leer esta carpeta.",
+        "fr": "Modifications arrêtées. Vex peut toujours lire ce dossier.",
+        "hi": "बदलाव रोक दिए गए हैं। Vex अभी भी इस फ़ोल्डर को पढ़ सकता है।",
+        "ja": "変更を停止しました。Vex はこのフォルダを引き続き読み取れます。",
+        "ko": "변경이 중지되었습니다. Vex는 이 폴더를 계속 읽을 수 있습니다.",
+        "pt": "Alterações interrompidas. O Vex ainda pode ler esta pasta.",
+        "zh-Hans": "已停止更改。Vex 仍可读取此文件夹。",
+        "zh-Hant": "已停止變更。Vex 仍可讀取此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-source-not-current",
+      "sourceKey": "workspace.status.workspace-effects-source-not-current",
+      "sourceValue": "That folder is no longer a current Local Source.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "لم يعد هذا المجلد مصدرًا محليًا حاليًا.",
+        "de": "Dieser Ordner ist keine aktuelle lokale Quelle mehr.",
+        "es": "Esa carpeta ya no es una fuente local actual.",
+        "fr": "Ce dossier n’est plus une source locale actuelle.",
+        "hi": "वह फ़ोल्डर अब वर्तमान Local Source नहीं है।",
+        "ja": "そのフォルダは現在のローカルソースではありません。",
+        "ko": "해당 폴더는 더 이상 현재 로컬 소스가 아닙니다.",
+        "pt": "Essa pasta não é mais uma Fonte Local atual.",
+        "zh-Hans": "该文件夹已不再是当前本地来源。",
+        "zh-Hant": "該資料夾已不再是目前的本機來源。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-effects-writable",
+      "sourceKey": "workspace.status.workspace-effects-writable",
+      "sourceValue": "Changes allowed",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "التغييرات مسموحة",
+        "de": "Änderungen erlaubt",
+        "es": "Cambios permitidos",
+        "fr": "Modifications autorisées",
+        "hi": "बदलाव की अनुमति",
+        "ja": "変更を許可",
+        "ko": "변경 허용",
+        "pt": "Alterações permitidas",
+        "zh-Hans": "允许更改",
+        "zh-Hant": "允許變更"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-allowed",
+      "sourceKey": "workspace.status.workspace-runs-allowed",
+      "sourceValue": "Tests allowed",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الاختبارات مسموحة",
+        "de": "Tests erlaubt",
+        "es": "Pruebas permitidas",
+        "fr": "Tests autorisés",
+        "hi": "परीक्षण की अनुमति है",
+        "ja": "テストを許可",
+        "ko": "테스트 허용",
+        "pt": "Testes permitidos",
+        "zh-Hans": "已允许测试",
+        "zh-Hant": "已允許測試"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-already-granted",
+      "sourceKey": "workspace.status.workspace-runs-already-granted",
+      "sourceValue": "Tests are already allowed for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الاختبارات مسموحة بالفعل لهذا المجلد.",
+        "de": "Tests für diesen Ordner sind bereits erlaubt.",
+        "es": "Las pruebas ya están permitidas para esta carpeta.",
+        "fr": "Les tests sont déjà autorisés pour ce dossier.",
+        "hi": "इस फ़ोल्डर के परीक्षण पहले से अनुमत हैं।",
+        "ja": "このフォルダのテストはすでに許可されています。",
+        "ko": "이 폴더의 테스트는 이미 허용되어 있습니다.",
+        "pt": "Os testes já estão permitidos para esta pasta.",
+        "zh-Hans": "已允许测试此文件夹。",
+        "zh-Hant": "已允許測試此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-granted",
+      "sourceKey": "workspace.status.workspace-runs-granted",
+      "sourceValue": "Tests are allowed for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تم السماح بالاختبارات لهذا المجلد.",
+        "de": "Tests für diesen Ordner sind erlaubt.",
+        "es": "Se permiten pruebas en esta carpeta.",
+        "fr": "Les tests sont autorisés pour ce dossier.",
+        "hi": "इस फ़ोल्डर के परीक्षण की अनुमति है।",
+        "ja": "このフォルダのテストを許可しました。",
+        "ko": "이 폴더의 테스트가 허용되었습니다.",
+        "pt": "Os testes estão permitidos para esta pasta.",
+        "zh-Hans": "已允许测试此文件夹。",
+        "zh-Hant": "已允許測試此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-limit-reached",
+      "sourceKey": "workspace.status.workspace-runs-limit-reached",
+      "sourceValue": "Test access could not be granted because the Local Source limit is reached.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تعذر منح صلاحية الاختبار لأن حد المصادر المحلية قد تم بلوغه.",
+        "de": "Testzugriff konnte nicht gewährt werden, da das Limit für lokale Quellen erreicht ist.",
+        "es": "No se pudo conceder acceso de prueba porque se alcanzó el límite de fuentes locales.",
+        "fr": "L’accès aux tests n’a pas pu être accordé car la limite de sources locales est atteinte.",
+        "hi": "परीक्षण की पहुँच नहीं दी जा सकी क्योंकि Local Source सीमा पूरी हो गई है।",
+        "ja": "ローカルソースの上限に達しているため、テストアクセスを許可できませんでした。",
+        "ko": "로컬 소스 한도에 도달하여 테스트 권한을 부여할 수 없습니다.",
+        "pt": "Não foi possível conceder acesso de teste porque o limite de Fontes Locais foi atingido.",
+        "zh-Hans": "已达到本地来源上限，无法授予测试权限。",
+        "zh-Hant": "已達本機來源上限，無法授予測試權限。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-not-allowed",
+      "sourceKey": "workspace.status.workspace-runs-not-allowed",
+      "sourceValue": "Tests not allowed",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الاختبارات غير مسموحة",
+        "de": "Tests nicht erlaubt",
+        "es": "Pruebas no permitidas",
+        "fr": "Tests non autorisés",
+        "hi": "परीक्षण की अनुमति नहीं",
+        "ja": "テストは許可されていません",
+        "ko": "테스트 허용 안 됨",
+        "pt": "Testes não permitidos",
+        "zh-Hans": "未允许测试",
+        "zh-Hant": "未允許測試"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-not-granted",
+      "sourceKey": "workspace.status.workspace-runs-not-granted",
+      "sourceValue": "Tests are already stopped for this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "الاختبارات متوقفة بالفعل لهذا المجلد.",
+        "de": "Tests für diesen Ordner sind bereits gestoppt.",
+        "es": "Las pruebas ya están detenidas para esta carpeta.",
+        "fr": "Les tests sont déjà arrêtés pour ce dossier.",
+        "hi": "इस फ़ोल्डर के परीक्षण पहले से रुके हुए हैं।",
+        "ja": "このフォルダのテストはすでに停止されています。",
+        "ko": "이 폴더의 테스트는 이미 중지되어 있습니다.",
+        "pt": "Os testes já estão interrompidos para esta pasta.",
+        "zh-Hans": "此文件夹的测试已停止。",
+        "zh-Hant": "此資料夾的測試已停止。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-revoked",
+      "sourceKey": "workspace.status.workspace-runs-revoked",
+      "sourceValue": "Tests stopped. Vex can still read this folder.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "تم إيقاف الاختبارات. لا يزال بإمكان Vex قراءة هذا المجلد.",
+        "de": "Tests gestoppt. Vex kann diesen Ordner weiterhin lesen.",
+        "es": "Pruebas detenidas. Vex todavía puede leer esta carpeta.",
+        "fr": "Tests arrêtés. Vex peut toujours lire ce dossier.",
+        "hi": "परीक्षण रोक दिए गए हैं। Vex अभी भी इस फ़ोल्डर को पढ़ सकता है।",
+        "ja": "テストを停止しました。Vex はこのフォルダを引き続き読み取れます。",
+        "ko": "테스트가 중지되었습니다. Vex는 이 폴더를 계속 읽을 수 있습니다.",
+        "pt": "Testes interrompidos. O Vex ainda pode ler esta pasta.",
+        "zh-Hans": "已停止测试。Vex 仍可读取此文件夹。",
+        "zh-Hant": "已停止測試。Vex 仍可讀取此資料夾。"
+      }
+    },
+    {
+      "sourceStringRef": "vexlife-prod:workspace.status.workspace-runs-source-not-current",
+      "sourceKey": "workspace.status.workspace-runs-source-not-current",
+      "sourceValue": "That folder is no longer a current Local Source.",
+      "sourcePath": "localization/strings/source/workspace.json",
+      "formatSignature": "",
+      "placeholders": [],
+      "mapped": false,
+      "occurrenceRefs": [],
+      "elementRefs": [],
+      "screenRefs": [],
+      "surfaceRefs": [],
+      "bindingRoles": [],
+      "localeVariants": {
+        "ar": "لم يعد هذا المجلد مصدرًا محليًا حاليًا.",
+        "de": "Dieser Ordner ist keine aktuelle lokale Quelle mehr.",
+        "es": "Esa carpeta ya no es una fuente local actual.",
+        "fr": "Ce dossier n’est plus une source locale actuelle.",
+        "hi": "वह फ़ोल्डर अब वर्तमान Local Source नहीं है।",
+        "ja": "そのフォルダは現在のローカルソースではありません。",
+        "ko": "해당 폴더는 더 이상 현재 로컬 소스가 아닙니다.",
+        "pt": "Essa pasta não é mais uma Fonte Local atual.",
+        "zh-Hans": "该文件夹已不再是当前本地来源。",
+        "zh-Hant": "該資料夾已不再是目前的本機來源。"
+      }
     }
   ],
   "summary": {
-    "occurrenceCount": 687,
-    "sourceStringCount": 1029,
-    "mappedSourceStringCount": 687,
-    "unmappedSourceStringCount": 342,
+    "occurrenceCount": 699,
+    "sourceStringCount": 1085,
+    "mappedSourceStringCount": 699,
+    "unmappedSourceStringCount": 386,
     "reusedSourceStringCount": 0,
     "formatStringCount": 158,
     "screenCount": 1,

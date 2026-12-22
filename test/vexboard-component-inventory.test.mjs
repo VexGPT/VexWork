@@ -69,15 +69,17 @@ test('A2 applies the same inventory contract to materially different Products', 
     'a70c5292cedfec32356cb9fc34aa637808047e30',
   );
 
-  assert.equal(inventories.prod.summary.componentFamilyCount, 9);
-  assert.equal(inventories.prod.summary.occurrenceCount, 152);
-  assert.equal(inventories.prod.summary.screenCount, 1);
-  assert.equal(inventories.prod.summary.localizedOccurrenceCount, 123);
-  assert.equal(inventories.prod.summary.realizedOccurrenceCount, 0);
-  assert.equal(
-    inventories.prod.sourceSnapshot.commit,
-    'a0edba10c93a95dae1a16d0f915f07788c5112ba',
-  );
+  const catalog = JSON.parse(fs.readFileSync(new URL('../projects/vexboard/lens/catalog.json', import.meta.url), 'utf8'));
+  const prodBuild = catalog.subjects.find((row) => row.slug === 'vexlife-prod').lens.builds.find((row) => row.buildRef === 'main');
+  const lens = JSON.parse(fs.readFileSync(new URL('../projects/vexboard/lens/' + prodBuild.lens, import.meta.url), 'utf8'));
+  const localization = JSON.parse(fs.readFileSync(new URL('../projects/localization-architecture/inventory/vexlife-prod.main.localization.json', import.meta.url), 'utf8'));
+  const elements = [...lens.screens, ...(lens.chrome ?? [])].flatMap((row) => row.elements);
+  const localized = new Set(localization.occurrences.map((row) => row.elementRef));
+  assert.equal(inventories.prod.summary.componentFamilyCount, new Set(elements.map((row) => row.kind)).size);
+  assert.equal(inventories.prod.summary.occurrenceCount, elements.length);
+  assert.equal(inventories.prod.summary.screenCount, lens.screens.length);
+  assert.equal(inventories.prod.summary.localizedOccurrenceCount, localized.size);
+  assert.equal(inventories.prod.sourceSnapshot.commit, prodBuild.commit);
   assert.equal(
     inventories.prod.sourceSnapshot.localizationInventoryRef,
     'localization.vexlife-prod',

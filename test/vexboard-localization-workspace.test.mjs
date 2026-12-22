@@ -34,8 +34,8 @@ test('global Localization Workspace projects current inventories through all ear
   assert.deepEqual(projection.subjectRefs, ['subject.vexlife-android', 'subject.vexlife-prod']);
   assert.equal(projection.summary.inventoryCount, 2);
   assert.equal(projection.summary.subjectCount, 2);
-  assert.equal(projection.summary.sourceStringCount, 1434);
-  assert.equal(projection.summary.occurrenceCount, 877);
+  assert.equal(projection.summary.sourceStringCount, android.summary.sourceStringCount + prod.summary.sourceStringCount);
+  assert.equal(projection.summary.occurrenceCount, android.summary.occurrenceCount + prod.summary.occurrenceCount);
   assert.equal(projection.summary.localeCount, 11);
   assert.equal(projection.summary.candidateGroupCount, convergence.summary.candidateGroupCount);
   assert.equal(projection.summary.alreadySharedSourceCount, convergence.summary.alreadySharedSourceCount);
@@ -43,7 +43,7 @@ test('global Localization Workspace projects current inventories through all ear
   const prodPrivate = projection.strings.find((row) => row.sourceStringRef === 'vexlife-prod:workspace.status.private-kept');
   assert.ok(prodPrivate);
   assert.equal(prodPrivate.subjectRef, 'subject.vexlife-prod');
-  assert.equal(prodPrivate.revision, 'a0edba10c93a95dae1a16d0f915f07788c5112ba');
+  assert.equal(prodPrivate.revision, prod.sourceSnapshot.commit);
   assert.equal(prodPrivate.localeRefs.includes('es'), true);
   assert.equal(prodPrivate.localeRefs.includes('zh-Hans'), true);
 
@@ -68,7 +68,7 @@ test('explicit missing locale work target remains visible without becoming Produ
   assert.equal(coverage.length, 2);
   assert.equal(coverage.every((row) => row.completeness === 'NOT_OBSERVED'), true);
   assert.equal(coverage.find((row) => row.subjectRef === 'subject.vexlife-android').missingStringCount, 405);
-  assert.equal(coverage.find((row) => row.subjectRef === 'subject.vexlife-prod').missingStringCount, 1029);
+  assert.equal(coverage.find((row) => row.subjectRef === 'subject.vexlife-prod').missingStringCount, prod.summary.sourceStringCount);
 
   const privateKeptStrings = filterLocalizationWorkspaceRows(projection, 'STRINGS', {
     subjectRef: 'subject.vexlife-prod',
@@ -105,7 +105,7 @@ test('coverage says NOT_OBSERVED instead of pretending a locale exists for a Pro
   assert.equal(androidEs.observedStringCount, 0);
   assert.equal(androidEs.missingStringCount, 405);
   assert.equal(prodEs.completeness, 'OBSERVED_COMPLETE');
-  assert.equal(prodEs.observedStringCount, 1029);
+  assert.equal(prodEs.observedStringCount, prod.summary.sourceStringCount);
   assert.equal(prodEs.missingStringCount, 0);
 });
 
@@ -157,7 +157,7 @@ test('workspace filtering composes pivot, Product, locale and text without mutat
   assert.equal(japaneseCoverage.length, 2);
 
   const spanishElements = filterLocalizationWorkspaceRows(projection, 'ELEMENTS', { localeRef: 'es' });
-  assert.equal(spanishElements.length, 687, 'complete Product locale relationships remain filterable from the Element pivot');
+  assert.equal(spanishElements.length, prod.summary.occurrenceCount, 'complete Product locale relationships remain filterable from the Element pivot');
   assert.equal(spanishElements.every((row) => row.subjectRef === 'subject.vexlife-prod'), true);
 
   assert.equal(JSON.stringify(projection), before);

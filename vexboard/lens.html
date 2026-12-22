@@ -1477,7 +1477,7 @@ function selectNode(ref, { reveal = false } = {}) {
   if (!node || !pathway) return;
   markLensHistoryPoint();
   const priorAnchor = anchorElement();
-  if (pathway.pathwayRef !== state.pathwayRef) {
+  if (pathway.pathwayRef !== currentPathway()?.pathwayRef) {
     state.pathwayRef = pathway.pathwayRef;
     state.cameras.delete('BEHAVIOR');
     state.cameras.delete('DEPTH');
@@ -3365,7 +3365,17 @@ function entryRefForFace(face) {
   const targets = new Set(graph.edges.map((edge) => edge.to));
   return (graph.nodes.find((node) => !targets.has(node.ref)) ?? graph.nodes[0]).ref;
 }
+// Camera custody belongs to the projected relationship, not the replaceable DOM nodes.
+let renderedBehaviorScope = null;
 function renderBehaviorSide() {
+  const pathway = currentPathway();
+  const scope = JSON.stringify([screenRef(), activeExpression()?.ref,
+    pathway?.pathwayRef ?? null, pathway ? null : state.anchorElementRef]);
+  if (renderedBehaviorScope?.lens !== state.lens || renderedBehaviorScope?.scope !== scope) {
+    state.cameras.delete('BEHAVIOR');
+    state.cameras.delete('DEPTH');
+  }
+  renderedBehaviorScope = { lens: state.lens, scope };
   const front = renderGraphFace('BEHAVIOR'); front.classList.add('front'); front.append(h('span', { class: 'spine' }, 'Back: Depth'));
   const back = renderGraphFace('DEPTH'); back.classList.add('back'); back.append(h('span', { class: 'spine' }, 'Back: Behavior'));
   const doorway = doorwayCollapsible(currentPathway())
@@ -3424,6 +3434,7 @@ function syncPairLayout(main = refs.main) {
     state.cameras.delete('BEHAVIOR');
     state.cameras.delete('DEPTH');
     requestAnimationFrame(() => {
+      if (!main.isConnected) return;
       applyCamera('BEHAVIOR');
       applyCamera('DEPTH');
       placeSurfaceFloaters();
@@ -5077,12 +5088,20 @@ function syncUrl() {
 let renderedExpressionKey = null;
 function render() {
   const focusedRef = document.activeElement?.dataset?.ref ?? document.activeElement?.dataset?.nodeRef ?? null;
+  const keptOuterScroll = window.scrollY;
   const kept = { phone: document.querySelector('.current-phone .phone-body')?.scrollTop ?? 0, structure: document.querySelector('.face[data-face="STRUCTURE"] .structure')?.scrollTop ?? 0 };
-  const root = h('div', { class: 'lens' });
+  // Carry the last observed pair relationship across DOM replacement. Only a real
+  // split/stack transition may refit cameras (screen-lens.camera.layout-change).
+  const previousPairLayout = refs.main?.dataset.pairLayout;
+  const root = h('div', { class: `lens${previousPairLayout === 'stacked' ? ' pair-stacked' : ''}` });
+  const previousBehaviorScope = renderedBehaviorScope;
   const current=currentScreen();
   const experience=guardedRender('Experience',renderExperienceSide);
   const behavior=guardedRender('Behavior / Depth',renderBehaviorSide);
+  const sameBehaviorScope = previousBehaviorScope?.lens === renderedBehaviorScope?.lens
+    && previousBehaviorScope?.scope === renderedBehaviorScope?.scope;
   const main = h('main', { class: `main${current?.layout ? ' wide' : ''}` }, experience, behavior);
+  if (previousPairLayout) main.dataset.pairLayout = previousPairLayout;
   const bridge = s('svg', { class: 'bridge', 'aria-hidden': 'true' });
   main.append(bridge);
   if (state.overlay === 'MAP') main.append(renderMap());
@@ -5103,7 +5122,8 @@ function render() {
   let expressionKey=`${screenRef()}|unresolved`;
   try{expressionKey=`${screenRef()}|${activeExpression()?.ref??'unresolved'}`;}
   catch(error){reportDiagnostic({origin:'Expression state',error});}
-  if (expressionKey === renderedExpressionKey) {
+  const sameExpression = expressionKey === renderedExpressionKey;
+  if (sameExpression) {
     const phoneBody = root.querySelector('.current-phone .phone-body');
     const structure = root.querySelector('.face[data-face="STRUCTURE"] .structure');
     if (phoneBody) phoneBody.scrollTop = kept.phone;
@@ -5115,12 +5135,18 @@ function render() {
   applyFlipState();
   observePairLayout(main);
   requestAnimationFrame(() => {
+    if (!main.isConnected) return;
     syncPairLayout(main);
     const freshBehavior = !state.cameras.has('BEHAVIOR');
     applyCamera('BEHAVIOR'); applyCamera('DEPTH'); if (state.overlay === 'MAP') applyCamera('MAP');
     if (freshBehavior && currentPathway()?.disposition === 'EXPRESSION') keepInView('BEHAVIOR', entryRefForFace('BEHAVIOR'));
     if (state.selected?.kind === 'ELEMENT') document.querySelector(`.face[data-face="${state.faces.EXPERIENCE}"] [data-ref="${CSS.escape(state.selected.ref)}"]`)?.scrollIntoView({ block: 'nearest' });
     if (focusedRef) document.querySelector(`.face:not([inert]) [data-ref="${CSS.escape(focusedRef)}"], .face:not([inert]) [data-node-ref="${CSS.escape(focusedRef)}"]`)?.focus({ preventScroll: true });
+    // The stacked document is also an inspection viewport. Replacing its root can
+    // anchor scrolling to the new inspector height; same-expression node selection
+    // does not request that movement (screen-lens.camera.inspect).
+    if (sameExpression && sameBehaviorScope && previousPairLayout === 'stacked' && pairLayout(main) === 'stacked'
+      && state.selected?.kind === 'NODE') window.scrollTo(0, keptOuterScroll);
     const chips = root.querySelector('.xchips');
     const on = chips?.querySelector('.xchip.on');
     if (on) chips.scrollLeft = on.offsetLeft - chips.offsetLeft - (chips.clientWidth - on.offsetWidth) / 2;

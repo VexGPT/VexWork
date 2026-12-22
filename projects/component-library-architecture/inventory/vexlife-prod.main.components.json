@@ -6,8 +6,8 @@
   "sourceSnapshot": {
     "repositoryRef": "repo.vexlife-prod",
     "repositoryUrl": "https://github.com/VexGPT/VexLife-Prod",
-    "commit": "a0edba10c93a95dae1a16d0f915f07788c5112ba",
-    "observedAt": "2026-11-21",
+    "commit": "02d9c7a6248d693189cfce44fca93b4a6500832a",
+    "observedAt": "2026-11-30",
     "lensRef": "lens.vexlife-prod",
     "localizationInventoryRef": "localization.vexlife-prod"
   },
@@ -37,6 +37,8 @@
         "occurrence.component.vexlife-prod.vexlife-workspace.browser.vex-context.profile.save-as",
         "occurrence.component.vexlife-prod.vexlife-workspace.browser.vex-context.profile.use",
         "occurrence.component.vexlife-prod.vexlife-workspace.browser.vex-context.profile.view-in-home",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation-selection",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation-start-new",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation.attach",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation.context-inspector.close",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation.context-receipt.view-text",
@@ -61,6 +63,12 @@
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-asr.selection",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-asr.spoken-language",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.add",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.allow-changes",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.allow-checks",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.allow-tests",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.stop-changes",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.stop-checks",
+        "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.stop-tests",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.models.choice",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.models.configuration.prompt-cache-entries",
         "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.models.configuration.start",
@@ -113,6 +121,8 @@
         "element.vexlife-workspace.browser.vex-context.profile.save-as",
         "element.vexlife-workspace.browser.vex-context.profile.use",
         "element.vexlife-workspace.browser.vex-context.profile.view-in-home",
+        "element.vexlife-workspace.companion.conversation-selection",
+        "element.vexlife-workspace.companion.conversation-start-new",
         "element.vexlife-workspace.companion.conversation.attach",
         "element.vexlife-workspace.companion.conversation.context-inspector.close",
         "element.vexlife-workspace.companion.conversation.context-receipt.view-text",
@@ -137,6 +147,12 @@
         "element.vexlife-workspace.companion.settings.local-asr.selection",
         "element.vexlife-workspace.companion.settings.local-asr.spoken-language",
         "element.vexlife-workspace.companion.settings.local-sources.add",
+        "element.vexlife-workspace.companion.settings.local-sources.allow-changes",
+        "element.vexlife-workspace.companion.settings.local-sources.allow-checks",
+        "element.vexlife-workspace.companion.settings.local-sources.allow-tests",
+        "element.vexlife-workspace.companion.settings.local-sources.stop-changes",
+        "element.vexlife-workspace.companion.settings.local-sources.stop-checks",
+        "element.vexlife-workspace.companion.settings.local-sources.stop-tests",
         "element.vexlife-workspace.companion.settings.models.choice",
         "element.vexlife-workspace.companion.settings.models.configuration.prompt-cache-entries",
         "element.vexlife-workspace.companion.settings.models.configuration.start",
@@ -240,6 +256,12 @@
         "vexlife-prod:workspace.button.vision-release-window",
         "vexlife-prod:workspace.button.voice-input-start",
         "vexlife-prod:workspace.button.voice-input-stop",
+        "vexlife-prod:workspace.button.workspace-checks-allow",
+        "vexlife-prod:workspace.button.workspace-checks-revoke",
+        "vexlife-prod:workspace.button.workspace-effects-allow",
+        "vexlife-prod:workspace.button.workspace-effects-revoke",
+        "vexlife-prod:workspace.button.workspace-runs-allow",
+        "vexlife-prod:workspace.button.workspace-runs-revoke",
         "vexlife-prod:workspace.description.local-asr-composer-output-note",
         "vexlife-prod:workspace.description.local-asr-spoken-language-note",
         "vexlife-prod:workspace.description.private-active",
@@ -821,6 +843,7 @@
       "meaningState": "OBSERVED_SOURCE_FAMILY",
       "portability": "UNCLASSIFIED",
       "occurrenceRefs": [
+        "occurrence.component.vexlife-prod.vexlife-workspace.browser.archives.threads",
         "occurrence.component.vexlife-prod.vexlife-workspace.browser.archives.timeline",
         "occurrence.component.vexlife-prod.vexlife-workspace.browser.source-template-family",
         "occurrence.component.vexlife-prod.vexlife-workspace.browser.vex-context.after",
@@ -840,6 +863,7 @@
         "screen.vexlife-workspace"
       ],
       "elementRefs": [
+        "element.vexlife-workspace.browser.archives.threads",
         "element.vexlife-workspace.browser.archives.timeline",
         "element.vexlife-workspace.browser.source-template-family",
         "element.vexlife-workspace.browser.vex-context.after",
@@ -1155,6 +1179,11 @@
         "vexlife-prod:workspace.description.context-profile-saved-foundation-changed",
         "vexlife-prod:workspace.description.context-receipt-diverged",
         "vexlife-prod:workspace.description.context-receipt-next-turn",
+        "vexlife-prod:workspace.description.first-local-start-ready-to-send",
+        "vexlife-prod:workspace.description.first-local-start-sent",
+        "vexlife-prod:workspace.description.follow-up-readiness-preparing",
+        "vexlife-prod:workspace.description.follow-up-readiness-successor-reset",
+        "vexlife-prod:workspace.description.follow-up-readiness-will-prepare",
         "vexlife-prod:workspace.description.memory-behind",
         "vexlife-prod:workspace.description.memory-checking",
         "vexlife-prod:workspace.description.memory-current-empty",
@@ -1187,6 +1216,7 @@
         "vexlife-prod:workspace.description.vex-labs-scratch-boundary",
         "vexlife-prod:workspace.description.vex-labs-stale",
         "vexlife-prod:workspace.description.vex-labs-tested",
+        "vexlife-prod:workspace.heading.first-local-start",
         "vexlife-prod:workspace.heading.vex-labs-last-request",
         "vexlife-prod:workspace.label.context-profile-product-default",
         "vexlife-prod:workspace.label.context-profile-saved",
@@ -1342,6 +1372,7 @@
       "elementRef": "element.vexlife-workspace.browser.archives",
       "parentElementRef": "element.vexlife-workspace.browser",
       "childElementRefs": [
+        "element.vexlife-workspace.browser.archives.threads",
         "element.vexlife-workspace.browser.archives.timeline"
       ],
       "kind": "REGION",
@@ -1370,6 +1401,51 @@
           "vexlife-prod:workspace.heading.archives",
           "vexlife-prod:workspace.status.archives-checking"
         ]
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.browser.archives.threads",
+      "componentRef": "component.source-family.vexlife-prod.stack",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.browser.archives.threads",
+      "parentElementRef": "element.vexlife-workspace.browser.archives",
+      "childElementRefs": [],
+      "kind": "STACK",
+      "semanticRole": "CONTAINER",
+      "label": "Threads",
+      "symbol": "VexLifeWorkspaceBlueprint.ArchivesThreads",
+      "declared": "Archives.collection(\"threads\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "InFlow",
+      "layer": "CONTENT",
+      "textRole": null,
+      "icon": null,
+      "intent": null,
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [],
+      "localization": {
+        "state": "NOT_OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": []
       },
       "accessibility": {
         "state": "NOT_PROJECTED",
@@ -4006,6 +4082,100 @@
       }
     },
     {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation-selection",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation-selection",
+      "parentElementRef": "vexweb.vexlife-workspace.p1.body.companion.header",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Conversation selection",
+      "symbol": "VexLifeWorkspaceBlueprint.ConversationSelection",
+      "declared": "Companion.control(\"conversation-selection\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "InFlow",
+      "layer": "CHROME",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability conversation.select",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "CHANGE"
+      ],
+      "localization": {
+        "state": "NOT_OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": []
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation-start-new",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.conversation-start-new",
+      "parentElementRef": "vexweb.vexlife-workspace.p1.body.companion.header",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Conversation start new",
+      "symbol": "VexLifeWorkspaceBlueprint.ConversationStartNew",
+      "declared": "Companion.control(\"conversation-start-new\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "InFlow",
+      "layer": "CHROME",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability conversation.start-new-fresh",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "ACTIVATE"
+      ],
+      "localization": {
+        "state": "NOT_OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": []
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
       "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.conversation.attach",
       "componentRef": "component.source-family.vexlife-prod.button",
       "surfaceKind": "SCREEN",
@@ -4707,9 +4877,16 @@
       "alwaysVisible": false,
       "interactions": [],
       "localization": {
-        "state": "NOT_OBSERVED",
+        "state": "OBSERVED",
         "resourceRef": null,
-        "sourceStringRefs": []
+        "sourceStringRefs": [
+          "vexlife-prod:workspace.description.first-local-start-ready-to-send",
+          "vexlife-prod:workspace.description.first-local-start-sent",
+          "vexlife-prod:workspace.description.follow-up-readiness-preparing",
+          "vexlife-prod:workspace.description.follow-up-readiness-successor-reset",
+          "vexlife-prod:workspace.description.follow-up-readiness-will-prepare",
+          "vexlife-prod:workspace.heading.first-local-start"
+        ]
       },
       "accessibility": {
         "state": "NOT_PROJECTED",
@@ -6164,7 +6341,13 @@
       "parentElementRef": "element.vexlife-workspace.companion.settings",
       "childElementRefs": [
         "element.vexlife-workspace.companion.settings.local-sources.add",
-        "element.vexlife-workspace.companion.settings.local-sources.list"
+        "element.vexlife-workspace.companion.settings.local-sources.allow-changes",
+        "element.vexlife-workspace.companion.settings.local-sources.allow-checks",
+        "element.vexlife-workspace.companion.settings.local-sources.allow-tests",
+        "element.vexlife-workspace.companion.settings.local-sources.list",
+        "element.vexlife-workspace.companion.settings.local-sources.stop-changes",
+        "element.vexlife-workspace.companion.settings.local-sources.stop-checks",
+        "element.vexlife-workspace.companion.settings.local-sources.stop-tests"
       ],
       "kind": "REGION",
       "semanticRole": "CONTAINER",
@@ -6252,6 +6435,153 @@
       }
     },
     {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.allow-changes",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.allow-changes",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Allow changes",
+      "symbol": "VexLifeWorkspaceBlueprint.LocalSourceAllowChanges",
+      "declared": "SettingsLocalSources.control(\"allow-changes\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "Trailing",
+      "layer": "CONTENT",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability workspace-effects.manage",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "ACTIVATE"
+      ],
+      "localization": {
+        "state": "OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": [
+          "vexlife-prod:workspace.button.workspace-effects-allow"
+        ]
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.allow-checks",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.allow-checks",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Allow checks",
+      "symbol": "VexLifeWorkspaceBlueprint.LocalSourceAllowChecks",
+      "declared": "SettingsLocalSources.control(\"allow-checks\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "Trailing",
+      "layer": "CONTENT",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability workspace-checks.manage",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "ACTIVATE"
+      ],
+      "localization": {
+        "state": "OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": [
+          "vexlife-prod:workspace.button.workspace-checks-allow"
+        ]
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.allow-tests",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.allow-tests",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Allow tests",
+      "symbol": "VexLifeWorkspaceBlueprint.LocalSourceAllowTests",
+      "declared": "SettingsLocalSources.control(\"allow-tests\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "Trailing",
+      "layer": "CONTENT",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability workspace-runs.manage",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "ACTIVATE"
+      ],
+      "localization": {
+        "state": "OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": [
+          "vexlife-prod:workspace.button.workspace-runs-allow"
+        ]
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
       "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.list",
       "componentRef": "component.source-family.vexlife-prod.text",
       "surfaceKind": "SCREEN",
@@ -6284,6 +6614,153 @@
         "state": "NOT_OBSERVED",
         "resourceRef": null,
         "sourceStringRefs": []
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.stop-changes",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.stop-changes",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Stop changes",
+      "symbol": "VexLifeWorkspaceBlueprint.LocalSourceStopChanges",
+      "declared": "SettingsLocalSources.control(\"stop-changes\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "Trailing",
+      "layer": "CONTENT",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability workspace-effects.manage",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "ACTIVATE"
+      ],
+      "localization": {
+        "state": "OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": [
+          "vexlife-prod:workspace.button.workspace-effects-revoke"
+        ]
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.stop-checks",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.stop-checks",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Stop checks",
+      "symbol": "VexLifeWorkspaceBlueprint.LocalSourceStopChecks",
+      "declared": "SettingsLocalSources.control(\"stop-checks\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "Trailing",
+      "layer": "CONTENT",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability workspace-checks.manage",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "ACTIVATE"
+      ],
+      "localization": {
+        "state": "OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": [
+          "vexlife-prod:workspace.button.workspace-checks-revoke"
+        ]
+      },
+      "accessibility": {
+        "state": "NOT_PROJECTED",
+        "refs": []
+      },
+      "realization": {
+        "realizedBy": [],
+        "realizedIn": [],
+        "presenceRefs": [],
+        "conditionRefs": []
+      }
+    },
+    {
+      "occurrenceRef": "occurrence.component.vexlife-prod.vexlife-workspace.companion.settings.local-sources.stop-tests",
+      "componentRef": "component.source-family.vexlife-prod.button",
+      "surfaceKind": "SCREEN",
+      "surfaceRef": "screen.vexlife-workspace",
+      "surfaceLabel": "VexLife workspace",
+      "screenRef": "screen.vexlife-workspace",
+      "elementRef": "element.vexlife-workspace.companion.settings.local-sources.stop-tests",
+      "parentElementRef": "element.vexlife-workspace.companion.settings.local-sources",
+      "childElementRefs": [],
+      "kind": "BUTTON",
+      "semanticRole": "ELEMENT",
+      "label": "Stop tests",
+      "symbol": "VexLifeWorkspaceBlueprint.LocalSourceStopTests",
+      "declared": "SettingsLocalSources.control(\"stop-tests\")",
+      "sourcePath": "common:workspace/VexLifeWorkspaceBlueprint.kt",
+      "style": "Surface",
+      "slot": "Trailing",
+      "layer": "CONTENT",
+      "textRole": null,
+      "icon": null,
+      "intent": "capability workspace-runs.manage",
+      "actionKey": null,
+      "call": null,
+      "pathwayRef": null,
+      "navigatesTo": null,
+      "visibleWhen": null,
+      "alwaysVisible": false,
+      "interactions": [
+        "ACTIVATE"
+      ],
+      "localization": {
+        "state": "OBSERVED",
+        "resourceRef": null,
+        "sourceStringRefs": [
+          "vexlife-prod:workspace.button.workspace-runs-revoke"
+        ]
       },
       "accessibility": {
         "state": "NOT_PROJECTED",
@@ -8617,6 +9094,8 @@
       "parentElementRef": "element.vexlife-workspace.companion",
       "childElementRefs": [
         "element.vexlife-workspace.companion.companion-status",
+        "element.vexlife-workspace.companion.conversation-selection",
+        "element.vexlife-workspace.companion.conversation-start-new",
         "element.vexlife-workspace.companion.mode",
         "element.vexlife-workspace.companion.private-mode",
         "element.vexlife-workspace.companion.view-switch",
@@ -9197,10 +9676,10 @@
   ],
   "summary": {
     "componentFamilyCount": 9,
-    "occurrenceCount": 152,
+    "occurrenceCount": 161,
     "screenCount": 1,
     "chromeOccurrenceCount": 0,
-    "localizedOccurrenceCount": 123,
+    "localizedOccurrenceCount": 130,
     "realizedOccurrenceCount": 0,
     "accessibilityProjectedOccurrenceCount": 0
   }

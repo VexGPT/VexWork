@@ -1,5 +1,7 @@
 # VexBoard — Screen Lens
 
+
+For preserved experience, dynamic build movement and executable integrity witnesses, see [Screen Lens experience and witness routes](SCREEN-LENS-EXPERIENCE.md).
 `[VXG RealForever]`
 
 ## Human question
