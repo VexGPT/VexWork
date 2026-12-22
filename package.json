@@ -10,7 +10,7 @@
     "dashboard:build": "node scripts/build-public-dashboard.mjs",
     "dashboard:check": "node scripts/build-public-dashboard.mjs --check",
     "work:status": "node scripts/work-status.mjs",
-    "review:deterministic": "npm run test:coverage && npm run coverage:source && npm run project-registry:check && npm run workgraph:check && npm run check && npm run dashboard:check && npm run workspace:check",
+    "review:deterministic": "npm run test:coverage && npm run coverage:source && npm run project-registry:check && npm run workgraph:check && npm run check && npm run dashboard:check && npm run workspace:check && npm run lens:verify && npm run components:check",
     "review": "npm run review:deterministic",
     "workspace:build": "npm run project-registry:build && npm run workgraph:build && node scripts/build-public-workspace.mjs",
     "workspace:check": "node scripts/build-public-workspace.mjs --check",
@@ -31,12 +31,16 @@
     "experience:verify": "node scripts/build-experience-graph.mjs --verify",
     "experience:probe": "node scripts/run-experience-law-probe.mjs",
     "experience:converge": "node scripts/inspect-experience-convergence.mjs",
-    "localization:build": "node scripts/build-localization-inventory.mjs --fetch",
-    "localization:check": "node scripts/build-localization-inventory.mjs --fetch --check",
+    "localization:build": "node scripts/build-localization-inventory.mjs --fetch --build all",
+    "localization:check": "node scripts/build-localization-inventory.mjs --fetch --build all --check",
     "components:build": "node scripts/build-component-inventory.mjs --all",
-    "components:check": "node scripts/build-component-inventory.mjs --all --check"
+    "components:check": "node scripts/build-component-inventory.mjs --all --check",
+    "lens:experience": "node --test scripts/prove-screen-lens-experience.mjs"
   },
   "engines": {
     "node": ">=20.1"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
   }
 }

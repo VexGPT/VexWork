@@ -24,7 +24,8 @@ test('Projects is the VexBoard front door, and every canvas deep link still open
 
 test('the projects page reads the Lens-subject catalog and each subject\'s projectable default build, and writes nothing', () => {
   assert.match(projects, /<title>VexBoard Projects<\/title>/);
-  assert.match(projects, /Catalog\.normalizeLensCatalog\(await fetchJson\(`\$\{LENS_DIR\}catalog\.json`\)\)/);
+  assert.match(projects, /const \[rawCatalog, rawDownloads\] = await Promise\.all\(\[\s*fetchJson\(`\$\{LENS_DIR\}catalog\.json`\)/);
+  assert.match(projects, /Catalog\.normalizeLensCatalog\(rawCatalog\)/);
   assert.match(projects, /Catalog\.defaultBuildFor\(subject\)/);
   assert.match(projects, /Catalog\.bindLensBuildSource\(await fetchJson\(LENS_DIR \+ build\.lens\), build\)/);
   assert.doesNotMatch(projects, /localStorage\.setItem/);

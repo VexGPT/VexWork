@@ -1,5 +1,7 @@
 # Localization Inventory v1
 
+
+For preserved experience, dynamic build movement and executable integrity witnesses, see [Screen Lens experience and witness routes](../vexboard/SCREEN-LENS-EXPERIENCE.md).
 `[VXG RealForever]`
 
 ## Purpose
