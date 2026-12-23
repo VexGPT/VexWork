@@ -2,7 +2,7 @@
 
 [VXG RealForever]
 
-**Entry E, 2026-12-22 (Pacific).** User-led refinement of the [origin and growth hypothesis](ORIGIN-AND-GROWTH.md). Architecture inquiry, not an executable recipe, accepted generic API, role ontology, or product change. We use witnessed VexLife/VexWork source lineage alongside a fictional restaurant. No personal/employee information or restaurant data.
+**Entry E, 2026-12-22 (Pacific).** User-led refinement of the [origin and growth hypothesis](ORIGIN-AND-GROWTH.md). Architecture inquiry, not an executable recipe, accepted generic API, role ontology, or product change. We use witnessed VexLife/VexWork source lineage alongside a fictional restaurant. No personal/employee information or restaurant data. Entry F [intention, fulfillment and sustaining processes](INTENTION-AND-FULFILLMENT.md) sharpens the preceding relationship: derive the transformation from the recipient's need and intended condition, then connect supporting processes and role participation.
 
 ## 1. Process precedes the role in the mapping question
 
