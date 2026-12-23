@@ -2,7 +2,7 @@
 
 [VXG RealForever]
 
-**Entry H, 2026-12-22 (Pacific).** First explicit highest-scope conceptual VexOrg chart. It grows from [intention and fulfillment](INTENTION-AND-FULFILLMENT.md) and [reciprocal support and continuity](RECIPROCAL-SUPPORT-AND-CONTINUITY.md). Victor's vision is not merely a chart of a company: it is the possibility of mapping humanity's needs and the contributions sustaining them. His language of "new earth laws" is a design aspiration for humane, sustainable arrangements, not a claim that any new law is enacted, universal governance has been chosen, or existing authority can be ignored. This is a conceptual map in source, not a deployed Org Lens, accepted ontology, economic model, actual infrastructure design, contribution ledger, or real-data collection. All illustrative relationships are synthetic.
+**Entry H, 2026-12-22 (Pacific).** First explicit highest-scope conceptual VexOrg chart. It grows from [intention and fulfillment](INTENTION-AND-FULFILLMENT.md) and [reciprocal support and continuity](RECIPROCAL-SUPPORT-AND-CONTINUITY.md). Victor's vision is not merely a chart of a company: it is the possibility of mapping humanity's needs and the contributions sustaining them. His language of "new earth laws" is a design aspiration for humane, sustainable arrangements, not a claim that any new law is enacted, universal governance has been chosen, or existing authority can be ignored. This is a conceptual map in source, not a deployed Org Lens, accepted ontology, economic model, actual infrastructure design, contribution ledger, or real-data collection. All illustrative relationships are synthetic. [Contribution trails and cause resolution](CONTRIBUTION-TRAILS-AND-CAUSE-RESOLUTION.md) deepens the contribution/provenance and recurring-need relationships with two further conceptual charts.
 
 ## Highest-scope chart — begin with needs
 
@@ -60,6 +60,9 @@ flowchart TB
     OUTCOME -->|links observed effects, when known| RECORD
     RECORD -->|supports recognition and continuity| EXP
     RECORD -->|preserves reusable foundation history| ASSET
+    ORIGIN["Resource provenance / authority<br/>distinct from recognition"] -->|supports scoped stewardship evidence| EXCHANGE
+    PREVENT["Cause investigation / prevention<br/>reduce avoidable recurring need"] -->|where cause established| MOVEMENT
+    OUTCOME -->|remaining condition| PREVENT
 ```
 
 A person may receive and contribute across different scopes. Communities, businesses, cooperatives, providers and public institutions may be independently organized participants rather than one global authority. Humanity as the widest **perception scope** does not make all people employees, all needs public, all institutions one organization, or one system owner of all relationships. Different communities can hold and decide within their own authority. Cross-boundary dependencies can be mapped through compatible interfaces, opt-in participation and appropriate data sharing, not global ownership or surveillance.
