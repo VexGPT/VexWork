@@ -2,7 +2,7 @@
 
 [VXG RealForever]
 
-**Entry D, 2026-12-22 (Pacific).** First growth hypothesis brought forward from the [formation journey](../projects/vexorg/FORMATION-JOURNAL.md). The [relational foundation inquiry](README.md) remains context for how the relationships may be represented, tested and inherited. This is a candidate sequence with branching possibilities, not an accepted universal ontology, staffing plan, role prescription or implementation. All examples are synthetic.
+**Entry D, 2026-12-22 (Pacific).** First growth hypothesis brought forward from the [formation journey](../projects/vexorg/FORMATION-JOURNAL.md). The [relational foundation inquiry](README.md) remains context for how the relationships may be represented, tested and inherited. This is a candidate sequence with branching possibilities, not an accepted universal ontology, staffing plan, role prescription or implementation. All examples are synthetic. Later Entry E [parallel process walk](PARALLEL-PROCESS-WALK.md) refines how to approach this candidate: map the required transformations from the need first, then let responsibilities and role assignments emerge; do not import the list as a discovery baseline.
 
 ## 1. The question before the first role
 
