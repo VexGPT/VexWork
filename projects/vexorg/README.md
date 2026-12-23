@@ -6,11 +6,11 @@
 
 Make an organization understandable and navigable to the people who inhabit it, and make that understanding inheritable by a fresh AI. Preserve the reasons for each responsibility, the people and roles that carry it, the processes and handoffs connecting it, its supporting resources, and the current movement of work. Enable people to orient within the whole, learn their responsibilities and dependencies, and perceive the consequences of a proposed change before acting.
 
-VexOrg is the exploratory project. **Org Lens** is the working name for a possible human/AI-facing projection of the organization, not a committed implementation or schema. The project is not yet a product, a separate repository, or a universal organizational ontology.
+VexOrg is the exploratory project. **Org Lens** is the working name for a possible human/AI-facing projection of the organization, not a committed implementation or schema. The project is not yet a product, a separate repository, or a universal organizational ontology. The proposed separately addressable domain directory at [org/](../../org/README.md) initially holds the relational architecture inquiry, not runtime implementation.
 
 ## Current entry — 2026-12-22 (Pacific)
 
-Read [Formation Journal](FORMATION-JOURNAL.md) for the reasoned progression, then enter the current unfinished question:
+Read [Formation Journal](FORMATION-JOURNAL.md) for the reasoned progression and [growable relational foundations](../../org/README.md) for the current domain-design inquiry, then enter the current unfinished question:
 
 > Before an organization has a CEO, department, workflow, or org chart, what is trying to become possible, for whom, and what responsibility has to be carried for that possibility to become real? What earns the first distinguishable role, and what would be missing without it?
 
