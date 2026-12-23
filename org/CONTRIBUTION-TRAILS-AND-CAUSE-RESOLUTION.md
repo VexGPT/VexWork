@@ -2,7 +2,7 @@
 
 [VXG RealForever]
 
-**Entry I, 2026-12-22 (Pacific).** Extension of the [humanity-scale needs chart](HUMANITY-NEEDS-MAP.md) and [reciprocal support](RECIPROCAL-SUPPORT-AND-CONTINUITY.md) inquiry. A further candidate conceptual chart and pressure tests, not an implemented ledger, funding arrangement, eligibility engine, reputation system or economic/political prescription. No actual individuals, financial records, allegations or polluted sites are recorded. Examples are synthetic.
+**Entry I, 2026-12-22 (Pacific).** Extension of the [humanity-scale needs chart](HUMANITY-NEEDS-MAP.md) and [reciprocal support](RECIPROCAL-SUPPORT-AND-CONTINUITY.md) inquiry. A further candidate conceptual chart and pressure tests, not an implemented ledger, funding arrangement, eligibility engine, reputation system or economic/political prescription. No actual individuals, financial records, allegations or polluted sites are recorded. Examples are synthetic. [Experience, gratitude and sharing](EXPERIENCE-GRATITUDE-AND-SHARING.md) extends this inquiry into an everyday update storyboard, distinguishing private memory, optional gratitude and witnessed contribution.
 
 ## 1. "Who pays?" versus "Who contributed to this person's life?"
 
