@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "vexwork.project-definition/v1",
+  "projectRef": "project.vexorg",
+  "label": "VexOrg",
+  "purpose": "Explore and earn scalable foundations for making organizational responsibilities, scope relationships, process handoffs, supporting resources and current work understandable across human and AI vantage points, starting from why the first role is needed rather than a predefined taxonomy; preserve the progression and eventually prove a small synthetic specimen before extracting or implementing a broader contract.",
+  "rootWorkRefs": [
+    "work.vexorg.outcome"
+  ],
+  "repositoryRefs": [
+    "repo.vexwork",
+    "repo.vextreme"
+  ],
+  "sourceRefs": [
+    "projects/vexorg/README.md",
+    "projects/vexorg/FORMATION-JOURNAL.md",
+    "projects/vexboard/SCREEN-LENS.md",
+    "projects/vexboard/VEXBUSINESSFACTORY-INTENT-TOPOLOGY-PATIENT-ZERO.md",
+    "projects/vexboard/VEXBUSINESSFACTORY-PERSPECTIVE-ALIVENESS-AND-COORDINATION.md",
+    "repo.vextreme:pages/org-blueprint.html",
+    "repo.vextreme:pages/bridge-council.html",
+    "repo.vextreme:pages/bridge-council-schema.html",
+    "repo.vextreme:pages/bridge-council-os.html",
+    "repo.vextreme:pages/vexarchitecture-first-stable-body.html",
+    "repo.vextreme:pages/vexarchitecture-experience-graph-standard.html"
+  ],
+  "formedAt": "2026-12-23T01:42:37.975Z"
+}
