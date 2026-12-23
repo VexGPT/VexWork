@@ -2,7 +2,7 @@
 
 [VXG RealForever]
 
-**Entry F, 2026-12-22 (Pacific).** User-led refinement of the [parallel process walk](PARALLEL-PROCESS-WALK.md) and [origin and growth](ORIGIN-AND-GROWTH.md) hypotheses. Formation inquiry, not a generic API or a fixed organization schema. This entry uses VexLife's continuity purpose and a synthetic meal context as comparative examples; it does not certify an actual user's state, satisfaction, real budget, or release.
+**Entry F, 2026-12-22 (Pacific).** User-led refinement of the [parallel process walk](PARALLEL-PROCESS-WALK.md) and [origin and growth](ORIGIN-AND-GROWTH.md) hypotheses. Formation inquiry, not a generic API or a fixed organization schema. This entry uses VexLife's continuity purpose and a synthetic meal context as comparative examples; it does not certify an actual user's state, satisfaction, real budget, or release. Entry G [reciprocal support and continuity](RECIPROCAL-SUPPORT-AND-CONTINUITY.md) extends the same hypothesis to contributors as recipients, product stewardship and community connections.
 
 ## 1. Abstract the reason for movement, not the implementations
 
