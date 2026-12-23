@@ -2,7 +2,7 @@
 
 [VXG RealForever]
 
-**Status:** architecture inquiry, 2026-12-22 (Pacific). This is a source-addressable design exploration, not an accepted schema/API, a populated organization, a runtime, or an implemented Org Lens. [VexOrg project](../projects/vexorg/README.md) owns the work progression and [formation journal](../projects/vexorg/FORMATION-JOURNAL.md) owns the history of our understanding. This directory is the proposed home of the organizational model itself, as its foundations are earned. No production changes are authorized here.
+**Status:** architecture inquiry, 2026-12-22 (Pacific). This is a source-addressable design exploration, not an accepted schema/API, a populated organization, a runtime, or an implemented Org Lens. [VexOrg project](../projects/vexorg/README.md) owns the work progression and [formation journal](../projects/vexorg/FORMATION-JOURNAL.md) owns the history of our understanding. This directory is the proposed home of the organizational model itself, as its foundations are earned. No production changes are authorized here. Continue with the [origin and growth of responsibilities](ORIGIN-AND-GROWTH.md) for the first synthetic growth hypothesis.
 
 ## What must survive growth?
 
