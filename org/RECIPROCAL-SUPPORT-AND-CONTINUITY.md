@@ -2,7 +2,7 @@
 
 [VXG RealForever]
 
-**Entry G, 2026-12-22 (Pacific).** Human-led extension of [intention, fulfillment and sustaining processes](INTENTION-AND-FULFILLMENT.md). Formation inquiry only; not a staffing, benefits, housing, financing, emergency response or real-world implementation plan. All scenarios and people in this entry are synthetic, with no collection of private human or financial records. This entry explores a common relationship shape without declaring its categories, language hierarchy, API or final ownership and privacy rules.
+**Entry G, 2026-12-22 (Pacific).** Human-led extension of [intention, fulfillment and sustaining processes](INTENTION-AND-FULFILLMENT.md). Formation inquiry only; not a staffing, benefits, housing, financing, emergency response or real-world implementation plan. All scenarios and people in this entry are synthetic, with no collection of private human or financial records. This entry explores a common relationship shape without declaring its categories, language hierarchy, API or final ownership and privacy rules. Continue to [Humanity-scale needs map](HUMANITY-NEEDS-MAP.md) for Entry H's highest-scope chart and recognition/maintenance hypothesis.
 
 ## 1. The participant is also a recipient
 
